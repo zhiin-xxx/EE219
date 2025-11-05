@@ -363,7 +363,6 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
             if ((1U & (~ ((IData)(vlSelf->pe_top__DOT__im2col__DOT__state) 
                           >> 1U)))) {
                 if (VL_UNLIKELY((1U & (~ (IData)(vlSelf->pe_top__DOT__im2col__DOT__state))))) {
-                    vlSelf->pe_top__DOT__mem_wr_en = 1U;
                     vlSelf->pe_top__DOT__im2col__DOT__data_wr_reg 
                         = vlSelf->pe_top__DOT__im2col__DOT__weight_map
                         [vlSelf->pe_top__DOT__im2col__DOT__fn_s]
@@ -472,6 +471,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                                 __Vdly__pe_top__DOT__im2col__DOT__addr_wr_reg = 0x1000U;
                                 __Vdly__pe_top__DOT__im2col__DOT__fn_w = 0U;
                                 __Vdly__pe_top__DOT__im2col__DOT__state = 4U;
+                                vlSelf->pe_top__DOT__mem_wr_en = 1U;
                             } else {
                                 __Vdly__pe_top__DOT__im2col__DOT__fn_w 
                                     = (1U & ((IData)(1U) 
