@@ -24,252 +24,252 @@ module im2col #(
     output reg done,
     output reg mem_wr_en
 );
-assign done = 1'b1;
-    // // Feature map存储
-    // reg [DATA_WIDTH-1:0] feature_map [0:N-1][0:IMG_H-1][0:IMG_W-1][0:IMG_C-1];
 
-    // // 安全位宽定义
-    // localparam N_WIDTH        = `CLOG2_SAFE(N);
-    // localparam H_WIDTH        = `CLOG2_SAFE(IMG_H);
-    // localparam W_WIDTH        = `CLOG2_SAFE(IMG_W);
-    // localparam C_WIDTH        = `CLOG2_SAFE(IMG_C);
-    // localparam OUT_H_WIDTH    = `CLOG2_SAFE(IMG_H); // OUT_H=IMG_H
-    // localparam OUT_W_WIDTH    = `CLOG2_SAFE(IMG_W); // OUT_W=IMG_W
-    // localparam FILTER_WIDTH   = `CLOG2_SAFE(FILTER_SIZE);
-    // localparam FILTER_NUM_WIDTH = `CLOG2_SAFE(FILTER_NUM);
+    // Feature map存储
+    reg [DATA_WIDTH-1:0] feature_map [0:N-1][0:IMG_H-1][0:IMG_W-1][0:IMG_C-1];
 
-    // // 添加常量位宽定义
-    // localparam IMG_C_M1      = IMG_C - 1;
-    // localparam FILTER_NUM_M1 = FILTER_NUM - 1;
-    // localparam FILTER_SIZE_M1 = FILTER_SIZE - 1;
+    // 安全位宽定义
+    localparam N_WIDTH        = `CLOG2_SAFE(N);
+    localparam H_WIDTH        = `CLOG2_SAFE(IMG_H);
+    localparam W_WIDTH        = `CLOG2_SAFE(IMG_W);
+    localparam C_WIDTH        = `CLOG2_SAFE(IMG_C);
+    localparam OUT_H_WIDTH    = `CLOG2_SAFE(IMG_H); // OUT_H=IMG_H
+    localparam OUT_W_WIDTH    = `CLOG2_SAFE(IMG_W); // OUT_W=IMG_W
+    localparam FILTER_WIDTH   = `CLOG2_SAFE(FILTER_SIZE);
+    localparam FILTER_NUM_WIDTH = `CLOG2_SAFE(FILTER_NUM);
 
-    // // 计数器
-    // reg [N_WIDTH-1:0]  n_cnt;
-    // reg [H_WIDTH-1:0]  h_cnt;
-    // reg [W_WIDTH-1:0]  w_cnt;
-    // reg [C_WIDTH-1:0]  c_cnt;
+    // 添加常量位宽定义
+    localparam IMG_C_M1      = IMG_C - 1;
+    localparam FILTER_NUM_M1 = FILTER_NUM - 1;
+    localparam FILTER_SIZE_M1 = FILTER_SIZE - 1;
 
-    // reg [N_WIDTH-1:0]  n_s;
-    // reg [OUT_H_WIDTH-1:0] oh_cnt;
-    // reg [OUT_W_WIDTH-1:0] ow_cnt;
-    // reg [FILTER_WIDTH-1:0] fh_cnt;
-    // reg [FILTER_WIDTH-1:0] fw_cnt;
-    // reg [C_WIDTH-1:0] ch_cnt;
+    // 计数器
+    reg [N_WIDTH-1:0]  n_cnt;
+    reg [H_WIDTH-1:0]  h_cnt;
+    reg [W_WIDTH-1:0]  w_cnt;
+    reg [C_WIDTH-1:0]  c_cnt;
 
-    // reg [FILTER_WIDTH-1:0] fh_w_cnt;
-    // reg [FILTER_WIDTH-1:0] fw_w_cnt;
-    // reg [C_WIDTH-1:0] ch_w_cnt;
-    // reg [FILTER_NUM_WIDTH-1:0] fn_w;
+    reg [N_WIDTH-1:0]  n_s;
+    reg [OUT_H_WIDTH-1:0] oh_cnt;
+    reg [OUT_W_WIDTH-1:0] ow_cnt;
+    reg [FILTER_WIDTH-1:0] fh_cnt;
+    reg [FILTER_WIDTH-1:0] fw_cnt;
+    reg [C_WIDTH-1:0] ch_cnt;
 
-    // reg [FILTER_NUM_WIDTH-1:0] fn_s;
-    // reg [FILTER_WIDTH-1:0] fh_s_cnt;
-    // reg [FILTER_WIDTH-1:0] fw_s_cnt;
-    // reg [C_WIDTH-1:0] ch_s_cnt;
+    reg [FILTER_WIDTH-1:0] fh_w_cnt;
+    reg [FILTER_WIDTH-1:0] fw_w_cnt;
+    reg [C_WIDTH-1:0] ch_w_cnt;
+    reg [FILTER_NUM_WIDTH-1:0] fn_w;
 
-    // // Weight map
-    // reg [DATA_WIDTH-1:0] weight_map [0:FILTER_NUM-1][0:FILTER_SIZE-1][0:FILTER_SIZE-1][0:IMG_C-1];
+    reg [FILTER_NUM_WIDTH-1:0] fn_s;
+    reg [FILTER_WIDTH-1:0] fh_s_cnt;
+    reg [FILTER_WIDTH-1:0] fw_s_cnt;
+    reg [C_WIDTH-1:0] ch_s_cnt;
 
-    // // memory interface
-    // reg [ADDR_WIDTH-1:0] addr_rd_reg;
-    // reg [ADDR_WIDTH-1:0] addr_wr_reg;
-    // reg [DATA_WIDTH-1:0] data_wr_reg;
-    // assign addr_rd = addr_rd_reg;
-    // assign addr_wr = addr_wr_reg;
-    // assign data_wr = data_wr_reg;
+    // Weight map
+    reg [DATA_WIDTH-1:0] weight_map [0:FILTER_NUM-1][0:FILTER_SIZE-1][0:FILTER_SIZE-1][0:IMG_C-1];
 
-    // // padding / stride / output size
-    // localparam PADDING    = (FILTER_SIZE - 1) / 2;
-    // localparam STRIDE     = 1;
-    // localparam OUT_H      = IMG_H;
-    // localparam OUT_W      = IMG_W;
+    // memory interface
+    reg [ADDR_WIDTH-1:0] addr_rd_reg;
+    reg [ADDR_WIDTH-1:0] addr_wr_reg;
+    reg [DATA_WIDTH-1:0] data_wr_reg;
+    assign addr_rd = addr_rd_reg;
+    assign addr_wr = addr_wr_reg;
+    assign data_wr = data_wr_reg;
 
-    // // 状态机
-    // reg [2:0] state;
-    // localparam IDLE         = 3'd0;
-    // localparam INPUT_READ   = 3'd1;
-    // localparam INPUT_STORE  = 3'd2;
-    // localparam WEIGHT_READ  = 3'd3;
-    // localparam WEIGHT_STORE = 3'd4;
-    // localparam QUIT         = 3'd5;
+    // padding / stride / output size
+    localparam PADDING    = (FILTER_SIZE - 1) / 2;
+    localparam STRIDE     = 1;
+    localparam OUT_H      = IMG_H;
+    localparam OUT_W      = IMG_W;
 
-    // always @(posedge clk or negedge rst_n) begin
-    //     if (!rst_n) begin
-    //         // 初始化计数器
-    //         n_cnt <= 0; h_cnt <= 0; w_cnt <= 0; c_cnt <= 0;
-    //         n_s <= 0; oh_cnt <= 0; ow_cnt <= 0; fh_cnt <= 0; fw_cnt <= 0; ch_cnt <= 0;
-    //         fh_w_cnt <= 0; fw_w_cnt <= 0; ch_w_cnt <= 0; fn_w <= 0;
-    //         fn_s <= 0; fh_s_cnt <= 0; fw_s_cnt <= 0; ch_s_cnt <= 0;
+    // 状态机
+    reg [2:0] state;
+    localparam IDLE         = 3'd0;
+    localparam INPUT_READ   = 3'd1;
+    localparam INPUT_STORE  = 3'd2;
+    localparam WEIGHT_READ  = 3'd3;
+    localparam WEIGHT_STORE = 3'd4;
+    localparam QUIT         = 3'd5;
 
-    //         state <= IDLE;
-    //         done <= 0;
-    //         mem_wr_en <= 0;
-    //         addr_wr_reg <= IM2COL_BASE;
-    //         data_wr_reg <= 0;
-    //         addr_rd_reg <= IMG_BASE;
-    //     end else begin
-    //         case(state)
-    //             IDLE: begin
-    //                 state <= INPUT_READ;
-    //             end
+    always @(posedge clk or negedge rst_n) begin
+        if (!rst_n) begin
+            // 初始化计数器
+            n_cnt <= 0; h_cnt <= 0; w_cnt <= 0; c_cnt <= 0;
+            n_s <= 0; oh_cnt <= 0; ow_cnt <= 0; fh_cnt <= 0; fw_cnt <= 0; ch_cnt <= 0;
+            fh_w_cnt <= 0; fw_w_cnt <= 0; ch_w_cnt <= 0; fn_w <= 0;
+            fn_s <= 0; fh_s_cnt <= 0; fw_s_cnt <= 0; ch_s_cnt <= 0;
 
-    //             INPUT_READ: begin
-    //                 feature_map[n_cnt][h_cnt][w_cnt][c_cnt] <= data_rd;
+            state <= IDLE;
+            done <= 0;
+            mem_wr_en <= 0;
+            addr_wr_reg <= IM2COL_BASE;
+            data_wr_reg <= 0;
+            addr_rd_reg <= IMG_BASE;
+        end else begin
+            case(state)
+                IDLE: begin
+                    state <= INPUT_READ;
+                end
 
-    //                 if (c_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-    //                     c_cnt <= 0;
-    //                     if (w_cnt == IMG_W-1) begin
-    //                         w_cnt <= 0;
-    //                         if (h_cnt == IMG_H-1) begin
-    //                             h_cnt <= 0;
-    //                             if (n_cnt == N-1) begin
-    //                                 n_cnt <= 0;
-    //                                 state <= INPUT_STORE;
-    //                                 addr_wr_reg <= IM2COL_BASE;
-    //                                 mem_wr_en <= 1;
-    //                             end else begin
-    //                                 n_cnt <= n_cnt + 1;
-    //                                 addr_rd_reg <= addr_rd_reg + 1;
-    //                             end
-    //                         end else begin
-    //                             h_cnt <= h_cnt + 1;
-    //                             addr_rd_reg <= addr_rd_reg + 1;
-    //                         end
-    //                     end else begin
-    //                         w_cnt <= w_cnt + 1;
-    //                         addr_rd_reg <= addr_rd_reg + 1;
-    //                     end
-    //                 end else begin
-    //                     c_cnt <= c_cnt + 1;
-    //                     addr_rd_reg <= addr_rd_reg + 1;
-    //                 end
-    //             end
+                INPUT_READ: begin
+                    feature_map[n_cnt][h_cnt][w_cnt][c_cnt] <= data_rd;
 
-    //             INPUT_STORE: begin
-    //                 integer src_h;
-    //                 integer src_w;
-    //                 reg [DATA_WIDTH-1:0] val;
+                    if (c_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                        c_cnt <= 0;
+                        if (w_cnt == IMG_W-1) begin
+                            w_cnt <= 0;
+                            if (h_cnt == IMG_H-1) begin
+                                h_cnt <= 0;
+                                if (n_cnt == N-1) begin
+                                    n_cnt <= 0;
+                                    state <= INPUT_STORE;
+                                    addr_wr_reg <= IM2COL_BASE;
+                                    mem_wr_en <= 1;
+                                end else begin
+                                    n_cnt <= n_cnt + 1;
+                                    addr_rd_reg <= addr_rd_reg + 1;
+                                end
+                            end else begin
+                                h_cnt <= h_cnt + 1;
+                                addr_rd_reg <= addr_rd_reg + 1;
+                            end
+                        end else begin
+                            w_cnt <= w_cnt + 1;
+                            addr_rd_reg <= addr_rd_reg + 1;
+                        end
+                    end else begin
+                        c_cnt <= c_cnt + 1;
+                        addr_rd_reg <= addr_rd_reg + 1;
+                    end
+                end
 
-    //                 src_h = {{(32-OUT_H_WIDTH){oh_cnt[OUT_H_WIDTH-1]}}, oh_cnt} + 
-    //                         {{(32-FILTER_WIDTH){fh_cnt[FILTER_WIDTH-1]}}, fh_cnt} - PADDING;
-    //                 src_w = {{(32-OUT_W_WIDTH){ow_cnt[OUT_W_WIDTH-1]}}, ow_cnt} + 
-    //                         {{(32-FILTER_WIDTH){fw_cnt[FILTER_WIDTH-1]}}, fw_cnt} - PADDING;
+                INPUT_STORE: begin
+                    integer src_h;
+                    integer src_w;
+                    reg [DATA_WIDTH-1:0] val;
 
-    //                 if (src_h >= 0 && src_h < IMG_H && src_w >= 0 && src_w < IMG_W)
-    //                     val = feature_map[n_s][src_h][src_w][ch_cnt];
-    //                 else
-    //                     val = {DATA_WIDTH{1'b0}};
+                    src_h = {{(32-OUT_H_WIDTH){oh_cnt[OUT_H_WIDTH-1]}}, oh_cnt} + 
+                            {{(32-FILTER_WIDTH){fh_cnt[FILTER_WIDTH-1]}}, fh_cnt} - PADDING;
+                    src_w = {{(32-OUT_W_WIDTH){ow_cnt[OUT_W_WIDTH-1]}}, ow_cnt} + 
+                            {{(32-FILTER_WIDTH){fw_cnt[FILTER_WIDTH-1]}}, fw_cnt} - PADDING;
 
-    //                 data_wr_reg <= val;
-    //                 mem_wr_en <= 1;
+                    if (src_h >= 0 && src_h < IMG_H && src_w >= 0 && src_w < IMG_W)
+                        val = feature_map[n_s][src_h][src_w][ch_cnt];
+                    else
+                        val = {DATA_WIDTH{1'b0}};
 
-    //                 if (fw_cnt == FILTER_SIZE-1) begin
-    //                     fw_cnt <= 0;
-    //                     if (fh_cnt == FILTER_SIZE-1) begin
-    //                         fh_cnt <= 0;
-    //                         if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-    //                             ch_cnt <= 0;
-    //                             if (ow_cnt == OUT_W-1) begin
-    //                                 ow_cnt <= 0;
-    //                                 if (oh_cnt == OUT_H-1) begin
-    //                                     oh_cnt <= 0;
-    //                                     if (n_s == N-1) begin
-    //                                         n_s <= 0;
-    //                                         state <= WEIGHT_READ;
-    //                                         mem_wr_en <= 0;
-    //                                         addr_rd_reg <= WEIGHT_BASE;
-    //                                     end else begin
-    //                                         n_s <= n_s + 1;
-    //                                         addr_wr_reg <= addr_wr_reg + 1;
-    //                                     end
-    //                                 end else begin
-    //                                     oh_cnt <= oh_cnt + 1;
-    //                                     addr_wr_reg <= addr_wr_reg + 1;
-    //                                 end
-    //                             end else begin
-    //                                 ow_cnt <= ow_cnt + 1;
-    //                                 addr_wr_reg <= addr_wr_reg + 1;
-    //                             end
-    //                         end else begin
-    //                             ch_cnt <= ch_cnt + 1;
-    //                             addr_wr_reg <= addr_wr_reg + 1;
-    //                         end
-    //                     end else begin
-    //                         fh_cnt <= fh_cnt + 1;
-    //                         addr_wr_reg <= addr_wr_reg + 1;
-    //                     end
-    //                 end else begin
-    //                     fw_cnt <= fw_cnt + 1;
-    //                     addr_wr_reg <= addr_wr_reg + 1;
-    //                 end
-    //             end
+                    data_wr_reg <= val;
+                    mem_wr_en <= 1;
 
-    //             WEIGHT_READ: begin
-    //                 weight_map[fn_w][fh_w_cnt][fw_w_cnt][ch_w_cnt] <= data_rd;
+                    if (fw_cnt == FILTER_SIZE-1) begin
+                        fw_cnt <= 0;
+                        if (fh_cnt == FILTER_SIZE-1) begin
+                            fh_cnt <= 0;
+                            if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                                ch_cnt <= 0;
+                                if (ow_cnt == OUT_W-1) begin
+                                    ow_cnt <= 0;
+                                    if (oh_cnt == OUT_H-1) begin
+                                        oh_cnt <= 0;
+                                        if (n_s == N-1) begin
+                                            n_s <= 0;
+                                            state <= WEIGHT_READ;
+                                            mem_wr_en <= 0;
+                                            addr_rd_reg <= WEIGHT_BASE;
+                                        end else begin
+                                            n_s <= n_s + 1;
+                                            addr_wr_reg <= addr_wr_reg + 1;
+                                        end
+                                    end else begin
+                                        oh_cnt <= oh_cnt + 1;
+                                        addr_wr_reg <= addr_wr_reg + 1;
+                                    end
+                                end else begin
+                                    ow_cnt <= ow_cnt + 1;
+                                    addr_wr_reg <= addr_wr_reg + 1;
+                                end
+                            end else begin
+                                ch_cnt <= ch_cnt + 1;
+                                addr_wr_reg <= addr_wr_reg + 1;
+                            end
+                        end else begin
+                            fh_cnt <= fh_cnt + 1;
+                            addr_wr_reg <= addr_wr_reg + 1;
+                        end
+                    end else begin
+                        fw_cnt <= fw_cnt + 1;
+                        addr_wr_reg <= addr_wr_reg + 1;
+                    end
+                end
 
-    //                 if (ch_w_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-    //                     ch_w_cnt <= 0;
-    //                     if (fw_w_cnt == FILTER_SIZE-1) begin
-    //                         fw_w_cnt <= 0;
-    //                         if (fh_w_cnt == FILTER_SIZE-1) begin
-    //                             fh_w_cnt <= 0;
-    //                             if (fn_w == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
-    //                                 fn_w <= 0;
-    //                                 state <= WEIGHT_STORE;
-    //                                 addr_wr_reg <= WEIGHT_BASE;
-    //                             end else begin
-    //                                 fn_w <= fn_w + 1;
-    //                             end
-    //                         end else begin
-    //                             fh_w_cnt <= fh_w_cnt + 1;
-    //                             addr_rd_reg <= addr_rd_reg + 1;
-    //                         end
-    //                     end else begin
-    //                         fw_w_cnt <= fw_w_cnt + 1;
-    //                         addr_rd_reg <= addr_rd_reg + 1;
-    //                     end
-    //                 end else begin
-    //                     ch_w_cnt <= ch_w_cnt + 1;
-    //                     addr_rd_reg <= addr_rd_reg + 1;
-    //                 end
-    //             end
+                WEIGHT_READ: begin
+                    weight_map[fn_w][fh_w_cnt][fw_w_cnt][ch_w_cnt] <= data_rd;
 
-    //             WEIGHT_STORE: begin
-    //                 mem_wr_en <= 1;
-    //                 data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
+                    if (ch_w_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                        ch_w_cnt <= 0;
+                        if (fw_w_cnt == FILTER_SIZE-1) begin
+                            fw_w_cnt <= 0;
+                            if (fh_w_cnt == FILTER_SIZE-1) begin
+                                fh_w_cnt <= 0;
+                                if (fn_w == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
+                                    fn_w <= 0;
+                                    state <= WEIGHT_STORE;
+                                    addr_wr_reg <= WEIGHT_BASE;
+                                end else begin
+                                    fn_w <= fn_w + 1;
+                                end
+                            end else begin
+                                fh_w_cnt <= fh_w_cnt + 1;
+                                addr_rd_reg <= addr_rd_reg + 1;
+                            end
+                        end else begin
+                            fw_w_cnt <= fw_w_cnt + 1;
+                            addr_rd_reg <= addr_rd_reg + 1;
+                        end
+                    end else begin
+                        ch_w_cnt <= ch_w_cnt + 1;
+                        addr_rd_reg <= addr_rd_reg + 1;
+                    end
+                end
 
-    //                 if (fn_s == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
-    //                     fn_s <= 0;
-    //                     if (fw_s_cnt == FILTER_SIZE-1) begin
-    //                         fw_s_cnt <= 0;
-    //                         if (fh_s_cnt == FILTER_SIZE-1) begin
-    //                             fh_s_cnt <= 0;
-    //                             if (ch_s_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-    //                                 ch_s_cnt <= 0;
-    //                                 done <= 1;
-    //                                 mem_wr_en <= 0;
-    //                                 state <= QUIT;
-    //                             end else begin
-    //                                 ch_s_cnt <= ch_s_cnt + 1;
-    //                                 addr_wr_reg <= addr_wr_reg + 1;
-    //                             end
-    //                         end else begin
-    //                             fh_s_cnt <= fh_s_cnt + 1;
-    //                             addr_wr_reg <= addr_wr_reg + 1;
-    //                         end
-    //                     end else begin
-    //                         fw_s_cnt <= fw_s_cnt + 1;
-    //                         addr_wr_reg <= addr_wr_reg + 1;
-    //                     end
-    //                 end else begin
-    //                     fn_s <= fn_s + 1;
-    //                     addr_wr_reg <= addr_wr_reg + 1;
-    //                 end
-    //             end
+                WEIGHT_STORE: begin
+                    mem_wr_en <= 1;
+                    data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
 
-    //             default: begin
-    //                 // do nothing
-    //             end
-    //         endcase
-    //     end
-    // end
+                    if (fn_s == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
+                        fn_s <= 0;
+                        if (fw_s_cnt == FILTER_SIZE-1) begin
+                            fw_s_cnt <= 0;
+                            if (fh_s_cnt == FILTER_SIZE-1) begin
+                                fh_s_cnt <= 0;
+                                if (ch_s_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                                    ch_s_cnt <= 0;
+                                    done <= 1;
+                                    mem_wr_en <= 0;
+                                    state <= QUIT;
+                                end else begin
+                                    ch_s_cnt <= ch_s_cnt + 1;
+                                    addr_wr_reg <= addr_wr_reg + 1;
+                                end
+                            end else begin
+                                fh_s_cnt <= fh_s_cnt + 1;
+                                addr_wr_reg <= addr_wr_reg + 1;
+                            end
+                        end else begin
+                            fw_s_cnt <= fw_s_cnt + 1;
+                            addr_wr_reg <= addr_wr_reg + 1;
+                        end
+                    end else begin
+                        fn_s <= fn_s + 1;
+                        addr_wr_reg <= addr_wr_reg + 1;
+                    end
+                end
+
+                default: begin
+                    // do nothing
+                end
+            endcase
+        end
+    end
 endmodule

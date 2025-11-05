@@ -24,11 +24,17 @@ void Vtop___024root___eval_triggers__act(Vtop___024root* vlSelf) {
                                        & (~ (IData)(vlSelf->__Vtrigrprev__TOP__clk))) 
                                       | ((~ (IData)(vlSelf->pe_top__DOT__rst_systolic)) 
                                          & (IData)(vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_systolic)));
+    vlSelf->__VactTriggered.at(3U) = (((IData)(vlSelf->clk) 
+                                       & (~ (IData)(vlSelf->__Vtrigrprev__TOP__clk))) 
+                                      | ((~ (IData)(vlSelf->pe_top__DOT__rst_im2col)) 
+                                         & (IData)(vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_im2col)));
     vlSelf->__Vtrigrprev__TOP__clk = vlSelf->clk;
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__im2col_done 
         = vlSelf->pe_top__DOT__im2col_done;
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_systolic 
         = vlSelf->pe_top__DOT__rst_systolic;
+    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_im2col 
+        = vlSelf->pe_top__DOT__rst_im2col;
 #ifdef VL_DEBUG
     if (VL_UNLIKELY(vlSymsp->_vm_contextp__->debug())) {
         Vtop___024root___dump_triggers__act(vlSelf);
