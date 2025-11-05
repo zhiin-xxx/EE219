@@ -43,7 +43,7 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ pe_top__DOT__im2col__DOT__fh_s_cnt;
         CData/*0:0*/ pe_top__DOT__im2col__DOT__fw_s_cnt;
         CData/*1:0*/ pe_top__DOT__im2col__DOT__ch_s_cnt;
-        CData/*3:0*/ pe_top__DOT__im2col__DOT__state;
+        CData/*2:0*/ pe_top__DOT__im2col__DOT__state;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__mem__v0;
         CData/*1:0*/ __Vdly__pe_top__DOT__state;
         CData/*1:0*/ __Vdly__pe_top__DOT__rst_cnt;

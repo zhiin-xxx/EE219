@@ -84,17 +84,14 @@ module im2col #(
     localparam OUT_W      = IMG_W;
 
     // 状态机
-    reg [3:0] state;
-    localparam IDLE         = 4'd0;
-    localparam INPUT_READ   = 4'd1;
-    localparam INPUT_STORE  = 4'd2;
-    localparam WEIGHT_READ  = 4'd3;
-    localparam WEIGHT_STORE = 4'd4;
-    localparam QUIT         = 4'd5;
-    localparam INPUT_READ_ADDR  = 4'd6;
-    localparam INPUT_STORE_ADDR = 4'd7;
-    localparam WEIGHT_READ_ADDR  = 4'd8;
-    localparam WEIGHT_STORE_ADDR = 4'd9;
+    reg [2:0] state;
+    localparam IDLE         = 3'd0;
+    localparam INPUT_READ   = 3'd1;
+    localparam INPUT_STORE  = 3'd2;
+    localparam WEIGHT_READ  = 3'd3;
+    localparam WEIGHT_STORE = 3'd4;
+    localparam QUIT         = 3'd5;
+
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
             // 初始化计数器
@@ -112,12 +109,10 @@ module im2col #(
         end else begin
             case(state)
                 IDLE: begin
-                    state <= INPUT_READ_ADDR;
-                end
-                INPUT_READ_ADDR: begin
-                    // do nothing, wait for data to be ready
                     state <= INPUT_READ;
+                    addr_rd_reg<= addr_rd_reg+1;
                 end
+
                 INPUT_READ: begin
                     feature_map[n_cnt][h_cnt][w_cnt][c_cnt] <= data_rd;
                     $display("Read Feature Map: N=%d, H=%d, W=%d, C=%d, Data=%h", n_cnt, h_cnt, w_cnt, c_cnt, data_rd);
@@ -129,7 +124,7 @@ module im2col #(
                                 h_cnt <= 0;
                                 if (n_cnt == N-1) begin
                                     n_cnt <= 0;
-                                    state <= INPUT_STORE_ADDR;
+                                    state <= INPUT_STORE;
                                     addr_wr_reg <= IM2COL_BASE;
                                     mem_wr_en <= 1;
                                 end else begin
@@ -149,10 +144,7 @@ module im2col #(
                         addr_rd_reg <= addr_rd_reg + 1;
                     end
                 end
-                INPUT_STORE_ADDR: begin
-                    // do nothing, wait for data to be ready
-                    state <= INPUT_STORE;
-                end
+
                 INPUT_STORE: begin
                     integer src_h;
                     integer src_w;
@@ -184,7 +176,7 @@ module im2col #(
                                         oh_cnt <= 0;
                                         if (n_s == N-1) begin
                                             n_s <= 0;
-                                            state <= WEIGHT_READ_ADDR;
+                                            state <= WEIGHT_READ;
                                             mem_wr_en <= 0;
                                             addr_rd_reg <= WEIGHT_BASE;
                                         end else begin
@@ -212,10 +204,7 @@ module im2col #(
                         addr_wr_reg <= addr_wr_reg + 1;
                     end
                 end
-                WEIGHT_READ_ADDR: begin
-                    // do nothing, wait for data to be ready
-                    state <= WEIGHT_READ;
-                end
+
                 WEIGHT_READ: begin
                     weight_map[fn_w][fh_w_cnt][fw_w_cnt][ch_w_cnt] <= data_rd;
                     $display("Read Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h", fn_w, fh_w_cnt, fw_w_cnt, ch_w_cnt, data_rd);
@@ -227,7 +216,7 @@ module im2col #(
                                 fh_w_cnt <= 0;
                                 if (fn_w == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
                                     fn_w <= 0;
-                                    state <= WEIGHT_STORE_ADDR;
+                                    state <= WEIGHT_STORE;
                                     addr_wr_reg <= WEIGHT_BASE;
                                 end else begin
                                     fn_w <= fn_w + 1;
@@ -245,10 +234,7 @@ module im2col #(
                         addr_rd_reg <= addr_rd_reg + 1;
                     end
                 end
-                WEIGHT_STORE_ADDR: begin
-                    // do nothing, wait for data to be ready
-                    state <= WEIGHT_STORE;
-                end
+
                 WEIGHT_STORE: begin
                     mem_wr_en <= 1;
                     data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
