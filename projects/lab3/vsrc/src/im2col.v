@@ -125,7 +125,7 @@ module im2col #(
                                 if (n_cnt == N-1) begin
                                     n_cnt <= 0;
                                     state <= INPUT_STORE;
-                                    addr_wr_reg <= IM2COL_BASE;
+                                    addr_rd_reg <= WEIGHT_BASE;
                                     mem_wr_en <= 1;
                                 end else begin
                                     n_cnt <= n_cnt + 1;
@@ -178,7 +178,7 @@ module im2col #(
                                             n_s <= 0;
                                             state <= WEIGHT_READ;
                                             mem_wr_en <= 0;
-                                            addr_rd_reg <= WEIGHT_BASE;
+                                            addr_rd_reg <= addr_rd_reg+1;
                                         end else begin
                                             n_s <= n_s + 1;
                                             addr_wr_reg <= addr_wr_reg + 1;
