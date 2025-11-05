@@ -239,7 +239,7 @@ module im2col #(
                 WEIGHT_STORE: begin
                     mem_wr_en <= 1;
                     data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
-                    $display("Write Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h", fn_s, fh_s_cnt, fw_s_cnt, ch_s_cnt, weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt]);
+                    $display("Write Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h,ADDR=%h", fn_s, fh_s_cnt, fw_s_cnt, ch_s_cnt, weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt], addr_wr_reg);
                     if (fn_s == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
                         fn_s <= 0;
                         if (fw_s_cnt == FILTER_SIZE-1) begin

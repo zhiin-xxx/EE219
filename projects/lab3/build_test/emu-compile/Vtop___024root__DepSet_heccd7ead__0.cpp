@@ -372,7 +372,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                         [((0U >= (IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt)) 
                           & (IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt))]
                         [vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt];
-                    VL_WRITEF("Write Weight Map: FN=%1#, FH=%1#, FW=%1#, CH=%1#, Data=%x\n",
+                    VL_WRITEF("Write Weight Map: FN=%1#, FH=%1#, FW=%1#, CH=%1#, Data=%x,ADDR=%x\n",
                               1,vlSelf->pe_top__DOT__im2col__DOT__fn_s,
                               1,(IData)(vlSelf->pe_top__DOT__im2col__DOT__fh_s_cnt),
                               1,vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt,
@@ -383,7 +383,8 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                                 & (IData)(vlSelf->pe_top__DOT__im2col__DOT__fh_s_cnt))]
                               [((0U >= (IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt)) 
                                 & (IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt))]
-                              [vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt]);
+                              [vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt],
+                              32,vlSelf->pe_top__DOT__im2col__DOT__addr_wr_reg);
                     if (vlSelf->pe_top__DOT__im2col__DOT__fn_s) {
                         __Vdly__pe_top__DOT__im2col__DOT__fn_s = 0U;
                         if (vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt) {
