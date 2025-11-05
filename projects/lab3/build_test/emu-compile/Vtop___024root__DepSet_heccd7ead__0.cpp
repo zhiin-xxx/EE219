@@ -513,7 +513,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                 vlSelf->pe_top__DOT__im2col__DOT__data_wr_reg 
                     = vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val;
                 vlSelf->pe_top__DOT__mem_wr_en = 1U;
-                VL_WRITEF("Write Im2Col: N=%1#, OH=%1#, OW=%1#, FH=%1#, FW=%1#, CH=%1#, SrcH=%11d, SrcW=%11d, Data=%x\n",
+                VL_WRITEF("Write Im2Col: N=%1#, OH=%1#, OW=%1#, FH=%1#, FW=%1#, CH=%1#, SrcH=%11d, SrcW=%11d, Data=%x,ADDR=%x\n",
                           1,vlSelf->pe_top__DOT__im2col__DOT__n_s,
                           2,(IData)(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt),
                           1,vlSelf->pe_top__DOT__im2col__DOT__ow_cnt,
@@ -522,7 +522,8 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                           2,(IData)(vlSelf->pe_top__DOT__im2col__DOT__ch_cnt),
                           32,vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h,
                           32,vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w,
-                          32,vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val);
+                          32,vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val,
+                          32,vlSelf->pe_top__DOT__im2col__DOT__addr_wr_reg);
                 if (vlSelf->pe_top__DOT__im2col__DOT__fw_cnt) {
                     vlSelf->pe_top__DOT__im2col__DOT__fw_cnt 
                         = (1U & ((IData)(1U) + (IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt)));
