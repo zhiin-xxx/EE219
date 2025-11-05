@@ -110,8 +110,8 @@ module im2col #(
             case(state)
                 IDLE: begin
                     state <= INPUT_READ;
+                    addr_rd_reg<= IMG_BASE;
                 end
-
                 INPUT_READ: begin
                     feature_map[n_cnt][h_cnt][w_cnt][c_cnt] <= data_rd;
                     $display("Read Feature Map: N=%d, H=%d, W=%d, C=%d, Data=%h", n_cnt, h_cnt, w_cnt, c_cnt, data_rd);
