@@ -475,6 +475,9 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                                 __Vdly__pe_top__DOT__im2col__DOT__fn_w 
                                     = (1U & ((IData)(1U) 
                                              + (IData)(vlSelf->pe_top__DOT__im2col__DOT__fn_w)));
+                                vlSelf->__Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg 
+                                    = ((IData)(1U) 
+                                       + vlSelf->pe_top__DOT__im2col__DOT__addr_rd_reg);
                             }
                         }
                     }

@@ -220,6 +220,7 @@ module im2col #(
                                     addr_wr_reg <= WEIGHT_BASE;
                                 end else begin
                                     fn_w <= fn_w + 1;
+                                    addr_rd_reg <= addr_rd_reg + 1;
                                 end
                             end else begin
                                 fh_w_cnt <= fh_w_cnt + 1;
