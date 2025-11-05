@@ -1,8 +1,8 @@
 `timescale 1ns / 1ps
-`define IMG_C 16
-`define IMG_W 4
-`define IMG_H 4
-`define FILTER_NUM 7
+`define IMG_C 4
+`define IMG_W 1
+`define IMG_H 3
+`define FILTER_NUM 2
 `define FILTER_SIZE 1
 `define DEBUG 0
 `define STATE_IDLE 0
@@ -68,8 +68,10 @@ im2col #(
     .DATA_WIDTH(DATA_WIDTH),
     .ADDR_WIDTH(ADDR_WIDTH),
     .FILTER_SIZE(FILTER_SIZE),
+    .FILTER_NUM(FILTER_NUM),
     .IMG_BASE(IMG_BASE),
-    .IM2COL_BASE(IM2COL_BASE)
+    .IM2COL_BASE(IM2COL_BASE),
+    .WEIGHT_BASE(WEIGHT_BASE)
 )im2col(
     .clk(clk),
     .rst_n(rst_im2col),

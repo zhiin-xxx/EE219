@@ -18,5 +18,12 @@ module systolic_array#(
   output [31:0]                             mem_addr,
   output                                    done
 );
-
+//mem_addr是行->这里处理好后按行传递
+// for (j = 0; j < K; j = j + 1) begin
+//     always@(posedge clk) begin
+//         if (mem_w_en) begin
+//             mem[OUTPUT_BASE + mem_addr*K+j] = Y[(j+1)*DATA_WIDTH-1 : j*DATA_WIDTH];
+//         end
+//     end
+// end
 endmodule

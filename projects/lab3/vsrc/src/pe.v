@@ -14,5 +14,11 @@ module pe #(
   output reg [DATA_WIDTH-1:0] w_out,
   output     [DATA_WIDTH-1:0] y_out
 );
-  
+//   for (j = 0; j < K; j = j + 1) begin
+//     always@(posedge clk) begin
+//         if (mem_w_en) begin
+//             mem[OUTPUT_BASE + mem_addr*K+j] = Y[(j+1)*DATA_WIDTH-1 : j*DATA_WIDTH];
+//         end
+//     end
+// end
 endmodule
