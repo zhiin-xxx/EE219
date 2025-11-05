@@ -114,7 +114,7 @@ module im2col #(
 
                 INPUT_READ: begin
                     feature_map[n_cnt][h_cnt][w_cnt][c_cnt] <= data_rd;
-
+                    $display("Read Feature Map: N=%d, H=%d, W=%d, C=%d, Data=%h", n_cnt, h_cnt, w_cnt, c_cnt, data_rd);
                     if (c_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
                         c_cnt <= 0;
                         if (w_cnt == IMG_W-1) begin
@@ -161,7 +161,8 @@ module im2col #(
 
                     data_wr_reg <= val;
                     mem_wr_en <= 1;
-
+                    $display("Write Im2Col: N=%d, OH=%d, OW=%d, FH=%d, FW=%d, CH=%d, SrcH=%d, SrcW=%d, Data=%h", 
+                             n_s, oh_cnt, ow_cnt, fh_cnt, fw_cnt, ch_cnt, src_h, src_w, val);
                     if (fw_cnt == FILTER_SIZE-1) begin
                         fw_cnt <= 0;
                         if (fh_cnt == FILTER_SIZE-1) begin
@@ -205,7 +206,7 @@ module im2col #(
 
                 WEIGHT_READ: begin
                     weight_map[fn_w][fh_w_cnt][fw_w_cnt][ch_w_cnt] <= data_rd;
-
+                    $display("Read Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h", fn_w, fh_w_cnt, fw_w_cnt, ch_w_cnt, data_rd);
                     if (ch_w_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
                         ch_w_cnt <= 0;
                         if (fw_w_cnt == FILTER_SIZE-1) begin
@@ -236,7 +237,7 @@ module im2col #(
                 WEIGHT_STORE: begin
                     mem_wr_en <= 1;
                     data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
-
+                    $display("Write Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h", fn_s, fh_s_cnt, fw_s_cnt, ch_s_cnt, weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt]);
                     if (fn_s == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
                         fn_s <= 0;
                         if (fw_s_cnt == FILTER_SIZE-1) begin
