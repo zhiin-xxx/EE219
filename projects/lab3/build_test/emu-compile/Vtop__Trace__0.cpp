@@ -90,7 +90,7 @@ void Vtop___024root__trace_chg_sub_0(Vtop___024root* vlSelf, VerilatedVcd::Buffe
                                 [1U][0U][0U][2U]),32);
         bufp->chgIData(oldp+73,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
                                 [1U][0U][0U][3U]),32);
-        bufp->chgCData(oldp+74,(vlSelf->pe_top__DOT__im2col__DOT__state),3);
+        bufp->chgCData(oldp+74,(vlSelf->pe_top__DOT__im2col__DOT__state),4);
         bufp->chgIData(oldp+75,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h),32);
         bufp->chgIData(oldp+76,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w),32);
         bufp->chgIData(oldp+77,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val),32);
