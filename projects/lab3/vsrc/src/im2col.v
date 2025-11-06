@@ -165,10 +165,10 @@ module im2col #(
                     integer src_w;
                     reg [DATA_WIDTH-1:0] val;
 
-                    src_h = {{(32-OUT_H_WIDTH){oh_cnt[OUT_H_WIDTH-1]}}, oh_cnt} + 
-                            {{(32-FILTER_WIDTH){fh_cnt[FILTER_WIDTH-1]}}, fh_cnt} - PADDING;
-                    src_w = {{(32-OUT_W_WIDTH){ow_cnt[OUT_W_WIDTH-1]}}, ow_cnt} + 
-                            {{(32-FILTER_WIDTH){fw_cnt[FILTER_WIDTH-1]}}, fw_cnt} - PADDING;
+                    src_h = {{(32-OUT_H_WIDTH){1'b0}}, oh_cnt} + 
+                            {{(32-FILTER_WIDTH){1'b0}}, fh_cnt} - PADDING;
+                    src_w = {{(32-OUT_W_WIDTH){1'b0}}, ow_cnt} + 
+                            {{(32-FILTER_WIDTH){1'b0}}, fw_cnt} - PADDING;
                     $display("Calculating SrcH and SrcW: OH=%d, OW=%d, FH=%d, FW=%d => SrcH=%d, SrcW=%d", 
                              oh_cnt, ow_cnt, fh_cnt, fw_cnt, src_h, src_w);
                     if (src_h >= 0 && src_h < IMG_H && src_w >= 0 && src_w < IMG_W)

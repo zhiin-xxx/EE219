@@ -513,13 +513,11 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                 }
             } else {
                 vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h 
-                    = ((((- (IData)((1U & ((IData)(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt) 
-                                           >> 1U)))) 
-                         << 2U) | (IData)(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt)) 
-                       + (- (IData)((IData)(vlSelf->pe_top__DOT__im2col__DOT__fh_cnt))));
+                    = ((IData)(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt) 
+                       + (IData)(vlSelf->pe_top__DOT__im2col__DOT__fh_cnt));
                 vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w 
-                    = ((- (IData)((IData)(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt))) 
-                       + (- (IData)((IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt))));
+                    = ((IData)(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt) 
+                       + (IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt));
                 VL_WRITEF("Calculating SrcH and SrcW: OH=%1#, OW=%1#, FH=%1#, FW=%1# => SrcH=%11d, SrcW=%11d\n",
                           2,vlSelf->pe_top__DOT__im2col__DOT__oh_cnt,
                           1,(IData)(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt),
