@@ -169,7 +169,8 @@ module im2col #(
                             {{(32-FILTER_WIDTH){fh_cnt[FILTER_WIDTH-1]}}, fh_cnt} - PADDING;
                     src_w = {{(32-OUT_W_WIDTH){ow_cnt[OUT_W_WIDTH-1]}}, ow_cnt} + 
                             {{(32-FILTER_WIDTH){fw_cnt[FILTER_WIDTH-1]}}, fw_cnt} - PADDING;
-
+                    $display("Calculating SrcH and SrcW: OH=%d, OW=%d, FH=%d, FW=%d => SrcH=%d, SrcW=%d", 
+                             oh_cnt, ow_cnt, fh_cnt, fw_cnt, src_h, src_w);
                     if (src_h >= 0 && src_h < IMG_H && src_w >= 0 && src_w < IMG_W)
                         val = feature_map[n_s][src_h][src_w][ch_cnt];
                     else

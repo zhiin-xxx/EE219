@@ -451,7 +451,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                 }
             }
         } else if ((2U & (IData)(vlSelf->pe_top__DOT__im2col__DOT__state))) {
-            if ((1U & (IData)(vlSelf->pe_top__DOT__im2col__DOT__state))) {
+            if (VL_LIKELY((1U & (IData)(vlSelf->pe_top__DOT__im2col__DOT__state)))) {
                 vlSelf->pe_top__DOT__im2col__DOT____Vlvbound_h3402b646__0 
                     = vlSelf->pe_top__DOT__data_rd;
                 if (VL_LIKELY(((0U >= (IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_w_cnt)) 
@@ -520,6 +520,13 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                 vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w 
                     = ((- (IData)((IData)(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt))) 
                        + (- (IData)((IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt))));
+                VL_WRITEF("Calculating SrcH and SrcW: OH=%1#, OW=%1#, FH=%1#, FW=%1# => SrcH=%11d, SrcW=%11d\n",
+                          2,vlSelf->pe_top__DOT__im2col__DOT__oh_cnt,
+                          1,(IData)(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt),
+                          1,vlSelf->pe_top__DOT__im2col__DOT__fh_cnt,
+                          1,(IData)(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt),
+                          32,vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h,
+                          32,vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w);
                 vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val 
                     = ((((VL_LTES_III(32, 0U, vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h) 
                           & VL_GTS_III(32, 3U, vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h)) 
