@@ -91,6 +91,7 @@ module im2col #(
     localparam WEIGHT_READ  = 3'd3;
     localparam WEIGHT_STORE = 3'd4;
     localparam QUIT         = 3'd5;
+    localparam INPUT_LATENCY= 3'd6;
     integer pi, ph, pw, pc;
 
     always @(posedge clk or negedge rst_n) begin
@@ -125,18 +126,7 @@ module im2col #(
                                 h_cnt <= 0;
                                 if (n_cnt == N-1) begin
                                     n_cnt <= 0;
-                                    //打印数组中的读取结果
-                                    $display("Completed reading feature_map. Dumping contents:");
-                                    for (pi = 0; pi < N; pi = pi + 1) begin
-                                        for (ph = 0; ph < IMG_H; ph = ph + 1) begin
-                                            for (pw = 0; pw < IMG_W; pw = pw + 1) begin
-                                                for (pc = 0; pc < IMG_C; pc = pc + 1) begin
-                                                    $display("feature_map[%0d][%0d][%0d][%0d] = %0h", pi, ph, pw, pc, feature_map[pi][ph][pw][pc]);
-                                                end
-                                            end
-                                        end
-                                    end
-                                    state <= INPUT_STORE;
+                                    state <= INPUT_LATENCY;
                                     addr_rd_reg <= WEIGHT_BASE;
                                 end else begin
                                     n_cnt <= n_cnt + 1;
@@ -153,6 +143,21 @@ module im2col #(
                     end else begin
                         c_cnt <= c_cnt + 1;
                         addr_rd_reg <= addr_rd_reg + 1;
+                    end
+                end
+                INPUT_LATENCY: begin
+                    // do nothing, just wait one cycle
+                    state <= INPUT_STORE;
+                    //打印数组中的读取结果
+                    $display("Completed reading feature_map. Dumping contents:");
+                    for (pi = 0; pi < N; pi = pi + 1) begin
+                        for (ph = 0; ph < IMG_H; ph = ph + 1) begin
+                            for (pw = 0; pw < IMG_W; pw = pw + 1) begin
+                                for (pc = 0; pc < IMG_C; pc = pc + 1) begin
+                                    $display("feature_map[%0d][%0d][%0d][%0d] = %0h", pi, ph, pw, pc, feature_map[pi][ph][pw][pc]);
+                                end
+                            end
+                        end
                     end
                 end
                 INPUT_STORE: begin
