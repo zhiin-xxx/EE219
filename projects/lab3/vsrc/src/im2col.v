@@ -212,16 +212,7 @@ module im2col #(
                         end
                     end
 
-                    src_h = {{(32-OUT_H_WIDTH){1'b0}}, oh_cnt} + 
-                            {{(32-FILTER_WIDTH){1'b0}}, fh_cnt} - PADDING;
-                    src_w = {{(32-OUT_W_WIDTH){1'b0}}, ow_cnt} + 
-                            {{(32-FILTER_WIDTH){1'b0}}, fw_cnt} - PADDING;
-                    // $display("Calculating SrcH and SrcW: OH=%d, OW=%d, FH=%d, FW=%d => SrcH=%d, SrcW=%d", 
-                            //  oh_cnt, ow_cnt, fh_cnt, fw_cnt, src_h, src_w);
-                    if (src_h >= 0 && src_h < IMG_H && src_w >= 0 && src_w < IMG_W)
-                        val = feature_map[n_s][src_h][src_w][ch_cnt];
-                    else
-                        val = {DATA_WIDTH{1'b0}};
+                    
                 end
                 INPUT_LATENCY_WEIGHT: begin
                     // do nothing, just wait one cycle
