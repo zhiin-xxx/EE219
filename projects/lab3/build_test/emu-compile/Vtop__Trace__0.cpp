@@ -116,10 +116,12 @@ void Vtop___024root__trace_chg_sub_0(Vtop___024root* vlSelf, VerilatedVcd::Buffe
         bufp->chgCData(oldp+213,(vlSelf->pe_top__DOT__state),2);
         bufp->chgBit(oldp+214,(vlSelf->pe_top__DOT__rst_n));
         bufp->chgCData(oldp+215,(vlSelf->pe_top__DOT__rst_cnt),2);
+        bufp->chgIData(oldp+216,(vlSelf->pe_top__DOT__ph),32);
+        bufp->chgIData(oldp+217,(vlSelf->pe_top__DOT__pc),32);
     }
-    bufp->chgBit(oldp+216,(vlSelf->clk));
-    bufp->chgIData(oldp+217,(vlSelf->pe_top__DOT__im2col__DOT__addr_rd_reg),32);
-    bufp->chgBit(oldp+218,(vlSelf->pe_top__DOT__im2col_done));
+    bufp->chgBit(oldp+218,(vlSelf->clk));
+    bufp->chgIData(oldp+219,(vlSelf->pe_top__DOT__im2col__DOT__addr_rd_reg),32);
+    bufp->chgBit(oldp+220,(vlSelf->pe_top__DOT__im2col_done));
 }
 
 void Vtop___024root__trace_cleanup(void* voidSelf, VerilatedVcd* /*unused*/) {

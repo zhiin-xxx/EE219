@@ -60,7 +60,7 @@ wire im2col_done, systolic_done;
 reg [1:0] state;
 reg rst_n;
 reg [1:0] rst_cnt;
-
+integer pi, ph, pw, pc;
 im2col #(
     .IMG_C(IMG_C),
     .IMG_W(IMG_W),
@@ -127,6 +127,13 @@ always@(posedge clk) begin
             rst_im2col      <= 1;
             rst_systolic    <= 0;
             if (im2col_done) begin
+                $display("Completed writing im2col. Dumping contents:");
+                    $display("Completed writing im2col. Dumping contents:");
+                        for (ph = 0; ph < N; ph = ph + 1) begin
+                                for (pc = 0; pc < M; pc = pc + 1) begin
+                                    $display("im2col[%0d][%0d] = %0h",ph, pc, mem[IM2COL_BASE+ph*M+pc]);
+                                end
+                        end
                 $writememh("../mem/mem_out.txt", mem);
                 state       <= `STATE_SYSTOLIC;
             end
