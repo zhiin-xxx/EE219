@@ -115,7 +115,7 @@ always@(posedge clk) begin
         `STATE_IDLE: begin
             rst_im2col      <= 0;
             rst_systolic    <= 0;
-            $writememh("../mem/mem_out.txt", mem);
+            // $writememh("../mem/mem_out.txt", mem);
             if (!rst_n) begin
                 state       <= `STATE_IDLE;
             end
@@ -127,6 +127,7 @@ always@(posedge clk) begin
             rst_im2col      <= 1;
             rst_systolic    <= 0;
             if (im2col_done) begin
+                $writememh("../mem/mem_out.txt", mem);
                 state       <= `STATE_SYSTOLIC;
             end
             else begin
