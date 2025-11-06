@@ -92,6 +92,7 @@ module im2col #(
     localparam WEIGHT_STORE = 3'd4;
     localparam QUIT         = 3'd5;
     localparam INPUT_LATENCY= 3'd6;
+    localparam INPUT_LATENCY_WEIGHT= 3'd7;
     integer pi, ph, pw, pc;
 
     always @(posedge clk or negedge rst_n) begin
@@ -185,43 +186,57 @@ module im2col #(
                         fw_cnt <= 0;
                         if (fh_cnt == FILTER_SIZE-1) begin
                             fh_cnt <= 0;
-                            if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-                                ch_cnt <= 0;
-                                if (ow_cnt == OUT_W-1) begin
+                            if (ow_cnt == OUT_W-1) begin
                                     ow_cnt <= 0;
-                                    if (oh_cnt == OUT_H-1) begin
+                                if (oh_cnt == OUT_H-1) begin
                                         oh_cnt <= 0;
+                                    if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                                        ch_cnt <= 0;
                                         if (n_s == N-1) begin
                                             n_s <= 0;
-                                            state <= WEIGHT_READ;
+                                            state <= INPUT_LATENCY_WEIGHT;
                                             mem_wr_en <= 0;
-                                            addr_rd_reg <= addr_rd_reg+1;
                                         end else begin
                                             n_s <= n_s + 1;
                                             addr_wr_reg <= addr_wr_reg + 1;
                                         end
                                     end else begin
-                                        oh_cnt <= oh_cnt + 1;
+                                        ch_cnt <= ch_cnt + 1;
                                         addr_wr_reg <= addr_wr_reg + 1;
                                     end
                                 end else begin
+                                        oh_cnt <= oh_cnt + 1;
+                                        addr_wr_reg <= addr_wr_reg + 1;
+                                    end
+                            end else begin
                                     ow_cnt <= ow_cnt + 1;
                                     addr_wr_reg <= addr_wr_reg + 1;
                                 end
-                            end else begin
-                                ch_cnt <= ch_cnt + 1;
-                                addr_wr_reg <= addr_wr_reg + 1;
-                            end
                         end else begin
-                            fh_cnt <= fh_cnt + 1;
-                            addr_wr_reg <= addr_wr_reg + 1;
+                            fh_cnt <= fh_cnt + STRIDE;
+                            addr_wr_reg<= addr_wr_reg + 1;
                         end
                     end else begin
-                        fw_cnt <= fw_cnt + 1;
-                        addr_wr_reg <= addr_wr_reg + 1;
+                        fw_cnt <= fw_cnt + STRIDE;
+                        addr_wr_reg<= addr_wr_reg + 1;
                     end
                 end
-
+                INPUT_LATENCY_WEIGHT: begin
+                    // do nothing, just wait one cycle
+                    state <= WEIGHT_READ;
+                    addr_rd_reg <= addr_rd_reg+1;
+                    //打印数组中的读取结果
+                    $display("Completed writing im2col. Dumping contents:");
+                    for (pi = 0; pi < N; pi = pi + 1) begin
+                        for (ph = 0; ph < IMG_H; ph = ph + 1) begin
+                            for (pw = 0; pw < IMG_W; pw = pw + 1) begin
+                                for (pc = 0; pc < IMG_C; pc = pc + 1) begin
+                                    $display("im2col[%0d][%0d][%0d][%0d] = %0h", pi, ph, pw, pc, feature_map[pi][ph][pw][pc]);
+                                end
+                            end
+                        end
+                    end
+                end
                 WEIGHT_READ: begin
                     weight_map[fn_w][fh_w_cnt][fw_w_cnt][ch_w_cnt] <= data_rd;
                     $display("Read Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h", fn_w, fh_w_cnt, fw_w_cnt, ch_w_cnt, data_rd);

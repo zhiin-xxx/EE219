@@ -261,8 +261,8 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->__Vdlyvlsb__pe_top__DOT__X_buffer__v11 = 0;
     vlSelf->__Vdlyvval__pe_top__DOT__X_buffer__v11 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvset__pe_top__DOT__X_buffer__v11 = 0;
-    vlSelf->__Vdly__pe_top__DOT__im2col_done = VL_RAND_RESET_I(1);
     vlSelf->__Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg = VL_RAND_RESET_I(32);
+    vlSelf->__Vdly__pe_top__DOT__im2col_done = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigrprev__TOP__clk = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__im2col_done = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_systolic = VL_RAND_RESET_I(1);

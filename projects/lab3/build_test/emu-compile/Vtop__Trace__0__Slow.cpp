@@ -170,6 +170,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+249,"WEIGHT_STORE", false,-1, 2,0);
     tracep->declBus(c+250,"QUIT", false,-1, 2,0);
     tracep->declBus(c+251,"INPUT_LATENCY", false,-1, 2,0);
+    tracep->declBus(c+252,"INPUT_LATENCY_WEIGHT", false,-1, 2,0);
     tracep->declBus(c+76,"pi", false,-1, 31,0);
     tracep->declBus(c+77,"ph", false,-1, 31,0);
     tracep->declBus(c+78,"pw", false,-1, 31,0);
@@ -186,8 +187,8 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+227,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+217,"clk", false,-1);
     tracep->declBit(c+213,"rst_n", false,-1);
-    tracep->declBus(c+252,"M", false,-1, 31,0);
-    tracep->declBus(c+253,"N", false,-1, 31,0);
+    tracep->declBus(c+253,"M", false,-1, 31,0);
+    tracep->declBus(c+254,"N", false,-1, 31,0);
     tracep->declBus(c+226,"K", false,-1, 31,0);
     tracep->declArray(c+1,"X", false,-1, 767,0);
     tracep->declArray(c+25,"W", false,-1, 255,0);
@@ -352,6 +353,7 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullCData(oldp+249,(4U),3);
     bufp->fullCData(oldp+250,(5U),3);
     bufp->fullCData(oldp+251,(6U),3);
-    bufp->fullIData(oldp+252,(3U),32);
-    bufp->fullIData(oldp+253,(4U),32);
+    bufp->fullCData(oldp+252,(7U),3);
+    bufp->fullIData(oldp+253,(3U),32);
+    bufp->fullIData(oldp+254,(4U),32);
 }
