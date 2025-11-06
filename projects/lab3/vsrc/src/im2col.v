@@ -228,12 +228,10 @@ module im2col #(
                     //打印数组中的读取结果
                     $display("Completed writing im2col. Dumping contents:");
                     for (pi = 0; pi < N; pi = pi + 1) begin
-                        for (ph = 0; ph < IMG_H; ph = ph + 1) begin
-                            for (pw = 0; pw < IMG_W; pw = pw + 1) begin
-                                for (pc = 0; pc < IMG_C; pc = pc + 1) begin
-                                    $display("im2col[%0d][%0d][%0d][%0d] = %0h", pi, ph, pw, pc, feature_map[pi][ph][pw][pc]);
+                        for (ph = 0; ph < IMG_H*IMG_W*IMG_C; ph = ph + 1) begin
+                                for (pc = 0; pc < IMG_H*IMG_W; pc = pc + 1) begin
+                                    $display("im2col[%0d][%0d][%0d] = %0h", pi, ph, pc, feature_map[pi][ph][pc]);
                                 end
-                            end
                         end
                     end
                 end
