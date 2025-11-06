@@ -178,8 +178,10 @@ module im2col #(
                         val = {DATA_WIDTH{1'b0}};
 
                     data_wr_reg <= val;
-                    if(mem_wr_en==0)
+                    if(mem_wr_en==0) begin
                         mem_wr_en <= 1;
+                        addr_wr_reg <= IM2COL_BASE;
+                    end
                     $display("Write Im2Col: N=%d, OH=%d, OW=%d, FH=%d, FW=%d, CH=%d, SrcH=%d, SrcW=%d, Data=%h,ADDR=%h", 
                             n_s, oh_cnt, ow_cnt, fh_cnt, fw_cnt, ch_cnt, src_h, src_w, val, addr_wr_reg);
                     if (fw_cnt == FILTER_SIZE-1) begin

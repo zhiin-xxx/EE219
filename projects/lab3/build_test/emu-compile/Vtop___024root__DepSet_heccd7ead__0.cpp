@@ -539,6 +539,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                 vlSelf->pe_top__DOT__im2col__DOT__data_wr_reg 
                     = vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val;
                 if ((1U & (~ (IData)(vlSelf->pe_top__DOT__mem_wr_en)))) {
+                    __Vdly__pe_top__DOT__im2col__DOT__addr_wr_reg = 0x2000U;
                     __Vdly__pe_top__DOT__mem_wr_en = 1U;
                 }
                 VL_WRITEF("Write Im2Col: N=%1#, OH=%1#, OW=%1#, FH=%1#, FW=%1#, CH=%1#, SrcH=%11d, SrcW=%11d, Data=%x,ADDR=%x\n",
