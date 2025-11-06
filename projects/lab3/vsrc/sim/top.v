@@ -129,9 +129,9 @@ always@(posedge clk) begin
             if (im2col_done) begin
             $display("Completed writing im2col. Dumping contents:");
                 for (ph = 0; ph < N; ph = ph + 1) begin
-                        for (pc = 0; pc < M; pc = pc + 1) begin
-                            $display("im2col[%0d][%0d] = %0h",ph, pc, mem[IM2COL_BASE+ph*M+pc]);
-                        end
+                    for (pc = 0; pc < M; pc = pc + 1) begin
+                        $display("im2col[%0d][%0d] = %0h",ph, pc, mem[IM2COL_BASE+ph*M+pc]);
+                    end
                 end
                 $writememh("../mem/mem_out.txt", mem);
                 state       <= `STATE_SYSTOLIC;
