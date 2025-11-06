@@ -107,7 +107,7 @@ module im2col #(
             done <= 0;
             mem_wr_en <= 0;
             addr_wr_reg <= IM2COL_BASE;
-            // data_wr_reg <= 0;
+            data_wr_reg <= 0;
             addr_rd_reg <= IMG_BASE;
         end else begin
             case(state)
@@ -150,23 +150,34 @@ module im2col #(
                     // do nothing, just wait one cycle
                     state <= INPUT_STORE;
                     //打印数组中的读取结果
-                    // $display("Completed reading feature_map. Dumping contents:");
-                    // for (pi = 0; pi < N; pi = pi + 1) begin
-                    //     for (ph = 0; ph < IMG_H; ph = ph + 1) begin
-                    //         for (pw = 0; pw < IMG_W; pw = pw + 1) begin
-                    //             for (pc = 0; pc < IMG_C; pc = pc + 1) begin
-                    //                 $display("feature_map[%0d][%0d][%0d][%0d] = %0h", pi, ph, pw, pc, feature_map[pi][ph][pw][pc]);
-                    //             end
-                    //         end
-                    //     end
-                    // end
+                    $display("Completed reading feature_map. Dumping contents:");
+                    for (pi = 0; pi < N; pi = pi + 1) begin
+                        for (ph = 0; ph < IMG_H; ph = ph + 1) begin
+                            for (pw = 0; pw < IMG_W; pw = pw + 1) begin
+                                for (pc = 0; pc < IMG_C; pc = pc + 1) begin
+                                    $display("feature_map[%0d][%0d][%0d][%0d] = %0h", pi, ph, pw, pc, feature_map[pi][ph][pw][pc]);
+                                end
+                            end
+                        end
+                    end
                 end
                 INPUT_STORE: begin
                     integer src_h;
                     integer src_w;
                     reg [DATA_WIDTH-1:0] val;
 
-                    assign data_wr_reg = val;
+                    src_h = {{(32-OUT_H_WIDTH){1'b0}}, oh_cnt} + 
+                            {{(32-FILTER_WIDTH){1'b0}}, fh_cnt} - PADDING;
+                    src_w = {{(32-OUT_W_WIDTH){1'b0}}, ow_cnt} + 
+                            {{(32-FILTER_WIDTH){1'b0}}, fw_cnt} - PADDING;
+                    // $display("Calculating SrcH and SrcW: OH=%d, OW=%d, FH=%d, FW=%d => SrcH=%d, SrcW=%d", 
+                            //  oh_cnt, ow_cnt, fh_cnt, fw_cnt, src_h, src_w);
+                    if (src_h >= 0 && src_h < IMG_H && src_w >= 0 && src_w < IMG_W)
+                        val = feature_map[n_s][src_h][src_w][ch_cnt];
+                    else
+                        val = {DATA_WIDTH{1'b0}};
+
+                    data_wr_reg <= val;
                     if(mem_wr_en==0)
                         mem_wr_en <= 1;
                     else begin
@@ -211,8 +222,6 @@ module im2col #(
                             addr_wr_reg<= addr_wr_reg + 1;
                         end
                     end
-
-                    
                 end
                 INPUT_LATENCY_WEIGHT: begin
                     // do nothing, just wait one cycle
@@ -252,7 +261,7 @@ module im2col #(
                 end
 
                 WEIGHT_STORE: begin
-                    assign data_wr_reg = weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
+                    data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
                     if(mem_wr_en==0)
                         mem_wr_en <= 1;
                     $display("Write Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h,ADDR=%h", fn_s, fh_s_cnt, fw_s_cnt, ch_s_cnt, weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt], addr_wr_reg);
