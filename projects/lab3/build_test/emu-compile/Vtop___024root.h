@@ -109,6 +109,10 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__im2col__DOT__addr_rd_reg;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__addr_wr_reg;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__data_wr_reg;
+        IData/*31:0*/ pe_top__DOT__im2col__DOT__pi;
+        IData/*31:0*/ pe_top__DOT__im2col__DOT__ph;
+        IData/*31:0*/ pe_top__DOT__im2col__DOT__pw;
+        IData/*31:0*/ pe_top__DOT__im2col__DOT__pc;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val;
@@ -141,6 +145,8 @@ class Vtop___024root final : public VerilatedModule {
         VlUnpacked<VlWide<8>/*255:0*/, 4> pe_top__DOT__W_buffer;
         VlUnpacked<IData/*31:0*/, 20480> pe_top__DOT__mem;
         VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 4>, 1>, 3>, 1> pe_top__DOT__im2col__DOT__feature_map;
+    };
+    struct {
         VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 4>, 1>, 1>, 2> pe_top__DOT__im2col__DOT__weight_map;
         VlUnpacked<CData/*0:0*/, 5> __Vm_traceActivity;
     };
