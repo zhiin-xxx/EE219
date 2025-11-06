@@ -126,7 +126,6 @@ module im2col #(
                                     n_cnt <= 0;
                                     state <= INPUT_STORE;
                                     addr_rd_reg <= WEIGHT_BASE;
-                                    mem_wr_en <= 1;
                                 end else begin
                                     n_cnt <= n_cnt + 1;
                                     addr_rd_reg <= addr_rd_reg + 1;
@@ -144,7 +143,6 @@ module im2col #(
                         addr_rd_reg <= addr_rd_reg + 1;
                     end
                 end
-
                 INPUT_STORE: begin
                     integer src_h;
                     integer src_w;
@@ -161,6 +159,8 @@ module im2col #(
                         val = {DATA_WIDTH{1'b0}};
 
                     data_wr_reg <= val;
+                    if(mem_wr_en==0)
+                        mem_wr_en <= 1;
                     $display("Write Im2Col: N=%d, OH=%d, OW=%d, FH=%d, FW=%d, CH=%d, SrcH=%d, SrcW=%d, Data=%h,ADDR=%h", 
                              n_s, oh_cnt, ow_cnt, fh_cnt, fw_cnt, ch_cnt, src_h, src_w, val, addr_wr_reg);
                     if (fw_cnt == FILTER_SIZE-1) begin
@@ -216,7 +216,6 @@ module im2col #(
                                 if (fn_w == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
                                     fn_w <= 0;
                                     state <= WEIGHT_STORE;
-                                    mem_wr_en <= 1;
                                     addr_wr_reg <= WEIGHT_BASE;
                                 end else begin
                                     fn_w <= fn_w + 1;
@@ -238,6 +237,8 @@ module im2col #(
 
                 WEIGHT_STORE: begin
                     data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
+                    if(mem_wr_en==0)
+                        mem_wr_en <= 1;
                     $display("Write Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h,ADDR=%h", fn_s, fh_s_cnt, fw_s_cnt, ch_s_cnt, weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt], addr_wr_reg);
                     if (fn_s == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
                         fn_s <= 0;
