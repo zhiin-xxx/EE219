@@ -4,7 +4,7 @@
 # Execute this makefile from the object directory:
 #    make -f Vtop.mk
 
-default: /home/ubuntu/hw/lab3/Lab3/./projects/lab3/build_test/emu
+default: /home/ubuntu/hw/lab3/Lab3/projects/lab3/build_test/emu
 
 ### Constants...
 # Perl executable (from $PERL)
@@ -35,7 +35,7 @@ VM_PREFIX = Vtop
 VM_MODPREFIX = Vtop
 # User CFLAGS (from -CFLAGS on Verilator command line)
 VM_USER_CFLAGS = \
-	-std=c++11 -Wall  -I/home/ubuntu/hw/lab3/Lab3/./projects/lab3/csrc  \
+	-std=c++11 -Wall  -I/home/ubuntu/hw/lab3/Lab3/projects/lab3/csrc  \
 
 # User LDLIBS (from -LDFLAGS on Verilator command line)
 VM_USER_LDLIBS = \
@@ -47,7 +47,7 @@ VM_USER_CLASSES = \
 
 # User .cpp directories (from .cpp's on Verilator command line)
 VM_USER_DIR = \
-	/home/ubuntu/hw/lab3/Lab3/./projects/lab3/csrc \
+	/home/ubuntu/hw/lab3/Lab3/projects/lab3/csrc \
 
 
 ### Default rules...
@@ -59,11 +59,11 @@ include $(VERILATOR_ROOT)/include/verilated.mk
 ### Executable rules... (from --exe)
 VPATH += $(VM_USER_DIR)
 
-main.o: /home/ubuntu/hw/lab3/Lab3/./projects/lab3/csrc/main.cpp
+main.o: /home/ubuntu/hw/lab3/Lab3/projects/lab3/csrc/main.cpp
 	$(OBJCACHE) $(CXX) $(CXXFLAGS) $(CPPFLAGS) $(OPT_FAST) -c -o $@ $<
 
 ### Link rules... (from --exe)
-/home/ubuntu/hw/lab3/Lab3/./projects/lab3/build_test/emu: $(VK_USER_OBJS) $(VK_GLOBAL_OBJS) $(VM_PREFIX)__ALL.a $(VM_HIER_LIBS)
+/home/ubuntu/hw/lab3/Lab3/projects/lab3/build_test/emu: $(VK_USER_OBJS) $(VK_GLOBAL_OBJS) $(VM_PREFIX)__ALL.a $(VM_HIER_LIBS)
 	$(LINK) $(LDFLAGS) $^ $(LOADLIBES) $(LDLIBS) $(LIBS) $(SC_LIBS) -o $@
 
 
