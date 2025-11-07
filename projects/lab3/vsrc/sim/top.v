@@ -135,7 +135,7 @@ always@(posedge clk) begin
                 end
             $display("Completed writing weight. Dumping contents:");
                 for (ph = 0; ph < N; ph = ph + 1) begin
-                    for (pc = 0; pc < FILTER_NUM; pc = pc + 1) begin
+                    for (pc = 0; pc < K; pc = pc + 1) begin
                         $display("weight[%0d][%0d] = %0h",ph, pc, mem[WEIGHT_BASE+ph*FILTER_NUM+pc]);
                     end
                 end

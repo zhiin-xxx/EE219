@@ -83,6 +83,7 @@ class Vtop___024root final : public VerilatedModule {
     struct {
         CData/*0:0*/ __Vtrigrprev__TOP__pe_top__DOT__rst_systolic;
         CData/*0:0*/ __Vtrigrprev__TOP__pe_top__DOT__rst_im2col;
+        CData/*0:0*/ __VactDidInit;
         CData/*0:0*/ __VactContinue;
         SData/*14:0*/ __Vdlyvdim0__pe_top__DOT__mem__v0;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v0;
@@ -123,6 +124,7 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val;
         IData/*31:0*/ pe_top__DOT__im2col__DOT____Vlvbound_h0e1daf2d__0;
         IData/*31:0*/ pe_top__DOT__im2col__DOT____Vlvbound_h3402b646__0;
+        IData/*31:0*/ pe_top__DOT__systolic_array__DOT__i;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__mem__v0;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v0;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v1;
@@ -143,10 +145,13 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v8;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v9;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v10;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v11;
-        IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg;
     };
     struct {
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v11;
+        IData/*31:0*/ __Vdly__pe_top__DOT__X_count;
+        IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg;
+        VlWide<8>/*255:0*/ __Vtrigrprev__TOP__pe_top__DOT__W;
+        VlWide<24>/*767:0*/ __Vtrigrprev__TOP__pe_top__DOT__X;
         IData/*31:0*/ __VactIterCount;
         VlUnpacked<VlWide<24>/*767:0*/, 4> pe_top__DOT__X_buffer;
         VlUnpacked<VlWide<8>/*255:0*/, 4> pe_top__DOT__W_buffer;
@@ -155,8 +160,8 @@ class Vtop___024root final : public VerilatedModule {
         VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 4>, 1>, 1>, 2> pe_top__DOT__im2col__DOT__weight_map;
         VlUnpacked<CData/*0:0*/, 5> __Vm_traceActivity;
     };
-    VlTriggerVec<4> __VactTriggered;
-    VlTriggerVec<4> __VnbaTriggered;
+    VlTriggerVec<5> __VactTriggered;
+    VlTriggerVec<5> __VnbaTriggered;
 
     // INTERNAL VARIABLES
     Vtop__Syms* const vlSymsp;
