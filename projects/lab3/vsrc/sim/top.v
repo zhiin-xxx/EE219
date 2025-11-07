@@ -214,11 +214,11 @@ always@(posedge clk or negedge rst_systolic) begin
             W   <= W_buffer[X_count];
             $display("Systolic Array Input at time %0t:",$time);
             for(a=0;a<M;a=a+1)begin
-                    $display("X[%0d]=%0h ",a,X[a]);
+                    $display("X[%0d]=%0h ",a,X_buffer[a]);
             end
             $display("------------------");
             for(a=0;a<K;a=a+1)begin
-                    $display("W[%0d]=%0h ",a,W[a]);
+                    $display("W[%0d]=%0h ",a,W_buffer[a]);
             end
         end
         // else begin
