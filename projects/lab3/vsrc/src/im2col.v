@@ -95,7 +95,6 @@ module im2col #(
     localparam INPUT_LATENCY_WEIGHT= 3'd7;
     integer pi, ph, pw, pc;
     reg [1:0] write_phase;
-    localparam WP_IDLE = 2'd0;
     localparam WP_PREP = 2'd1; // 准备 addr/data
     localparam WP_FIRE = 2'd2; // 发起写 (mem_wr_en = 1)
     localparam WP_POST = 2'd3; // 写完成，更新地址/计数器
