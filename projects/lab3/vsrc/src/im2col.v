@@ -153,6 +153,7 @@ module im2col #(
                 INPUT_LATENCY: begin
                     // do nothing, just wait one cycle
                     state <= INPUT_STORE;
+                    write_phase<= WP_PREP;
                     //打印数组中的读取结果
                     $display("Completed reading feature_map. Dumping contents:");
                     for (pi = 0; pi < N; pi = pi + 1) begin
@@ -169,24 +170,29 @@ module im2col #(
                     integer src_h;
                     integer src_w;
                     reg [DATA_WIDTH-1:0] val;
-
-                    src_h = {{(32-OUT_H_WIDTH){1'b0}}, oh_cnt} + 
-                            {{(32-FILTER_WIDTH){1'b0}}, fh_cnt} - PADDING;
-                    src_w = {{(32-OUT_W_WIDTH){1'b0}}, ow_cnt} + 
-                            {{(32-FILTER_WIDTH){1'b0}}, fw_cnt} - PADDING;
-                    // $display("Calculating SrcH and SrcW: OH=%d, OW=%d, FH=%d, FW=%d => SrcH=%d, SrcW=%d", 
-                            //  oh_cnt, ow_cnt, fh_cnt, fw_cnt, src_h, src_w);
-                    if (src_h >= 0 && src_h < IMG_H && src_w >= 0 && src_w < IMG_W)
-                        val = feature_map[n_s][src_h][src_w][ch_cnt];
-                    else
-                        val = {DATA_WIDTH{1'b0}};
-
-                    data_wr_reg <= val;
-                    if(mem_wr_en==0) begin
-                        mem_wr_en <= 1;
-                        addr_wr_reg <= IM2COL_BASE;
-                    end
-                    else begin
+                    case(write_phase)
+                        WP_PREP: begin
+                            // 计算 src_h 和 src_w
+                            src_h = {{(32-OUT_H_WIDTH){1'b0}}, oh_cnt} + 
+                                    {{(32-FILTER_WIDTH){1'b0}}, fh_cnt} - PADDING;
+                            src_w = {{(32-OUT_W_WIDTH){1'b0}}, ow_cnt} + 
+                                    {{(32-FILTER_WIDTH){1'b0}}, fw_cnt} - PADDING;
+                            // $display("Calculating SrcH and SrcW: OH=%d, OW=%d, FH=%d, FW=%d => SrcH=%d, SrcW=%d", 
+                                    //  oh_cnt, ow_cnt, fh_cnt, fw_cnt, src_h, src_w);
+                            if (src_h >= 0 && src_h < IMG_H && src_w >= 0 && src_w < IMG_W)
+                                val = feature_map[n_s][src_h][src_w][ch_cnt];
+                            else
+                                val = {DATA_WIDTH{1'b0}};
+                            data_wr_reg <= val;
+                            write_phase <= WP_FIRE;
+                        end
+                        WP_FIRE: begin
+                            mem_wr_en <= 1;
+                            write_phase <= WP_POST;
+                        end
+                        WP_POST: begin
+                            mem_wr_en <= 0;
+                            write_phase <= WP_PREP;
                             $display("Write Im2Col: N=%d, OH=%d, OW=%d, FH=%d, FW=%d, CH=%d, SrcH=%d, SrcW=%d, Data=%h,ADDR=%h", 
                                     n_s, oh_cnt, ow_cnt, fh_cnt, fw_cnt, ch_cnt, src_h, src_w, val, addr_wr_reg);
                             if (fw_cnt == FILTER_SIZE-1) begin
@@ -227,8 +233,11 @@ module im2col #(
                                 fw_cnt <= fw_cnt + STRIDE;
                                 addr_wr_reg<= addr_wr_reg + 1;
                             end
-                    end
-                    
+                        end
+                        default: begin
+                            // do nothing
+                        end
+                    endcase
                     end
                 INPUT_LATENCY_WEIGHT: begin
                     // do nothing, just wait one cycle
