@@ -195,6 +195,7 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->pe_top__DOT__im2col__DOT__ph = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__im2col__DOT__pw = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__im2col__DOT__pc = VL_RAND_RESET_I(32);
+    vlSelf->pe_top__DOT__im2col__DOT__write_phase = VL_RAND_RESET_I(2);
     vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val = VL_RAND_RESET_I(32);

@@ -94,7 +94,11 @@ module im2col #(
     localparam INPUT_LATENCY= 3'd6;
     localparam INPUT_LATENCY_WEIGHT= 3'd7;
     integer pi, ph, pw, pc;
-
+    reg [1:0] write_phase;
+    localparam WP_IDLE = 2'd0;
+    localparam WP_PREP = 2'd1; // 准备 addr/data
+    localparam WP_FIRE = 2'd2; // 发起写 (mem_wr_en = 1)
+    localparam WP_POST = 2'd3; // 写完成，更新地址/计数器
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
             // 初始化计数器
@@ -183,48 +187,49 @@ module im2col #(
                         addr_wr_reg <= IM2COL_BASE;
                     end
                     else begin
-                        $display("Write Im2Col: N=%d, OH=%d, OW=%d, FH=%d, FW=%d, CH=%d, SrcH=%d, SrcW=%d, Data=%h,ADDR=%h", 
-                                n_s, oh_cnt, ow_cnt, fh_cnt, fw_cnt, ch_cnt, src_h, src_w, val, addr_wr_reg);
-                        if (fw_cnt == FILTER_SIZE-1) begin
-                            fw_cnt <= 0;
-                            if (fh_cnt == FILTER_SIZE-1) begin
-                                fh_cnt <= 0;
-                                if (ow_cnt == OUT_W-1) begin
-                                        ow_cnt <= 0;
-                                    if (oh_cnt == OUT_H-1) begin
-                                            oh_cnt <= 0;
-                                        if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-                                            ch_cnt <= 0;
-                                            if (n_s == N-1) begin
-                                                n_s <= 0;
-                                                state <= INPUT_LATENCY_WEIGHT;
-                                                mem_wr_en <= 0;
+                            $display("Write Im2Col: N=%d, OH=%d, OW=%d, FH=%d, FW=%d, CH=%d, SrcH=%d, SrcW=%d, Data=%h,ADDR=%h", 
+                                    n_s, oh_cnt, ow_cnt, fh_cnt, fw_cnt, ch_cnt, src_h, src_w, val, addr_wr_reg);
+                            if (fw_cnt == FILTER_SIZE-1) begin
+                                fw_cnt <= 0;
+                                if (fh_cnt == FILTER_SIZE-1) begin
+                                    fh_cnt <= 0;
+                                    if (ow_cnt == OUT_W-1) begin
+                                            ow_cnt <= 0;
+                                        if (oh_cnt == OUT_H-1) begin
+                                                oh_cnt <= 0;
+                                            if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                                                ch_cnt <= 0;
+                                                if (n_s == N-1) begin
+                                                    n_s <= 0;
+                                                    state <= INPUT_LATENCY_WEIGHT;
+                                                    mem_wr_en <= 0;
+                                                end else begin
+                                                    n_s <= n_s + 1;
+                                                    addr_wr_reg <= addr_wr_reg + 1;
+                                                end
                                             end else begin
-                                                n_s <= n_s + 1;
+                                                ch_cnt <= ch_cnt + 1;
                                                 addr_wr_reg <= addr_wr_reg + 1;
                                             end
                                         end else begin
-                                            ch_cnt <= ch_cnt + 1;
-                                            addr_wr_reg <= addr_wr_reg + 1;
-                                        end
+                                                oh_cnt <= oh_cnt + 1;
+                                                addr_wr_reg <= addr_wr_reg + 1;
+                                            end
                                     end else begin
-                                            oh_cnt <= oh_cnt + 1;
+                                            ow_cnt <= ow_cnt + 1;
                                             addr_wr_reg <= addr_wr_reg + 1;
                                         end
                                 end else begin
-                                        ow_cnt <= ow_cnt + 1;
-                                        addr_wr_reg <= addr_wr_reg + 1;
-                                    end
+                                    fh_cnt <= fh_cnt + STRIDE;
+                                    addr_wr_reg<= addr_wr_reg + 1;
+                                end
                             end else begin
-                                fh_cnt <= fh_cnt + STRIDE;
+                                fw_cnt <= fw_cnt + STRIDE;
                                 addr_wr_reg<= addr_wr_reg + 1;
                             end
-                        end else begin
-                            fw_cnt <= fw_cnt + STRIDE;
-                            addr_wr_reg<= addr_wr_reg + 1;
-                        end
                     end
-                end
+                    
+                    end
                 INPUT_LATENCY_WEIGHT: begin
                     // do nothing, just wait one cycle
                     state <= WEIGHT_READ;

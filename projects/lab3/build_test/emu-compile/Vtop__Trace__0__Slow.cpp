@@ -179,6 +179,11 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+77,"ph", false,-1, 31,0);
     tracep->declBus(c+78,"pw", false,-1, 31,0);
     tracep->declBus(c+79,"pc", false,-1, 31,0);
+    tracep->declBus(c+257,"write_phase", false,-1, 1,0);
+    tracep->declBus(c+258,"WP_IDLE", false,-1, 1,0);
+    tracep->declBus(c+259,"WP_PREP", false,-1, 1,0);
+    tracep->declBus(c+260,"WP_FIRE", false,-1, 1,0);
+    tracep->declBus(c+261,"WP_POST", false,-1, 1,0);
     tracep->pushNamePrefix("unnamedblk1 ");
     tracep->declBus(c+80,"src_h", false,-1, 31,0);
     tracep->declBus(c+81,"src_w", false,-1, 31,0);
@@ -191,8 +196,8 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+229,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+219,"clk", false,-1);
     tracep->declBit(c+213,"rst_n", false,-1);
-    tracep->declBus(c+257,"M", false,-1, 31,0);
-    tracep->declBus(c+258,"N", false,-1, 31,0);
+    tracep->declBus(c+262,"M", false,-1, 31,0);
+    tracep->declBus(c+263,"N", false,-1, 31,0);
     tracep->declBus(c+228,"K", false,-1, 31,0);
     tracep->declArray(c+1,"X", false,-1, 767,0);
     tracep->declArray(c+25,"W", false,-1, 255,0);
@@ -362,6 +367,11 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullCData(oldp+254,(5U),3);
     bufp->fullCData(oldp+255,(6U),3);
     bufp->fullCData(oldp+256,(7U),3);
-    bufp->fullIData(oldp+257,(3U),32);
-    bufp->fullIData(oldp+258,(4U),32);
+    bufp->fullCData(oldp+257,(vlSelf->pe_top__DOT__im2col__DOT__write_phase),2);
+    bufp->fullCData(oldp+258,(0U),2);
+    bufp->fullCData(oldp+259,(1U),2);
+    bufp->fullCData(oldp+260,(2U),2);
+    bufp->fullCData(oldp+261,(3U),2);
+    bufp->fullIData(oldp+262,(3U),32);
+    bufp->fullIData(oldp+263,(4U),32);
 }

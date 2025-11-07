@@ -44,6 +44,7 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ pe_top__DOT__im2col__DOT__fw_s_cnt;
         CData/*1:0*/ pe_top__DOT__im2col__DOT__ch_s_cnt;
         CData/*2:0*/ pe_top__DOT__im2col__DOT__state;
+        CData/*1:0*/ pe_top__DOT__im2col__DOT__write_phase;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__mem__v0;
         CData/*1:0*/ __Vdly__pe_top__DOT__state;
         CData/*1:0*/ __Vdly__pe_top__DOT__rst_cnt;
@@ -78,9 +79,9 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdly__pe_top__DOT__im2col_done;
         CData/*0:0*/ __Vtrigrprev__TOP__clk;
         CData/*0:0*/ __Vtrigrprev__TOP__pe_top__DOT__im2col_done;
-        CData/*0:0*/ __Vtrigrprev__TOP__pe_top__DOT__rst_systolic;
     };
     struct {
+        CData/*0:0*/ __Vtrigrprev__TOP__pe_top__DOT__rst_systolic;
         CData/*0:0*/ __Vtrigrprev__TOP__pe_top__DOT__rst_im2col;
         CData/*0:0*/ __VactContinue;
         SData/*14:0*/ __Vdlyvdim0__pe_top__DOT__mem__v0;
@@ -144,9 +145,9 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v10;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v11;
         IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg;
-        IData/*31:0*/ __VactIterCount;
     };
     struct {
+        IData/*31:0*/ __VactIterCount;
         VlUnpacked<VlWide<24>/*767:0*/, 4> pe_top__DOT__X_buffer;
         VlUnpacked<VlWide<8>/*255:0*/, 4> pe_top__DOT__W_buffer;
         VlUnpacked<IData/*31:0*/, 20480> pe_top__DOT__mem;
