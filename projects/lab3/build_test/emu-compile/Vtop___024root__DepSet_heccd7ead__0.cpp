@@ -151,20 +151,14 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__2(Vtop___024root* vlSelf) 
     // Init
     IData/*31:0*/ __Vdly__pe_top__DOT__X_count;
     __Vdly__pe_top__DOT__X_count = 0;
-    VlWide<24>/*767:0*/ __Vtemp_hee3b0d18__0;
-    VlWide<24>/*767:0*/ __Vtemp_hee3b0bce__0;
-    VlWide<24>/*767:0*/ __Vtemp_hee3b0c96__0;
-    VlWide<8>/*255:0*/ __Vtemp_he02f21aa__0;
-    VlWide<8>/*255:0*/ __Vtemp_he02f2088__0;
+    VlWide<24>/*767:0*/ __Vtemp_h6b89d38d__1;
+    VlWide<8>/*255:0*/ __Vtemp_h435df845__1;
     // Body
     __Vdly__pe_top__DOT__X_count = vlSelf->pe_top__DOT__X_count;
     if (vlSelf->pe_top__DOT__rst_systolic) {
         __Vdly__pe_top__DOT__X_count = ((IData)(1U) 
                                         + vlSelf->pe_top__DOT__X_count);
         if (VL_UNLIKELY((4U > vlSelf->pe_top__DOT__X_count))) {
-            VL_WRITEF("Systolic Array Input at time %0t:\n",
-                      64,VL_TIME_UNITED_Q(1000),-9);
-            vlSelf->pe_top__DOT__a = 2U;
             vlSelf->pe_top__DOT__X[0U] = vlSelf->pe_top__DOT__X_buffer
                 [(3U & vlSelf->pe_top__DOT__X_count)][0U];
             vlSelf->pe_top__DOT__X[1U] = vlSelf->pe_top__DOT__X_buffer
@@ -213,7 +207,6 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__2(Vtop___024root* vlSelf) 
                 [(3U & vlSelf->pe_top__DOT__X_count)][0x16U];
             vlSelf->pe_top__DOT__X[0x17U] = vlSelf->pe_top__DOT__X_buffer
                 [(3U & vlSelf->pe_top__DOT__X_count)][0x17U];
-            VL_WRITEF("X = ");
             vlSelf->pe_top__DOT__W[0U] = vlSelf->pe_top__DOT__W_buffer
                 [(3U & vlSelf->pe_top__DOT__X_count)][0U];
             vlSelf->pe_top__DOT__W[1U] = vlSelf->pe_top__DOT__W_buffer
@@ -230,188 +223,74 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__2(Vtop___024root* vlSelf) 
                 [(3U & vlSelf->pe_top__DOT__X_count)][6U];
             vlSelf->pe_top__DOT__W[7U] = vlSelf->pe_top__DOT__W_buffer
                 [(3U & vlSelf->pe_top__DOT__X_count)][7U];
-            __Vtemp_hee3b0d18__0[0U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0U];
-            __Vtemp_hee3b0d18__0[1U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][1U];
-            __Vtemp_hee3b0d18__0[2U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][2U];
-            __Vtemp_hee3b0d18__0[3U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][3U];
-            __Vtemp_hee3b0d18__0[4U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][4U];
-            __Vtemp_hee3b0d18__0[5U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][5U];
-            __Vtemp_hee3b0d18__0[6U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][6U];
-            __Vtemp_hee3b0d18__0[7U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][7U];
-            __Vtemp_hee3b0d18__0[8U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][8U];
-            __Vtemp_hee3b0d18__0[9U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][9U];
-            __Vtemp_hee3b0d18__0[0xaU] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0xaU];
-            __Vtemp_hee3b0d18__0[0xbU] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0xbU];
-            __Vtemp_hee3b0d18__0[0xcU] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0xcU];
-            __Vtemp_hee3b0d18__0[0xdU] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0xdU];
-            __Vtemp_hee3b0d18__0[0xeU] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0xeU];
-            __Vtemp_hee3b0d18__0[0xfU] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0xfU];
-            __Vtemp_hee3b0d18__0[0x10U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0x10U];
-            __Vtemp_hee3b0d18__0[0x11U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0x11U];
-            __Vtemp_hee3b0d18__0[0x12U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0x12U];
-            __Vtemp_hee3b0d18__0[0x13U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0x13U];
-            __Vtemp_hee3b0d18__0[0x14U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0x14U];
-            __Vtemp_hee3b0d18__0[0x15U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0x15U];
-            __Vtemp_hee3b0d18__0[0x16U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0x16U];
-            __Vtemp_hee3b0d18__0[0x17U] = vlSelf->pe_top__DOT__X_buffer
-                [0U][0x17U];
-            VL_WRITEF("%08x ",768,__Vtemp_hee3b0d18__0.data());
-            __Vtemp_hee3b0bce__0[0U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0U];
-            __Vtemp_hee3b0bce__0[1U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][1U];
-            __Vtemp_hee3b0bce__0[2U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][2U];
-            __Vtemp_hee3b0bce__0[3U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][3U];
-            __Vtemp_hee3b0bce__0[4U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][4U];
-            __Vtemp_hee3b0bce__0[5U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][5U];
-            __Vtemp_hee3b0bce__0[6U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][6U];
-            __Vtemp_hee3b0bce__0[7U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][7U];
-            __Vtemp_hee3b0bce__0[8U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][8U];
-            __Vtemp_hee3b0bce__0[9U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][9U];
-            __Vtemp_hee3b0bce__0[0xaU] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0xaU];
-            __Vtemp_hee3b0bce__0[0xbU] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0xbU];
-            __Vtemp_hee3b0bce__0[0xcU] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0xcU];
-            __Vtemp_hee3b0bce__0[0xdU] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0xdU];
-            __Vtemp_hee3b0bce__0[0xeU] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0xeU];
-            __Vtemp_hee3b0bce__0[0xfU] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0xfU];
-            __Vtemp_hee3b0bce__0[0x10U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0x10U];
-            __Vtemp_hee3b0bce__0[0x11U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0x11U];
-            __Vtemp_hee3b0bce__0[0x12U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0x12U];
-            __Vtemp_hee3b0bce__0[0x13U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0x13U];
-            __Vtemp_hee3b0bce__0[0x14U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0x14U];
-            __Vtemp_hee3b0bce__0[0x15U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0x15U];
-            __Vtemp_hee3b0bce__0[0x16U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0x16U];
-            __Vtemp_hee3b0bce__0[0x17U] = vlSelf->pe_top__DOT__X_buffer
-                [1U][0x17U];
-            VL_WRITEF("%08x ",768,__Vtemp_hee3b0bce__0.data());
-            __Vtemp_hee3b0c96__0[0U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0U];
-            __Vtemp_hee3b0c96__0[1U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][1U];
-            __Vtemp_hee3b0c96__0[2U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][2U];
-            __Vtemp_hee3b0c96__0[3U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][3U];
-            __Vtemp_hee3b0c96__0[4U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][4U];
-            __Vtemp_hee3b0c96__0[5U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][5U];
-            __Vtemp_hee3b0c96__0[6U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][6U];
-            __Vtemp_hee3b0c96__0[7U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][7U];
-            __Vtemp_hee3b0c96__0[8U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][8U];
-            __Vtemp_hee3b0c96__0[9U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][9U];
-            __Vtemp_hee3b0c96__0[0xaU] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0xaU];
-            __Vtemp_hee3b0c96__0[0xbU] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0xbU];
-            __Vtemp_hee3b0c96__0[0xcU] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0xcU];
-            __Vtemp_hee3b0c96__0[0xdU] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0xdU];
-            __Vtemp_hee3b0c96__0[0xeU] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0xeU];
-            __Vtemp_hee3b0c96__0[0xfU] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0xfU];
-            __Vtemp_hee3b0c96__0[0x10U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0x10U];
-            __Vtemp_hee3b0c96__0[0x11U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0x11U];
-            __Vtemp_hee3b0c96__0[0x12U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0x12U];
-            __Vtemp_hee3b0c96__0[0x13U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0x13U];
-            __Vtemp_hee3b0c96__0[0x14U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0x14U];
-            __Vtemp_hee3b0c96__0[0x15U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0x15U];
-            __Vtemp_hee3b0c96__0[0x16U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0x16U];
-            __Vtemp_hee3b0c96__0[0x17U] = vlSelf->pe_top__DOT__X_buffer
-                [2U][0x17U];
-            VL_WRITEF("%08x \n------------------\nW = ",
-                      768,__Vtemp_hee3b0c96__0.data());
-            __Vtemp_he02f21aa__0[0U] = vlSelf->pe_top__DOT__W_buffer
-                [0U][0U];
-            __Vtemp_he02f21aa__0[1U] = vlSelf->pe_top__DOT__W_buffer
-                [0U][1U];
-            __Vtemp_he02f21aa__0[2U] = vlSelf->pe_top__DOT__W_buffer
-                [0U][2U];
-            __Vtemp_he02f21aa__0[3U] = vlSelf->pe_top__DOT__W_buffer
-                [0U][3U];
-            __Vtemp_he02f21aa__0[4U] = vlSelf->pe_top__DOT__W_buffer
-                [0U][4U];
-            __Vtemp_he02f21aa__0[5U] = vlSelf->pe_top__DOT__W_buffer
-                [0U][5U];
-            __Vtemp_he02f21aa__0[6U] = vlSelf->pe_top__DOT__W_buffer
-                [0U][6U];
-            __Vtemp_he02f21aa__0[7U] = vlSelf->pe_top__DOT__W_buffer
-                [0U][7U];
-            VL_WRITEF("%08x ",256,__Vtemp_he02f21aa__0.data());
-            __Vtemp_he02f2088__0[0U] = vlSelf->pe_top__DOT__W_buffer
-                [1U][0U];
-            __Vtemp_he02f2088__0[1U] = vlSelf->pe_top__DOT__W_buffer
-                [1U][1U];
-            __Vtemp_he02f2088__0[2U] = vlSelf->pe_top__DOT__W_buffer
-                [1U][2U];
-            __Vtemp_he02f2088__0[3U] = vlSelf->pe_top__DOT__W_buffer
-                [1U][3U];
-            __Vtemp_he02f2088__0[4U] = vlSelf->pe_top__DOT__W_buffer
-                [1U][4U];
-            __Vtemp_he02f2088__0[5U] = vlSelf->pe_top__DOT__W_buffer
-                [1U][5U];
-            __Vtemp_he02f2088__0[6U] = vlSelf->pe_top__DOT__W_buffer
-                [1U][6U];
-            __Vtemp_he02f2088__0[7U] = vlSelf->pe_top__DOT__W_buffer
-                [1U][7U];
-            VL_WRITEF("%08x \n",256,__Vtemp_he02f2088__0.data());
+            VL_WRITEF("Systolic Array Input at time %0t:\nX = ",
+                      64,VL_TIME_UNITED_Q(1000),-9);
+            __Vtemp_h6b89d38d__1[0U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0U];
+            __Vtemp_h6b89d38d__1[1U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][1U];
+            __Vtemp_h6b89d38d__1[2U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][2U];
+            __Vtemp_h6b89d38d__1[3U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][3U];
+            __Vtemp_h6b89d38d__1[4U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][4U];
+            __Vtemp_h6b89d38d__1[5U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][5U];
+            __Vtemp_h6b89d38d__1[6U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][6U];
+            __Vtemp_h6b89d38d__1[7U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][7U];
+            __Vtemp_h6b89d38d__1[8U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][8U];
+            __Vtemp_h6b89d38d__1[9U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][9U];
+            __Vtemp_h6b89d38d__1[0xaU] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0xaU];
+            __Vtemp_h6b89d38d__1[0xbU] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0xbU];
+            __Vtemp_h6b89d38d__1[0xcU] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0xcU];
+            __Vtemp_h6b89d38d__1[0xdU] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0xdU];
+            __Vtemp_h6b89d38d__1[0xeU] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0xeU];
+            __Vtemp_h6b89d38d__1[0xfU] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0xfU];
+            __Vtemp_h6b89d38d__1[0x10U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0x10U];
+            __Vtemp_h6b89d38d__1[0x11U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0x11U];
+            __Vtemp_h6b89d38d__1[0x12U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0x12U];
+            __Vtemp_h6b89d38d__1[0x13U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0x13U];
+            __Vtemp_h6b89d38d__1[0x14U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0x14U];
+            __Vtemp_h6b89d38d__1[0x15U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0x15U];
+            __Vtemp_h6b89d38d__1[0x16U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0x16U];
+            __Vtemp_h6b89d38d__1[0x17U] = vlSelf->pe_top__DOT__X_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0x17U];
+            VL_WRITEF("%08x \nW = ",768,__Vtemp_h6b89d38d__1.data());
+            __Vtemp_h435df845__1[0U] = vlSelf->pe_top__DOT__W_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][0U];
+            __Vtemp_h435df845__1[1U] = vlSelf->pe_top__DOT__W_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][1U];
+            __Vtemp_h435df845__1[2U] = vlSelf->pe_top__DOT__W_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][2U];
+            __Vtemp_h435df845__1[3U] = vlSelf->pe_top__DOT__W_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][3U];
+            __Vtemp_h435df845__1[4U] = vlSelf->pe_top__DOT__W_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][4U];
+            __Vtemp_h435df845__1[5U] = vlSelf->pe_top__DOT__W_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][5U];
+            __Vtemp_h435df845__1[6U] = vlSelf->pe_top__DOT__W_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][6U];
+            __Vtemp_h435df845__1[7U] = vlSelf->pe_top__DOT__W_buffer
+                [(3U & vlSelf->pe_top__DOT__X_count)][7U];
+            VL_WRITEF("%08x \n",256,__Vtemp_h435df845__1.data());
         } else if ((7U > vlSelf->pe_top__DOT__X_count)) {
             vlSelf->pe_top__DOT__X[0U] = 0U;
             vlSelf->pe_top__DOT__X[1U] = 0U;

@@ -213,21 +213,13 @@ always@(posedge clk or negedge rst_systolic) begin
             X   <= X_buffer[X_count];  
             W   <= W_buffer[X_count];
             $display("Systolic Array Input at time %0t:", $time);
-
             // 打印 X_buffer
             $write("X = ");
-            for(a = 0; a < M; a = a + 1) begin
-                $write("%08h ", X_buffer[a]);  // 固定 8 位 hex
-            end
+                $write("%08h ", X_buffer[X_count]);  // 固定 8 位 hex
             $display("");  // 换行
-
-            $display("------------------");
-
             // 打印 W_buffer
             $write("W = ");
-            for(a = 0; a < K; a = a + 1) begin
-                $write("%08h ", W_buffer[a]);
-            end
+                $write("%08h ", W_buffer[X_count]);
             $display("");  // 换行
 
         end
