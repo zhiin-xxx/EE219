@@ -256,6 +256,7 @@ module im2col #(
                                 if (fn_w == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
                                     fn_w <= 0;
                                     state <= WEIGHT_STORE;
+                                    write_phase<= WP_PREP;
                                     addr_wr_reg <= WEIGHT_BASE;
                                 end else begin
                                     fn_w <= fn_w + 1;
@@ -274,45 +275,58 @@ module im2col #(
                         addr_rd_reg <= addr_rd_reg + 1;
                     end
                 end
-
                 WEIGHT_STORE: begin
-                    data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
-                    if(mem_wr_en==0)
-                        mem_wr_en <= 1;
-                    $display("Write Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h,ADDR=%h", fn_s, fh_s_cnt, fw_s_cnt, ch_s_cnt, weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt], addr_wr_reg);
-                    if (fn_s == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
-                        fn_s <= 0;
-                        if (fw_s_cnt == FILTER_SIZE-1) begin
-                            fw_s_cnt <= 0;
-                            if (fh_s_cnt == FILTER_SIZE-1) begin
-                                fh_s_cnt <= 0;
-                                if (ch_s_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-                                    ch_s_cnt <= 0;
-                                    done <= 1;
-                                    mem_wr_en <= 0;
-                                    state <= QUIT;
+                    case(write_phase)
+                        WP_PREP:begin
+                            data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
+                            write_phase <= WP_FIRE;
+                        end
+                        WP_FIRE: begin
+                            mem_wr_en <= 1;
+                            write_phase <= WP_POST;
+                        end
+                        WP_POST: begin
+                            mem_wr_en <= 0;
+                            write_phase <= WP_PREP;
+                            $display("Write Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h,ADDR=%h", fn_s, fh_s_cnt, fw_s_cnt, ch_s_cnt, weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt], addr_wr_reg);
+                            if (fn_s == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
+                                fn_s <= 0;
+                                if (fw_s_cnt == FILTER_SIZE-1) begin
+                                    fw_s_cnt <= 0;
+                                    if (fh_s_cnt == FILTER_SIZE-1) begin
+                                        fh_s_cnt <= 0;
+                                        if (ch_s_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                                            ch_s_cnt <= 0;
+                                            done <= 1;
+                                            mem_wr_en <= 0;
+                                            state <= QUIT;
+                                        end else begin
+                                            ch_s_cnt <= ch_s_cnt + 1;
+                                            addr_wr_reg <= addr_wr_reg + 1;
+                                        end
+                                    end else begin
+                                        fh_s_cnt <= fh_s_cnt + 1;
+                                        addr_wr_reg <= addr_wr_reg + 1;
+                                    end
                                 end else begin
-                                    ch_s_cnt <= ch_s_cnt + 1;
+                                    fw_s_cnt <= fw_s_cnt + 1;
                                     addr_wr_reg <= addr_wr_reg + 1;
                                 end
                             end else begin
-                                fh_s_cnt <= fh_s_cnt + 1;
+                                fn_s <= fn_s + 1;
                                 addr_wr_reg <= addr_wr_reg + 1;
                             end
-                        end else begin
-                            fw_s_cnt <= fw_s_cnt + 1;
-                            addr_wr_reg <= addr_wr_reg + 1;
                         end
-                    end else begin
-                        fn_s <= fn_s + 1;
-                        addr_wr_reg <= addr_wr_reg + 1;
-                    end
+                        default: begin
+                            // do nothing
+                        end
+                    endcase
                 end
-
                 default: begin
                     // do nothing
                 end
             endcase
+        
         end
     end
 endmodule
