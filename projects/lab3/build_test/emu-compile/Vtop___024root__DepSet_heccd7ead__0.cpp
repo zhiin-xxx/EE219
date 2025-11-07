@@ -364,32 +364,10 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
     if (vlSelf->pe_top__DOT__rst_im2col) {
         if ((4U & (IData)(vlSelf->pe_top__DOT__im2col__DOT__state))) {
             if ((2U & (IData)(vlSelf->pe_top__DOT__im2col__DOT__state))) {
-                if (VL_LIKELY((1U & (IData)(vlSelf->pe_top__DOT__im2col__DOT__state)))) {
+                if ((1U & (IData)(vlSelf->pe_top__DOT__im2col__DOT__state))) {
                     vlSelf->__Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg 
                         = ((IData)(1U) + vlSelf->pe_top__DOT__im2col__DOT__addr_rd_reg);
                     __Vdly__pe_top__DOT__im2col__DOT__state = 3U;
-                } else {
-                    VL_WRITEF("Completed reading feature_map. Dumping contents:\n");
-                    vlSelf->pe_top__DOT__im2col__DOT__pc = 4U;
-                    vlSelf->pe_top__DOT__im2col__DOT__pw = 1U;
-                    vlSelf->pe_top__DOT__im2col__DOT__ph = 3U;
-                    vlSelf->pe_top__DOT__im2col__DOT__pi = 1U;
-                    __Vdly__pe_top__DOT__im2col__DOT__state = 2U;
-                    __Vdly__pe_top__DOT__im2col__DOT__write_phase = 1U;
-                    VL_WRITEF("feature_map[0][0][0][0] = %0x\nfeature_map[0][0][0][1] = %0x\nfeature_map[0][0][0][2] = %0x\nfeature_map[0][0][0][3] = %0x\nfeature_map[0][1][0][0] = %0x\nfeature_map[0][1][0][1] = %0x\nfeature_map[0][1][0][2] = %0x\nfeature_map[0][1][0][3] = %0x\nfeature_map[0][2][0][0] = %0x\nfeature_map[0][2][0][1] = %0x\nfeature_map[0][2][0][2] = %0x\nfeature_map[0][2][0][3] = %0x\n",
-                              32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][0U][0U][0U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][0U][0U][1U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][0U][0U][2U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][0U][0U][3U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][1U][0U][0U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][1U][0U][1U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][1U][0U][2U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][1U][0U][3U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][2U][0U][0U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][2U][0U][1U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][2U][0U][2U],32,vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                              [0U][2U][0U][3U]);
                 }
             } else if ((1U & (~ (IData)(vlSelf->pe_top__DOT__im2col__DOT__state)))) {
                 if ((1U == (IData)(vlSelf->pe_top__DOT__im2col__DOT__write_phase))) {
@@ -669,7 +647,8 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
                         } else {
                             vlSelf->pe_top__DOT__im2col__DOT__n_cnt = 0U;
                             vlSelf->__Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg = 0x1000U;
-                            __Vdly__pe_top__DOT__im2col__DOT__state = 6U;
+                            __Vdly__pe_top__DOT__im2col__DOT__state = 2U;
+                            __Vdly__pe_top__DOT__im2col__DOT__write_phase = 1U;
                         }
                     } else {
                         __Vdly__pe_top__DOT__im2col__DOT__h_cnt 
