@@ -32,70 +32,6 @@ VL_ATTR_COLD void Vtop___024root___eval_initial(Vtop___024root* vlSelf) {
         = vlSelf->pe_top__DOT__rst_systolic;
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_im2col 
         = vlSelf->pe_top__DOT__rst_im2col;
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__W[0U] = 
-        vlSelf->pe_top__DOT__W[0U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__W[1U] = 
-        vlSelf->pe_top__DOT__W[1U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__W[2U] = 
-        vlSelf->pe_top__DOT__W[2U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__W[3U] = 
-        vlSelf->pe_top__DOT__W[3U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__W[4U] = 
-        vlSelf->pe_top__DOT__W[4U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__W[5U] = 
-        vlSelf->pe_top__DOT__W[5U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__W[6U] = 
-        vlSelf->pe_top__DOT__W[6U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__W[7U] = 
-        vlSelf->pe_top__DOT__W[7U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0U] = 
-        vlSelf->pe_top__DOT__X[0U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[1U] = 
-        vlSelf->pe_top__DOT__X[1U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[2U] = 
-        vlSelf->pe_top__DOT__X[2U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[3U] = 
-        vlSelf->pe_top__DOT__X[3U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[4U] = 
-        vlSelf->pe_top__DOT__X[4U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[5U] = 
-        vlSelf->pe_top__DOT__X[5U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[6U] = 
-        vlSelf->pe_top__DOT__X[6U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[7U] = 
-        vlSelf->pe_top__DOT__X[7U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[8U] = 
-        vlSelf->pe_top__DOT__X[8U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[9U] = 
-        vlSelf->pe_top__DOT__X[9U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0xaU] 
-        = vlSelf->pe_top__DOT__X[0xaU];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0xbU] 
-        = vlSelf->pe_top__DOT__X[0xbU];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0xcU] 
-        = vlSelf->pe_top__DOT__X[0xcU];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0xdU] 
-        = vlSelf->pe_top__DOT__X[0xdU];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0xeU] 
-        = vlSelf->pe_top__DOT__X[0xeU];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0xfU] 
-        = vlSelf->pe_top__DOT__X[0xfU];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0x10U] 
-        = vlSelf->pe_top__DOT__X[0x10U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0x11U] 
-        = vlSelf->pe_top__DOT__X[0x11U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0x12U] 
-        = vlSelf->pe_top__DOT__X[0x12U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0x13U] 
-        = vlSelf->pe_top__DOT__X[0x13U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0x14U] 
-        = vlSelf->pe_top__DOT__X[0x14U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0x15U] 
-        = vlSelf->pe_top__DOT__X[0x15U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0x16U] 
-        = vlSelf->pe_top__DOT__X[0x16U];
-    vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X[0x17U] 
-        = vlSelf->pe_top__DOT__X[0x17U];
 }
 
 VL_ATTR_COLD void Vtop___024root___eval_initial__TOP(Vtop___024root* vlSelf) {
@@ -150,9 +86,6 @@ VL_ATTR_COLD void Vtop___024root___dump_triggers__act(Vtop___024root* vlSelf) {
     if (vlSelf->__VactTriggered.at(3U)) {
         VL_DBG_MSGF("         'act' region trigger index 3 is active: @(posedge clk or negedge pe_top.rst_im2col)\n");
     }
-    if (vlSelf->__VactTriggered.at(4U)) {
-        VL_DBG_MSGF("         'act' region trigger index 4 is active: @([changed] pe_top.W or [changed] pe_top.X)\n");
-    }
 }
 #endif  // VL_DEBUG
 
@@ -176,9 +109,6 @@ VL_ATTR_COLD void Vtop___024root___dump_triggers__nba(Vtop___024root* vlSelf) {
     }
     if (vlSelf->__VnbaTriggered.at(3U)) {
         VL_DBG_MSGF("         'nba' region trigger index 3 is active: @(posedge clk or negedge pe_top.rst_im2col)\n");
-    }
-    if (vlSelf->__VnbaTriggered.at(4U)) {
-        VL_DBG_MSGF("         'nba' region trigger index 4 is active: @([changed] pe_top.W or [changed] pe_top.X)\n");
     }
 }
 #endif  // VL_DEBUG
@@ -218,6 +148,7 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->pe_top__DOT__pw = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__pc = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__X_count = VL_RAND_RESET_I(32);
+    vlSelf->pe_top__DOT__a = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT____Vlvbound_h676f7292__0 = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT____Vlvbound_h2da42aae__0 = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT____Vlvbound_h2daa9b3c__0 = VL_RAND_RESET_I(32);
@@ -271,7 +202,6 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__im2col__DOT____Vlvbound_h0e1daf2d__0 = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__im2col__DOT____Vlvbound_h3402b646__0 = VL_RAND_RESET_I(32);
-    vlSelf->pe_top__DOT__systolic_array__DOT__i = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvdim0__pe_top__DOT__mem__v0 = 0;
     vlSelf->__Vdlyvval__pe_top__DOT__mem__v0 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvset__pe_top__DOT__mem__v0 = 0;
@@ -337,16 +267,12 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->__Vdlyvlsb__pe_top__DOT__X_buffer__v11 = 0;
     vlSelf->__Vdlyvval__pe_top__DOT__X_buffer__v11 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvset__pe_top__DOT__X_buffer__v11 = 0;
-    vlSelf->__Vdly__pe_top__DOT__X_count = VL_RAND_RESET_I(32);
     vlSelf->__Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg = VL_RAND_RESET_I(32);
     vlSelf->__Vdly__pe_top__DOT__im2col_done = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigrprev__TOP__clk = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__im2col_done = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_systolic = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_im2col = VL_RAND_RESET_I(1);
-    VL_RAND_RESET_W(256, vlSelf->__Vtrigrprev__TOP__pe_top__DOT__W);
-    VL_RAND_RESET_W(768, vlSelf->__Vtrigrprev__TOP__pe_top__DOT__X);
-    vlSelf->__VactDidInit = 0;
     for (int __Vi0 = 0; __Vi0 < 5; ++__Vi0) {
         vlSelf->__Vm_traceActivity[__Vi0] = 0;
     }

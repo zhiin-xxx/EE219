@@ -27,16 +27,6 @@ module systolic_array#(
 //     end
 // end
 //print X,W
-integer i;
-  always@(X,W)begin
-      $display("Systolic Array Input at time %0t:",$time);
-      for(i=0;i<M;i=i+1)begin
-            $display("X[%0d]=%0h ",i,X[i]);
-      end
-      $display("------------------");
-      for(i=0;i<K;i=i+1)begin
-              $display("W[%0d]=%0h ",i,W[i]);
-      end
-  end
+
   
 endmodule

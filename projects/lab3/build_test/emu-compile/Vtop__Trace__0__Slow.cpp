@@ -11,9 +11,9 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     // Init
     const int c = vlSymsp->__Vm_baseCode;
     // Body
-    tracep->declBit(c+216,"clk", false,-1);
+    tracep->declBit(c+217,"clk", false,-1);
     tracep->pushNamePrefix("pe_top ");
-    tracep->declBit(c+216,"clk", false,-1);
+    tracep->declBit(c+217,"clk", false,-1);
     tracep->declBus(c+220,"ARRAY_SIZE_M_MAX", false,-1, 31,0);
     tracep->declBus(c+221,"ARRAY_SIZE_N_MAX", false,-1, 31,0);
     tracep->declBus(c+222,"ARRAY_SIZE_K_MAX", false,-1, 31,0);
@@ -32,34 +32,35 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+230,"WEIGHT_BASE", false,-1, 31,0);
     tracep->declBus(c+231,"IM2COL_BASE", false,-1, 31,0);
     tracep->declBus(c+232,"OUTPUT_BASE", false,-1, 31,0);
-    tracep->declArray(c+47,"X", false,-1, 767,0);
-    tracep->declArray(c+71,"W", false,-1, 255,0);
+    tracep->declArray(c+1,"X", false,-1, 767,0);
+    tracep->declArray(c+25,"W", false,-1, 255,0);
     tracep->declArray(c+233,"Y", false,-1, 255,0);
     tracep->declBit(c+241,"mem_w_en", false,-1);
     tracep->declBus(c+242,"mem_addr", false,-1, 31,0);
     for (int i = 0; i < 4; ++i) {
-        tracep->declArray(c+88+i*24,"X_buffer", true,(i+0), 767,0);
+        tracep->declArray(c+81+i*24,"X_buffer", true,(i+0), 767,0);
     }
     for (int i = 0; i < 4; ++i) {
-        tracep->declArray(c+184+i*8,"W_buffer", true,(i+0), 255,0);
+        tracep->declArray(c+177+i*8,"W_buffer", true,(i+0), 255,0);
     }
-    tracep->declBus(c+217,"addr_rd", false,-1, 31,0);
-    tracep->declBus(c+1,"addr_wr", false,-1, 31,0);
-    tracep->declBus(c+80,"data_rd", false,-1, 31,0);
-    tracep->declBus(c+2,"data_wr", false,-1, 31,0);
-    tracep->declBit(c+3,"mem_wr_en", false,-1);
-    tracep->declBit(c+81,"rst_im2col", false,-1);
-    tracep->declBit(c+82,"rst_systolic", false,-1);
-    tracep->declBit(c+218,"im2col_done", false,-1);
+    tracep->declBus(c+218,"addr_rd", false,-1, 31,0);
+    tracep->declBus(c+35,"addr_wr", false,-1, 31,0);
+    tracep->declBus(c+209,"data_rd", false,-1, 31,0);
+    tracep->declBus(c+36,"data_wr", false,-1, 31,0);
+    tracep->declBit(c+37,"mem_wr_en", false,-1);
+    tracep->declBit(c+210,"rst_im2col", false,-1);
+    tracep->declBit(c+211,"rst_systolic", false,-1);
+    tracep->declBit(c+219,"im2col_done", false,-1);
     tracep->declBit(c+243,"systolic_done", false,-1);
-    tracep->declBus(c+83,"state", false,-1, 1,0);
-    tracep->declBit(c+84,"rst_n", false,-1);
-    tracep->declBus(c+85,"rst_cnt", false,-1, 1,0);
+    tracep->declBus(c+212,"state", false,-1, 1,0);
+    tracep->declBit(c+213,"rst_n", false,-1);
+    tracep->declBus(c+214,"rst_cnt", false,-1, 1,0);
     tracep->declBus(c+244,"pi", false,-1, 31,0);
-    tracep->declBus(c+86,"ph", false,-1, 31,0);
+    tracep->declBus(c+215,"ph", false,-1, 31,0);
     tracep->declBus(c+245,"pw", false,-1, 31,0);
-    tracep->declBus(c+87,"pc", false,-1, 31,0);
-    tracep->declBus(c+79,"X_count", false,-1, 31,0);
+    tracep->declBus(c+216,"pc", false,-1, 31,0);
+    tracep->declBus(c+33,"X_count", false,-1, 31,0);
+    tracep->declBus(c+34,"a", false,-1, 31,0);
     tracep->pushNamePrefix("im2col ");
     tracep->declBus(c+223,"IMG_C", false,-1, 31,0);
     tracep->declBus(c+225,"IMG_W", false,-1, 31,0);
@@ -72,38 +73,38 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+231,"IM2COL_BASE", false,-1, 31,0);
     tracep->declBus(c+230,"WEIGHT_BASE", false,-1, 31,0);
     tracep->declBus(c+225,"N", false,-1, 31,0);
-    tracep->declBit(c+216,"clk", false,-1);
-    tracep->declBit(c+81,"rst_n", false,-1);
-    tracep->declBus(c+80,"data_rd", false,-1, 31,0);
-    tracep->declBus(c+2,"data_wr", false,-1, 31,0);
-    tracep->declBus(c+1,"addr_wr", false,-1, 31,0);
-    tracep->declBus(c+217,"addr_rd", false,-1, 31,0);
-    tracep->declBit(c+218,"done", false,-1);
-    tracep->declBit(c+3,"mem_wr_en", false,-1);
+    tracep->declBit(c+217,"clk", false,-1);
+    tracep->declBit(c+210,"rst_n", false,-1);
+    tracep->declBus(c+209,"data_rd", false,-1, 31,0);
+    tracep->declBus(c+36,"data_wr", false,-1, 31,0);
+    tracep->declBus(c+35,"addr_wr", false,-1, 31,0);
+    tracep->declBus(c+218,"addr_rd", false,-1, 31,0);
+    tracep->declBit(c+219,"done", false,-1);
+    tracep->declBit(c+37,"mem_wr_en", false,-1);
     tracep->pushNamePrefix("feature_map");
     tracep->pushNamePrefix("[0]");
     tracep->pushNamePrefix("[0]");
     tracep->pushNamePrefix("[0]");
-    tracep->declBus(c+4,"[0]", false,-1, 31,0);
-    tracep->declBus(c+5,"[1]", false,-1, 31,0);
-    tracep->declBus(c+6,"[2]", false,-1, 31,0);
-    tracep->declBus(c+7,"[3]", false,-1, 31,0);
+    tracep->declBus(c+38,"[0]", false,-1, 31,0);
+    tracep->declBus(c+39,"[1]", false,-1, 31,0);
+    tracep->declBus(c+40,"[2]", false,-1, 31,0);
+    tracep->declBus(c+41,"[3]", false,-1, 31,0);
     tracep->popNamePrefix(1);
     tracep->popNamePrefix(1);
     tracep->pushNamePrefix("[1]");
     tracep->pushNamePrefix("[0]");
-    tracep->declBus(c+8,"[0]", false,-1, 31,0);
-    tracep->declBus(c+9,"[1]", false,-1, 31,0);
-    tracep->declBus(c+10,"[2]", false,-1, 31,0);
-    tracep->declBus(c+11,"[3]", false,-1, 31,0);
+    tracep->declBus(c+42,"[0]", false,-1, 31,0);
+    tracep->declBus(c+43,"[1]", false,-1, 31,0);
+    tracep->declBus(c+44,"[2]", false,-1, 31,0);
+    tracep->declBus(c+45,"[3]", false,-1, 31,0);
     tracep->popNamePrefix(1);
     tracep->popNamePrefix(1);
     tracep->pushNamePrefix("[2]");
     tracep->pushNamePrefix("[0]");
-    tracep->declBus(c+12,"[0]", false,-1, 31,0);
-    tracep->declBus(c+13,"[1]", false,-1, 31,0);
-    tracep->declBus(c+14,"[2]", false,-1, 31,0);
-    tracep->declBus(c+15,"[3]", false,-1, 31,0);
+    tracep->declBus(c+46,"[0]", false,-1, 31,0);
+    tracep->declBus(c+47,"[1]", false,-1, 31,0);
+    tracep->declBus(c+48,"[2]", false,-1, 31,0);
+    tracep->declBus(c+49,"[3]", false,-1, 31,0);
     tracep->popNamePrefix(1);
     tracep->popNamePrefix(1);
     tracep->popNamePrefix(1);
@@ -119,54 +120,54 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+224,"IMG_C_M1", false,-1, 31,0);
     tracep->declBus(c+225,"FILTER_NUM_M1", false,-1, 31,0);
     tracep->declBus(c+246,"FILTER_SIZE_M1", false,-1, 31,0);
-    tracep->declBus(c+16,"n_cnt", false,-1, 0,0);
-    tracep->declBus(c+17,"h_cnt", false,-1, 1,0);
-    tracep->declBus(c+18,"w_cnt", false,-1, 0,0);
-    tracep->declBus(c+19,"c_cnt", false,-1, 1,0);
-    tracep->declBus(c+20,"n_s", false,-1, 0,0);
-    tracep->declBus(c+21,"oh_cnt", false,-1, 1,0);
-    tracep->declBus(c+22,"ow_cnt", false,-1, 0,0);
-    tracep->declBus(c+23,"fh_cnt", false,-1, 0,0);
-    tracep->declBus(c+24,"fw_cnt", false,-1, 0,0);
-    tracep->declBus(c+25,"ch_cnt", false,-1, 1,0);
-    tracep->declBus(c+26,"fh_w_cnt", false,-1, 0,0);
-    tracep->declBus(c+27,"fw_w_cnt", false,-1, 0,0);
-    tracep->declBus(c+28,"ch_w_cnt", false,-1, 1,0);
-    tracep->declBus(c+29,"fn_w", false,-1, 0,0);
-    tracep->declBus(c+30,"fn_s", false,-1, 0,0);
-    tracep->declBus(c+31,"fh_s_cnt", false,-1, 0,0);
-    tracep->declBus(c+32,"fw_s_cnt", false,-1, 0,0);
-    tracep->declBus(c+33,"ch_s_cnt", false,-1, 1,0);
+    tracep->declBus(c+50,"n_cnt", false,-1, 0,0);
+    tracep->declBus(c+51,"h_cnt", false,-1, 1,0);
+    tracep->declBus(c+52,"w_cnt", false,-1, 0,0);
+    tracep->declBus(c+53,"c_cnt", false,-1, 1,0);
+    tracep->declBus(c+54,"n_s", false,-1, 0,0);
+    tracep->declBus(c+55,"oh_cnt", false,-1, 1,0);
+    tracep->declBus(c+56,"ow_cnt", false,-1, 0,0);
+    tracep->declBus(c+57,"fh_cnt", false,-1, 0,0);
+    tracep->declBus(c+58,"fw_cnt", false,-1, 0,0);
+    tracep->declBus(c+59,"ch_cnt", false,-1, 1,0);
+    tracep->declBus(c+60,"fh_w_cnt", false,-1, 0,0);
+    tracep->declBus(c+61,"fw_w_cnt", false,-1, 0,0);
+    tracep->declBus(c+62,"ch_w_cnt", false,-1, 1,0);
+    tracep->declBus(c+63,"fn_w", false,-1, 0,0);
+    tracep->declBus(c+64,"fn_s", false,-1, 0,0);
+    tracep->declBus(c+65,"fh_s_cnt", false,-1, 0,0);
+    tracep->declBus(c+66,"fw_s_cnt", false,-1, 0,0);
+    tracep->declBus(c+67,"ch_s_cnt", false,-1, 1,0);
     tracep->pushNamePrefix("weight_map");
     tracep->pushNamePrefix("[0]");
     tracep->pushNamePrefix("[0]");
     tracep->pushNamePrefix("[0]");
-    tracep->declBus(c+34,"[0]", false,-1, 31,0);
-    tracep->declBus(c+35,"[1]", false,-1, 31,0);
-    tracep->declBus(c+36,"[2]", false,-1, 31,0);
-    tracep->declBus(c+37,"[3]", false,-1, 31,0);
+    tracep->declBus(c+68,"[0]", false,-1, 31,0);
+    tracep->declBus(c+69,"[1]", false,-1, 31,0);
+    tracep->declBus(c+70,"[2]", false,-1, 31,0);
+    tracep->declBus(c+71,"[3]", false,-1, 31,0);
     tracep->popNamePrefix(1);
     tracep->popNamePrefix(1);
     tracep->popNamePrefix(1);
     tracep->pushNamePrefix("[1]");
     tracep->pushNamePrefix("[0]");
     tracep->pushNamePrefix("[0]");
-    tracep->declBus(c+38,"[0]", false,-1, 31,0);
-    tracep->declBus(c+39,"[1]", false,-1, 31,0);
-    tracep->declBus(c+40,"[2]", false,-1, 31,0);
-    tracep->declBus(c+41,"[3]", false,-1, 31,0);
+    tracep->declBus(c+72,"[0]", false,-1, 31,0);
+    tracep->declBus(c+73,"[1]", false,-1, 31,0);
+    tracep->declBus(c+74,"[2]", false,-1, 31,0);
+    tracep->declBus(c+75,"[3]", false,-1, 31,0);
     tracep->popNamePrefix(1);
     tracep->popNamePrefix(1);
     tracep->popNamePrefix(1);
     tracep->popNamePrefix(1);
-    tracep->declBus(c+217,"addr_rd_reg", false,-1, 31,0);
-    tracep->declBus(c+1,"addr_wr_reg", false,-1, 31,0);
-    tracep->declBus(c+2,"data_wr_reg", false,-1, 31,0);
+    tracep->declBus(c+218,"addr_rd_reg", false,-1, 31,0);
+    tracep->declBus(c+35,"addr_wr_reg", false,-1, 31,0);
+    tracep->declBus(c+36,"data_wr_reg", false,-1, 31,0);
     tracep->declBus(c+246,"PADDING", false,-1, 31,0);
     tracep->declBus(c+225,"STRIDE", false,-1, 31,0);
     tracep->declBus(c+224,"OUT_H", false,-1, 31,0);
     tracep->declBus(c+225,"OUT_W", false,-1, 31,0);
-    tracep->declBus(c+42,"state", false,-1, 2,0);
+    tracep->declBus(c+76,"state", false,-1, 2,0);
     tracep->declBus(c+247,"IDLE", false,-1, 2,0);
     tracep->declBus(c+248,"INPUT_READ", false,-1, 2,0);
     tracep->declBus(c+249,"INPUT_STORE", false,-1, 2,0);
@@ -179,32 +180,31 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+256,"ph", false,-1, 31,0);
     tracep->declBus(c+257,"pw", false,-1, 31,0);
     tracep->declBus(c+258,"pc", false,-1, 31,0);
-    tracep->declBus(c+43,"write_phase", false,-1, 1,0);
+    tracep->declBus(c+77,"write_phase", false,-1, 1,0);
     tracep->declBus(c+259,"WP_PREP", false,-1, 1,0);
     tracep->declBus(c+260,"WP_FIRE", false,-1, 1,0);
     tracep->declBus(c+261,"WP_POST", false,-1, 1,0);
     tracep->pushNamePrefix("unnamedblk1 ");
-    tracep->declBus(c+44,"src_h", false,-1, 31,0);
-    tracep->declBus(c+45,"src_w", false,-1, 31,0);
-    tracep->declBus(c+46,"val", false,-1, 31,0);
+    tracep->declBus(c+78,"src_h", false,-1, 31,0);
+    tracep->declBus(c+79,"src_w", false,-1, 31,0);
+    tracep->declBus(c+80,"val", false,-1, 31,0);
     tracep->popNamePrefix(2);
     tracep->pushNamePrefix("systolic_array ");
     tracep->declBus(c+220,"ARRAY_SIZE_M_MAX", false,-1, 31,0);
     tracep->declBus(c+221,"ARRAY_SIZE_N_MAX", false,-1, 31,0);
     tracep->declBus(c+222,"ARRAY_SIZE_K_MAX", false,-1, 31,0);
     tracep->declBus(c+227,"DATA_WIDTH", false,-1, 31,0);
-    tracep->declBit(c+216,"clk", false,-1);
-    tracep->declBit(c+82,"rst_n", false,-1);
+    tracep->declBit(c+217,"clk", false,-1);
+    tracep->declBit(c+211,"rst_n", false,-1);
     tracep->declBus(c+262,"M", false,-1, 31,0);
     tracep->declBus(c+263,"N", false,-1, 31,0);
     tracep->declBus(c+226,"K", false,-1, 31,0);
-    tracep->declArray(c+47,"X", false,-1, 767,0);
-    tracep->declArray(c+71,"W", false,-1, 255,0);
+    tracep->declArray(c+1,"X", false,-1, 767,0);
+    tracep->declArray(c+25,"W", false,-1, 255,0);
     tracep->declArray(c+233,"Y", false,-1, 255,0);
     tracep->declBit(c+241,"mem_w_en", false,-1);
     tracep->declBus(c+242,"mem_addr", false,-1, 31,0);
     tracep->declBit(c+243,"done", false,-1);
-    tracep->declBus(c+219,"i", false,-1, 31,0);
     tracep->popNamePrefix(2);
 }
 
@@ -248,95 +248,95 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     // Init
     uint32_t* const oldp VL_ATTR_UNUSED = bufp->oldp(vlSymsp->__Vm_baseCode);
     // Body
-    bufp->fullIData(oldp+1,(vlSelf->pe_top__DOT__im2col__DOT__addr_wr_reg),32);
-    bufp->fullIData(oldp+2,(vlSelf->pe_top__DOT__im2col__DOT__data_wr_reg),32);
-    bufp->fullBit(oldp+3,(vlSelf->pe_top__DOT__mem_wr_en));
-    bufp->fullIData(oldp+4,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                            [0U][0U][0U][0U]),32);
-    bufp->fullIData(oldp+5,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                            [0U][0U][0U][1U]),32);
-    bufp->fullIData(oldp+6,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                            [0U][0U][0U][2U]),32);
-    bufp->fullIData(oldp+7,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                            [0U][0U][0U][3U]),32);
-    bufp->fullIData(oldp+8,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                            [0U][1U][0U][0U]),32);
-    bufp->fullIData(oldp+9,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                            [0U][1U][0U][1U]),32);
-    bufp->fullIData(oldp+10,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                             [0U][1U][0U][2U]),32);
-    bufp->fullIData(oldp+11,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                             [0U][1U][0U][3U]),32);
-    bufp->fullIData(oldp+12,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                             [0U][2U][0U][0U]),32);
-    bufp->fullIData(oldp+13,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                             [0U][2U][0U][1U]),32);
-    bufp->fullIData(oldp+14,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                             [0U][2U][0U][2U]),32);
-    bufp->fullIData(oldp+15,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
-                             [0U][2U][0U][3U]),32);
-    bufp->fullBit(oldp+16,(vlSelf->pe_top__DOT__im2col__DOT__n_cnt));
-    bufp->fullCData(oldp+17,(vlSelf->pe_top__DOT__im2col__DOT__h_cnt),2);
-    bufp->fullBit(oldp+18,(vlSelf->pe_top__DOT__im2col__DOT__w_cnt));
-    bufp->fullCData(oldp+19,(vlSelf->pe_top__DOT__im2col__DOT__c_cnt),2);
-    bufp->fullBit(oldp+20,(vlSelf->pe_top__DOT__im2col__DOT__n_s));
-    bufp->fullCData(oldp+21,(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt),2);
-    bufp->fullBit(oldp+22,(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt));
-    bufp->fullBit(oldp+23,(vlSelf->pe_top__DOT__im2col__DOT__fh_cnt));
-    bufp->fullBit(oldp+24,(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt));
-    bufp->fullCData(oldp+25,(vlSelf->pe_top__DOT__im2col__DOT__ch_cnt),2);
-    bufp->fullBit(oldp+26,(vlSelf->pe_top__DOT__im2col__DOT__fh_w_cnt));
-    bufp->fullBit(oldp+27,(vlSelf->pe_top__DOT__im2col__DOT__fw_w_cnt));
-    bufp->fullCData(oldp+28,(vlSelf->pe_top__DOT__im2col__DOT__ch_w_cnt),2);
-    bufp->fullBit(oldp+29,(vlSelf->pe_top__DOT__im2col__DOT__fn_w));
-    bufp->fullBit(oldp+30,(vlSelf->pe_top__DOT__im2col__DOT__fn_s));
-    bufp->fullBit(oldp+31,(vlSelf->pe_top__DOT__im2col__DOT__fh_s_cnt));
-    bufp->fullBit(oldp+32,(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt));
-    bufp->fullCData(oldp+33,(vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt),2);
-    bufp->fullIData(oldp+34,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+    bufp->fullWData(oldp+1,(vlSelf->pe_top__DOT__X),768);
+    bufp->fullWData(oldp+25,(vlSelf->pe_top__DOT__W),256);
+    bufp->fullIData(oldp+33,(vlSelf->pe_top__DOT__X_count),32);
+    bufp->fullIData(oldp+34,(vlSelf->pe_top__DOT__a),32);
+    bufp->fullIData(oldp+35,(vlSelf->pe_top__DOT__im2col__DOT__addr_wr_reg),32);
+    bufp->fullIData(oldp+36,(vlSelf->pe_top__DOT__im2col__DOT__data_wr_reg),32);
+    bufp->fullBit(oldp+37,(vlSelf->pe_top__DOT__mem_wr_en));
+    bufp->fullIData(oldp+38,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
                              [0U][0U][0U][0U]),32);
-    bufp->fullIData(oldp+35,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+    bufp->fullIData(oldp+39,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
                              [0U][0U][0U][1U]),32);
-    bufp->fullIData(oldp+36,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+    bufp->fullIData(oldp+40,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
                              [0U][0U][0U][2U]),32);
-    bufp->fullIData(oldp+37,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+    bufp->fullIData(oldp+41,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
                              [0U][0U][0U][3U]),32);
-    bufp->fullIData(oldp+38,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+    bufp->fullIData(oldp+42,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
+                             [0U][1U][0U][0U]),32);
+    bufp->fullIData(oldp+43,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
+                             [0U][1U][0U][1U]),32);
+    bufp->fullIData(oldp+44,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
+                             [0U][1U][0U][2U]),32);
+    bufp->fullIData(oldp+45,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
+                             [0U][1U][0U][3U]),32);
+    bufp->fullIData(oldp+46,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
+                             [0U][2U][0U][0U]),32);
+    bufp->fullIData(oldp+47,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
+                             [0U][2U][0U][1U]),32);
+    bufp->fullIData(oldp+48,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
+                             [0U][2U][0U][2U]),32);
+    bufp->fullIData(oldp+49,(vlSelf->pe_top__DOT__im2col__DOT__feature_map
+                             [0U][2U][0U][3U]),32);
+    bufp->fullBit(oldp+50,(vlSelf->pe_top__DOT__im2col__DOT__n_cnt));
+    bufp->fullCData(oldp+51,(vlSelf->pe_top__DOT__im2col__DOT__h_cnt),2);
+    bufp->fullBit(oldp+52,(vlSelf->pe_top__DOT__im2col__DOT__w_cnt));
+    bufp->fullCData(oldp+53,(vlSelf->pe_top__DOT__im2col__DOT__c_cnt),2);
+    bufp->fullBit(oldp+54,(vlSelf->pe_top__DOT__im2col__DOT__n_s));
+    bufp->fullCData(oldp+55,(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt),2);
+    bufp->fullBit(oldp+56,(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt));
+    bufp->fullBit(oldp+57,(vlSelf->pe_top__DOT__im2col__DOT__fh_cnt));
+    bufp->fullBit(oldp+58,(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt));
+    bufp->fullCData(oldp+59,(vlSelf->pe_top__DOT__im2col__DOT__ch_cnt),2);
+    bufp->fullBit(oldp+60,(vlSelf->pe_top__DOT__im2col__DOT__fh_w_cnt));
+    bufp->fullBit(oldp+61,(vlSelf->pe_top__DOT__im2col__DOT__fw_w_cnt));
+    bufp->fullCData(oldp+62,(vlSelf->pe_top__DOT__im2col__DOT__ch_w_cnt),2);
+    bufp->fullBit(oldp+63,(vlSelf->pe_top__DOT__im2col__DOT__fn_w));
+    bufp->fullBit(oldp+64,(vlSelf->pe_top__DOT__im2col__DOT__fn_s));
+    bufp->fullBit(oldp+65,(vlSelf->pe_top__DOT__im2col__DOT__fh_s_cnt));
+    bufp->fullBit(oldp+66,(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt));
+    bufp->fullCData(oldp+67,(vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt),2);
+    bufp->fullIData(oldp+68,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+                             [0U][0U][0U][0U]),32);
+    bufp->fullIData(oldp+69,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+                             [0U][0U][0U][1U]),32);
+    bufp->fullIData(oldp+70,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+                             [0U][0U][0U][2U]),32);
+    bufp->fullIData(oldp+71,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+                             [0U][0U][0U][3U]),32);
+    bufp->fullIData(oldp+72,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
                              [1U][0U][0U][0U]),32);
-    bufp->fullIData(oldp+39,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+    bufp->fullIData(oldp+73,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
                              [1U][0U][0U][1U]),32);
-    bufp->fullIData(oldp+40,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+    bufp->fullIData(oldp+74,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
                              [1U][0U][0U][2U]),32);
-    bufp->fullIData(oldp+41,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
+    bufp->fullIData(oldp+75,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
                              [1U][0U][0U][3U]),32);
-    bufp->fullCData(oldp+42,(vlSelf->pe_top__DOT__im2col__DOT__state),3);
-    bufp->fullCData(oldp+43,(vlSelf->pe_top__DOT__im2col__DOT__write_phase),2);
-    bufp->fullIData(oldp+44,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h),32);
-    bufp->fullIData(oldp+45,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w),32);
-    bufp->fullIData(oldp+46,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val),32);
-    bufp->fullWData(oldp+47,(vlSelf->pe_top__DOT__X),768);
-    bufp->fullWData(oldp+71,(vlSelf->pe_top__DOT__W),256);
-    bufp->fullIData(oldp+79,(vlSelf->pe_top__DOT__X_count),32);
-    bufp->fullIData(oldp+80,(vlSelf->pe_top__DOT__data_rd),32);
-    bufp->fullBit(oldp+81,(vlSelf->pe_top__DOT__rst_im2col));
-    bufp->fullBit(oldp+82,(vlSelf->pe_top__DOT__rst_systolic));
-    bufp->fullCData(oldp+83,(vlSelf->pe_top__DOT__state),2);
-    bufp->fullBit(oldp+84,(vlSelf->pe_top__DOT__rst_n));
-    bufp->fullCData(oldp+85,(vlSelf->pe_top__DOT__rst_cnt),2);
-    bufp->fullIData(oldp+86,(vlSelf->pe_top__DOT__ph),32);
-    bufp->fullIData(oldp+87,(vlSelf->pe_top__DOT__pc),32);
-    bufp->fullWData(oldp+88,(vlSelf->pe_top__DOT__X_buffer[0]),768);
-    bufp->fullWData(oldp+112,(vlSelf->pe_top__DOT__X_buffer[1]),768);
-    bufp->fullWData(oldp+136,(vlSelf->pe_top__DOT__X_buffer[2]),768);
-    bufp->fullWData(oldp+160,(vlSelf->pe_top__DOT__X_buffer[3]),768);
-    bufp->fullWData(oldp+184,(vlSelf->pe_top__DOT__W_buffer[0]),256);
-    bufp->fullWData(oldp+192,(vlSelf->pe_top__DOT__W_buffer[1]),256);
-    bufp->fullWData(oldp+200,(vlSelf->pe_top__DOT__W_buffer[2]),256);
-    bufp->fullWData(oldp+208,(vlSelf->pe_top__DOT__W_buffer[3]),256);
-    bufp->fullBit(oldp+216,(vlSelf->clk));
-    bufp->fullIData(oldp+217,(vlSelf->pe_top__DOT__im2col__DOT__addr_rd_reg),32);
-    bufp->fullBit(oldp+218,(vlSelf->pe_top__DOT__im2col_done));
-    bufp->fullIData(oldp+219,(vlSelf->pe_top__DOT__systolic_array__DOT__i),32);
+    bufp->fullCData(oldp+76,(vlSelf->pe_top__DOT__im2col__DOT__state),3);
+    bufp->fullCData(oldp+77,(vlSelf->pe_top__DOT__im2col__DOT__write_phase),2);
+    bufp->fullIData(oldp+78,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h),32);
+    bufp->fullIData(oldp+79,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w),32);
+    bufp->fullIData(oldp+80,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val),32);
+    bufp->fullWData(oldp+81,(vlSelf->pe_top__DOT__X_buffer[0]),768);
+    bufp->fullWData(oldp+105,(vlSelf->pe_top__DOT__X_buffer[1]),768);
+    bufp->fullWData(oldp+129,(vlSelf->pe_top__DOT__X_buffer[2]),768);
+    bufp->fullWData(oldp+153,(vlSelf->pe_top__DOT__X_buffer[3]),768);
+    bufp->fullWData(oldp+177,(vlSelf->pe_top__DOT__W_buffer[0]),256);
+    bufp->fullWData(oldp+185,(vlSelf->pe_top__DOT__W_buffer[1]),256);
+    bufp->fullWData(oldp+193,(vlSelf->pe_top__DOT__W_buffer[2]),256);
+    bufp->fullWData(oldp+201,(vlSelf->pe_top__DOT__W_buffer[3]),256);
+    bufp->fullIData(oldp+209,(vlSelf->pe_top__DOT__data_rd),32);
+    bufp->fullBit(oldp+210,(vlSelf->pe_top__DOT__rst_im2col));
+    bufp->fullBit(oldp+211,(vlSelf->pe_top__DOT__rst_systolic));
+    bufp->fullCData(oldp+212,(vlSelf->pe_top__DOT__state),2);
+    bufp->fullBit(oldp+213,(vlSelf->pe_top__DOT__rst_n));
+    bufp->fullCData(oldp+214,(vlSelf->pe_top__DOT__rst_cnt),2);
+    bufp->fullIData(oldp+215,(vlSelf->pe_top__DOT__ph),32);
+    bufp->fullIData(oldp+216,(vlSelf->pe_top__DOT__pc),32);
+    bufp->fullBit(oldp+217,(vlSelf->clk));
+    bufp->fullIData(oldp+218,(vlSelf->pe_top__DOT__im2col__DOT__addr_rd_reg),32);
+    bufp->fullBit(oldp+219,(vlSelf->pe_top__DOT__im2col_done));
     bufp->fullIData(oldp+220,(0x18U),32);
     bufp->fullIData(oldp+221,(0x48U),32);
     bufp->fullIData(oldp+222,(8U),32);

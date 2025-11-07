@@ -199,6 +199,8 @@ for (i = 0; i < N; i = i + 1) begin
 end
 
 reg [31:0] X_count;
+integer a;
+
 always@(posedge clk or negedge rst_systolic) begin
     if (!rst_systolic) begin
         X       <= 0;
@@ -209,7 +211,15 @@ always@(posedge clk or negedge rst_systolic) begin
         X_count <= X_count + 1;
         if (X_count < N) begin
             X   <= X_buffer[X_count];  
-            W   <= W_buffer[X_count];        
+            W   <= W_buffer[X_count];
+            $display("Systolic Array Input at time %0t:",$time);
+            for(a=0;a<M;a=a+1)begin
+                    $display("X[%0d]=%0h ",a,X[a]);
+            end
+            $display("------------------");
+            for(a=0;a<K;a=a+1)begin
+                    $display("W[%0d]=%0h ",a,W[a]);
+            end
         end
         // else begin
         //     X   <= 0;
