@@ -185,13 +185,13 @@ end
 for (i = 0; i < N; i = i + 1) begin
     for (j = 0; j < K; j = j + 1) begin
         always@(posedge im2col_done) begin
-            W_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[WEIGHT_BASE + i*K +j];
+            W_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[WEIGHT_BASE + i*N +j];
         end
     end
 end
 
-for (i = 0; i < N; i = i + 1) begin
-    for (j = 0; j < M; j = j + 1) begin
+for (i = 0; i < M; i = i + 1) begin
+    for (j = 0; j < N; j = j + 1) begin
         always@(posedge im2col_done) begin
             X_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[IM2COL_BASE + i*M +j];
         end

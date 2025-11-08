@@ -198,16 +198,17 @@ module im2col #(
                             write_phase <= WP_PREP;
                             $display("Write Im2Col: N=%d, OH=%d, OW=%d, FH=%d, FW=%d, CH=%d, SrcH=%d, SrcW=%d, Data=%h,ADDR=%h", 
                                     n_s, oh_cnt, ow_cnt, fh_cnt, fw_cnt, ch_cnt, src_h, src_w, val, addr_wr_reg);
-                             if (ow_cnt == W_WIDTH'(OUT_W-1)) begin
-                                    ow_cnt <= 0;
-                                if (oh_cnt == H_WIDTH'(OUT_H-1)) begin
-                                        oh_cnt <= 0;
-                                    if (fw_cnt == FILTER_SIZE-1) begin
-                                        fw_cnt <= 0;
-                                        if (fh_cnt == FILTER_SIZE-1) begin
-                                            fh_cnt <= 0;
-                                            if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-                                                ch_cnt <= 0;
+                             
+                            if (fw_cnt == FILTER_SIZE-1) begin
+                                fw_cnt <= 0;
+                                if (fh_cnt == FILTER_SIZE-1) begin
+                                    fh_cnt <= 0;
+                                    if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                                        ch_cnt <= 0;
+                                        if (ow_cnt == W_WIDTH'(OUT_W-1)) begin
+                                            ow_cnt <= 0;
+                                            if (oh_cnt == H_WIDTH'(OUT_H-1)) begin
+                                                oh_cnt <= 0;
                                                 if (n_s == N-1) begin
                                                     n_s <= 0;
                                                     state <= INPUT_LATENCY_WEIGHT;
@@ -217,29 +218,30 @@ module im2col #(
                                                     addr_wr_reg <= addr_wr_reg + 1;
                                                 end
                                             end else begin
-                                                ch_cnt <= ch_cnt + 1;
+                                                oh_cnt <= oh_cnt + STRIDE;
                                                 addr_wr_reg <= addr_wr_reg + 1;
                                             end
                                         end else begin
-                                            fh_cnt <= fh_cnt + STRIDE;
-                                            addr_wr_reg<= addr_wr_reg + 1;
+                                            ow_cnt <= ow_cnt + STRIDE;
+                                            addr_wr_reg <= addr_wr_reg + 1;
                                         end
                                     end else begin
-                                        fw_cnt <= fw_cnt + STRIDE;
-                                        addr_wr_reg<= addr_wr_reg + 1;
+                                        ch_cnt <= ch_cnt + 1;
+                                        addr_wr_reg <= addr_wr_reg + 1;
                                     end
                                 end else begin
-                                        oh_cnt <= oh_cnt + 1;
-                                        addr_wr_reg <= addr_wr_reg + 1;
-                                                end
-                            end else begin
-                                    ow_cnt <= ow_cnt + 1;
-                                    addr_wr_reg <= addr_wr_reg + 1;
+                                    fh_cnt <= fh_cnt + 1;
+                                    addr_wr_reg<= addr_wr_reg + 1;
                                 end
+                            end else begin
+                                fw_cnt <= fw_cnt + 1;
+                                addr_wr_reg<= addr_wr_reg + 1;
+                            end
+                        
                         end
-                        default: begin
-                            // do nothing
-                        end
+                    default: begin
+                        // do nothing
+                    end
                     endcase
                     end
                 INPUT_LATENCY_WEIGHT: begin
