@@ -231,30 +231,21 @@ always@(posedge clk or negedge rst_systolic) begin
             end
         end
 
-        $display("Systolic Array Input at time %0t:", $time);
-        // 打印 X_buffer 和 W_buffer 注意：直接打印宽向量也可以，但如果想打印当前 X/W 的值也可用下面的方式
-        $write("X = ");
-            // 打印整个 X 的低几段样例（若希望显示全部需循环）
-            for (a = 0; a < M; a = a + 1) begin
-                $write("%08h ", X[a*DATA_WIDTH +: DATA_WIDTH]);
-            end
-        $display("");
+        // 打印完整 X
+        $write("Cycle %0d: X = ", X_count);
+        for (a = 0; a < M; a = a + 1) begin
+            $write("%08h ", X[a*DATA_WIDTH +: DATA_WIDTH]);
+        end
+        $display("");  // 换行
 
-        $write("W = ");
-            for (b = 0; b < K; b = b + 1) begin
-                $write("%08h ", W[b*DATA_WIDTH +: DATA_WIDTH]);
-            end
-        $display("");
+        // 打印完整 W
+        $write("Cycle %0d: W = ", X_count);
+        for (b = 0; b < K; b = b + 1) begin
+            $write("%08h ", W[b*DATA_WIDTH +: DATA_WIDTH]);
+        end
+        $display("");  // 换行
     end
 end
-
-// for (i = 0; i < M; i = i + 1) begin
-//     for (j = 0; j < K; j = j + 1) begin
-//         always@(posedge systolic_done) begin
-//             mem[OUTPUT_BASE + i*K+j] = Y[i*ARRAY_SIZE_K_MAX*DATA_WIDTH+(j+1)*DATA_WIDTH-1 : i*ARRAY_SIZE_K_MAX*DATA_WIDTH+j*DATA_WIDTH];
-//         end
-//     end
-// end
 
 for (j = 0; j < K; j = j + 1) begin
     always@(posedge clk) begin
