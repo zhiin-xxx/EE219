@@ -130,15 +130,15 @@ always@(posedge clk) begin
             rst_systolic    <= 0;
             if (im2col_done) begin
             $display("Completed writing im2col. Dumping contents:");
-                for (ph = 0; ph < N; ph = ph + 1) begin
-                    for (pc = 0; pc < M; pc = pc + 1) begin
-                        $display("im2col[%0d][%0d] = %0h",ph, pc, mem[IM2COL_BASE+ph*M+pc]);
+                for (ph = 0; ph < M; ph = ph + 1) begin
+                    for (pc = 0; pc < N; pc = pc + 1) begin
+                        $display("im2col[%0d][%0d] = %0h",ph, pc, mem[IM2COL_BASE+ph*N+pc]);
                     end
                 end
             $display("Completed writing weight. Dumping contents:");
-                for (ph = 0; ph < N; ph = ph + 1) begin
-                    for (pc = 0; pc < K; pc = pc + 1) begin
-                        $display("weight[%0d][%0d] = %0h",ph, pc, mem[WEIGHT_BASE+ph*FILTER_NUM+pc]);
+                for (ph = 0; ph < K; ph = ph + 1) begin
+                    for (pc = 0; pc < N; pc = pc + 1) begin
+                        $display("weight[%0d][%0d] = %0h",ph, pc, mem[WEIGHT_BASE+ph*N+pc]);
                     end
                 end
                 // $writememh("../mem/mem_out.txt", mem);
@@ -234,8 +234,7 @@ always@(posedge clk or negedge rst_systolic) begin
                 W[b*DATA_WIDTH +: DATA_WIDTH] <= 0;
             end
         end
-        $write("Cycle %0d: a=%0d, X[a] = %08h\n", X_count, a, X[a*DATA_WIDTH +: DATA_WIDTH]);
-
+        
          // 第一行最后一个 PE 完成
         if (X_count == N + K - 2) begin
             done_first_row <= 1;  // 拉高脉冲
