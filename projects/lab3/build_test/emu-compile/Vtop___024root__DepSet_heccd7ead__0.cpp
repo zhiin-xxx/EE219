@@ -11005,7 +11005,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__4(Vtop___024root* vlSelf) 
             VL_WRITEF("Cycle %0#: X = ",32,vlSelf->pe_top__DOT__X_count);
             vlSelf->pe_top__DOT__a = 0xcU;
             vlSelf->pe_top__DOT__b = 2U;
-            VL_WRITEF("%08x ,%10# ,          0%08x ,%10# ,          1%08x ,%10# ,          2%08x ,%10# ,          3%08x ,%10# ,          4%08x ,%10# ,          5%08x ,%10# ,          6%08x ,%10# ,          7%08x ,%10# ,          8%08x ,%10# ,          9%08x ,%10# ,         10%08x ,%10# ,         11\nCycle %0#: W = %08x %08x \n",
+            VL_WRITEF("%08x           0,%10# %08x           1,%10# %08x           2,%10# %08x           3,%10# %08x           4,%10# %08x           5,%10# %08x           6,%10# %08x           7,%10# %08x           8,%10# %08x           9,%10# %08x          10,%10# %08x          11,%10# \nCycle %0#: W = %08x %08x \n",
                       32,vlSelf->pe_top__DOT__X[0U],
                       32,vlSelf->pe_top__DOT__X_count,
                       32,vlSelf->pe_top__DOT__X[1U],

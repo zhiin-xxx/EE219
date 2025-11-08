@@ -245,7 +245,8 @@ always@(posedge clk or negedge rst_systolic) begin
         if(X_count<=20) begin
             $write("Cycle %0d: X = ", X_count);
             for (a = 0; a < M; a = a + 1) begin
-                $write("%08h ,%d ,%d", X[a*DATA_WIDTH +: DATA_WIDTH],X_count,a);
+                $write("%08h ", X[a*DATA_WIDTH +: DATA_WIDTH]);
+                $write("%d,%d ", a, X_count);
             end
             $display("");  // 换行
 
