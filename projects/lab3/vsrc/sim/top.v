@@ -141,7 +141,7 @@ always@(posedge clk) begin
                         $display("weight[%0d][%0d] = %0h",ph, pc, mem[WEIGHT_BASE+ph*FILTER_NUM+pc]);
                     end
                 end
-                $writememh("../mem/mem_out.txt", mem);
+                // $writememh("../mem/mem_out.txt", mem);
                 state       <= `STATE_SYSTOLIC;
             end
             else begin

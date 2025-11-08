@@ -2736,7 +2736,6 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__7(Vtop___024root* vlSelf) 
     VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___nba_sequent__TOP__7\n"); );
     // Init
     VlWide<5>/*159:0*/ __Vtemp_h4d31bc9d__0;
-    VlWide<5>/*159:0*/ __Vtemp_h4d31bc9d__1;
     // Body
     if ((0U == (IData)(vlSelf->pe_top__DOT__state))) {
         vlSelf->__Vdly__pe_top__DOT__rst_im2col = 0U;
@@ -3016,14 +3015,6 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__7(Vtop___024root* vlSelf) 
             VL_WRITEF("weight[17][0] = %0x\nweight[17][1] = %0x\n",
                       32,vlSelf->pe_top__DOT__mem[0x1022U],
                       32,vlSelf->pe_top__DOT__mem[0x1023U]);
-            __Vtemp_h4d31bc9d__0[0U] = 0x2e747874U;
-            __Vtemp_h4d31bc9d__0[1U] = 0x5f6f7574U;
-            __Vtemp_h4d31bc9d__0[2U] = 0x2f6d656dU;
-            __Vtemp_h4d31bc9d__0[3U] = 0x2f6d656dU;
-            __Vtemp_h4d31bc9d__0[4U] = 0x2e2eU;
-            VL_WRITEMEM_N(true, 32, 20480, 0, VL_CVT_PACK_STR_NW(5, __Vtemp_h4d31bc9d__0)
-                          ,  &(vlSelf->pe_top__DOT__mem)
-                          , 0, ~0ULL);
         } else {
             vlSelf->__Vdly__pe_top__DOT__state = 1U;
         }
@@ -3031,12 +3022,12 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__7(Vtop___024root* vlSelf) 
         vlSelf->__Vdly__pe_top__DOT__rst_im2col = 0U;
         vlSelf->pe_top__DOT__rst_systolic = 1U;
         if (VL_UNLIKELY(vlSelf->pe_top__DOT__systolic_done)) {
-            __Vtemp_h4d31bc9d__1[0U] = 0x2e747874U;
-            __Vtemp_h4d31bc9d__1[1U] = 0x5f6f7574U;
-            __Vtemp_h4d31bc9d__1[2U] = 0x2f6d656dU;
-            __Vtemp_h4d31bc9d__1[3U] = 0x2f6d656dU;
-            __Vtemp_h4d31bc9d__1[4U] = 0x2e2eU;
-            VL_WRITEMEM_N(true, 32, 20480, 0, VL_CVT_PACK_STR_NW(5, __Vtemp_h4d31bc9d__1)
+            __Vtemp_h4d31bc9d__0[0U] = 0x2e747874U;
+            __Vtemp_h4d31bc9d__0[1U] = 0x5f6f7574U;
+            __Vtemp_h4d31bc9d__0[2U] = 0x2f6d656dU;
+            __Vtemp_h4d31bc9d__0[3U] = 0x2f6d656dU;
+            __Vtemp_h4d31bc9d__0[4U] = 0x2e2eU;
+            VL_WRITEMEM_N(true, 32, 20480, 0, VL_CVT_PACK_STR_NW(5, __Vtemp_h4d31bc9d__0)
                           ,  &(vlSelf->pe_top__DOT__mem)
                           , 0, ~0ULL);
             vlSelf->__Vdly__pe_top__DOT__state = 0U;
