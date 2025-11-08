@@ -1773,8 +1773,6 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
     __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v160 = 0;
     IData/*31:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__x_out_arr__v161;
     __Vdlyvval__pe_top__DOT__systolic_array__DOT__x_out_arr__v161 = 0;
-    IData/*31:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v161;
-    __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v161 = 0;
     IData/*31:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__x_out_arr__v162;
     __Vdlyvval__pe_top__DOT__systolic_array__DOT__x_out_arr__v162 = 0;
     IData/*31:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__x_out_arr__v163;
@@ -4178,7 +4176,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
             = vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__19__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__w_out;
         __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v160 
             = vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__0__KET____DOT__PE_inst__DOT__w_out;
-        __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v161 
+        vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v161 
             = vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__w_out;
         vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v162 
             = vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__w_out;
@@ -5146,7 +5144,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
         __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v158 = 0U;
         __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v159 = 0U;
         __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v160 = 0U;
-        __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v161 = 0U;
+        vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v161 = 0U;
         vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v162 = 0U;
         vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v163 = 0U;
         vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v164 = 0U;
@@ -6066,6 +6064,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
             }
         } else {
             vlSelf->pe_top__DOT__mem_w_en = 0U;
+            vlSelf->__Vdly__pe_top__DOT__systolic_done = 1U;
         }
     } else {
         vlSelf->pe_top__DOT__systolic_array__DOT__jj = 8U;
@@ -6783,8 +6782,6 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__3(Vtop___024root* vlSelf) 
         = __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v159;
     vlSelf->pe_top__DOT__systolic_array__DOT__w_out_arr[0x14U][0U] 
         = __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v160;
-    vlSelf->pe_top__DOT__systolic_array__DOT__w_out_arr[0x14U][1U] 
-        = __Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v161;
 }
 
 VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__4(Vtop___024root* vlSelf) {
@@ -6807,6 +6804,8 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__4(Vtop___024root* vlSelf) 
     VlWide<18>/*575:0*/ __Vtemp_hf6e11b6b__0;
     VlWide<18>/*575:0*/ __Vtemp_hf6e11bac__0;
     // Body
+    vlSelf->pe_top__DOT__systolic_array__DOT__w_out_arr[0x14U][1U] 
+        = vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v161;
     vlSelf->pe_top__DOT__systolic_array__DOT__w_out_arr[0x14U][2U] 
         = vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v162;
     vlSelf->pe_top__DOT__systolic_array__DOT__w_out_arr[0x14U][3U] 

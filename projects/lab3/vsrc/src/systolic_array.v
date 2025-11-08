@@ -149,6 +149,7 @@ module systolic_array#(
                 end
             end else begin
                 mem_w_en <= 0;
+                done     <= 1;
             end
         end
     end
