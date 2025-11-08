@@ -11001,7 +11001,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__4(Vtop___024root* vlSelf) 
         vlSelf->pe_top__DOT__b = 2U;
         vlSelf->pe_top__DOT__done_first_row = (0x12U 
                                                == vlSelf->pe_top__DOT__X_count);
-        if (VL_UNLIKELY((0xaU >= vlSelf->pe_top__DOT__X_count))) {
+        if (VL_UNLIKELY((0x14U >= vlSelf->pe_top__DOT__X_count))) {
             VL_WRITEF("Cycle %0#: X = ",32,vlSelf->pe_top__DOT__X_count);
             vlSelf->pe_top__DOT__a = 0xcU;
             vlSelf->pe_top__DOT__b = 2U;
