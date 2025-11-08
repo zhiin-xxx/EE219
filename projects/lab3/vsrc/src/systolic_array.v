@@ -116,7 +116,6 @@ module systolic_array#(
             end else if (write_active) begin
                 // 控制 output_en / bypass
                 mem_w_en <= 1;
-
                 for (ii=0; ii<ARRAY_SIZE_M_MAX; ii=ii+1) begin
                     for (jj=0; jj<ARRAY_SIZE_K_MAX; jj=jj+1) begin
                         if (ii == write_row_idx) begin
@@ -149,7 +148,7 @@ module systolic_array#(
                 end
             end else begin
                 mem_w_en <= 0;
-                done     <= 1;
+                done      <= 1;
             end
         end
     end
