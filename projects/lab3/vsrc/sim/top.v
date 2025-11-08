@@ -246,10 +246,10 @@ always@(posedge clk or negedge rst_systolic) begin
             $write("Cycle %0d: X = ", X_count);
             for (a = 0; a < M; a = a + 1) begin
                 $write("%08h ", X[a*DATA_WIDTH +: DATA_WIDTH]);
-                $write("%d,%d ", a, X_count);
             end
             $display("");  // 换行
-
+            $write("%d,%d ", a, X_count);
+            $display("");  // 换行
             // 打印完整 W
             $write("Cycle %0d: W = ", X_count);
             for (b = 0; b < K; b = b + 1) begin
