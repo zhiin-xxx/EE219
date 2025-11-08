@@ -234,6 +234,7 @@ always@(posedge clk or negedge rst_systolic) begin
                 W[b*DATA_WIDTH +: DATA_WIDTH] <= 0;
             end
         end
+        $write("Cycle %0d: a=%0d, X[a] = %08h\n", X_count, a, X[a*DATA_WIDTH +: DATA_WIDTH]);
 
          // 第一行最后一个 PE 完成
         if (X_count == N + K - 2) begin
@@ -248,8 +249,7 @@ always@(posedge clk or negedge rst_systolic) begin
                 $write("%08h ", X[a*DATA_WIDTH +: DATA_WIDTH]);
             end
             $display("");  // 换行
-            $write("%d,%d ", a, X_count);
-            $display("");  // 换行
+
             // 打印完整 W
             $write("Cycle %0d: W = ", X_count);
             for (b = 0; b < K; b = b + 1) begin
