@@ -61,6 +61,7 @@ reg [1:0] state;
 reg rst_n;
 reg [1:0] rst_cnt;
 integer pi, ph, pw, pc;
+reg done_first_row;
 im2col #(
     .IMG_C(IMG_C),
     .IMG_W(IMG_W),
@@ -99,7 +100,8 @@ systolic_array #(
     .Y          (Y),
     .mem_w_en   (mem_w_en),
     .mem_addr   (mem_addr),
-    .done       (systolic_done)
+    .done       (systolic_done),
+    .done_first_row (done_first_row)
 );
 
 // Memory
@@ -232,6 +234,12 @@ always@(posedge clk or negedge rst_systolic) begin
             end
         end
 
+         // 第一行最后一个 PE 完成
+        if (X_count == N + K - 2) begin
+            done_first_row <= 1;  // 拉高脉冲
+        end else begin
+            done_first_row <= 0;
+        end
         // 打印完整 X
         if(X_count<=10) begin
             $write("Cycle %0d: X = ", X_count);
