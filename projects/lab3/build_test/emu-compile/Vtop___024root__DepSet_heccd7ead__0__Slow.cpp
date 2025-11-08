@@ -20,6 +20,7 @@ VL_ATTR_COLD void Vtop___024root___eval_initial(Vtop___024root* vlSelf) {
     VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___eval_initial\n"); );
     // Body
     Vtop___024root___eval_initial__TOP(vlSelf);
+    vlSelf->__Vm_traceActivity[4U] = 1U;
     vlSelf->__Vm_traceActivity[3U] = 1U;
     vlSelf->__Vm_traceActivity[2U] = 1U;
     vlSelf->__Vm_traceActivity[1U] = 1U;
@@ -264,10 +265,10 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     VL_RAND_RESET_W(256, vlSelf->pe_top__DOT__Y);
     vlSelf->pe_top__DOT__mem_w_en = VL_RAND_RESET_I(1);
     vlSelf->pe_top__DOT__mem_addr = VL_RAND_RESET_I(32);
-    for (int __Vi0 = 0; __Vi0 < 36; ++__Vi0) {
+    for (int __Vi0 = 0; __Vi0 < 18; ++__Vi0) {
         VL_RAND_RESET_W(768, vlSelf->pe_top__DOT__X_buffer[__Vi0]);
     }
-    for (int __Vi0 = 0; __Vi0 < 36; ++__Vi0) {
+    for (int __Vi0 = 0; __Vi0 < 18; ++__Vi0) {
         VL_RAND_RESET_W(256, vlSelf->pe_top__DOT__W_buffer[__Vi0]);
     }
     for (int __Vi0 = 0; __Vi0 < 20480; ++__Vi0) {
@@ -292,36 +293,36 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->pe_top__DOT____Vlvbound_h2da42aae__0 = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT____Vlvbound_h2daa9b3c__0 = VL_RAND_RESET_I(32);
     for (int __Vi0 = 0; __Vi0 < 1; ++__Vi0) {
-        for (int __Vi1 = 0; __Vi1 < 2; ++__Vi1) {
-            for (int __Vi2 = 0; __Vi2 < 3; ++__Vi2) {
-                for (int __Vi3 = 0; __Vi3 < 4; ++__Vi3) {
+        for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
+            for (int __Vi2 = 0; __Vi2 < 4; ++__Vi2) {
+                for (int __Vi3 = 0; __Vi3 < 2; ++__Vi3) {
                     vlSelf->pe_top__DOT__im2col__DOT__feature_map[__Vi0][__Vi1][__Vi2][__Vi3] = VL_RAND_RESET_I(32);
                 }
             }
         }
     }
     vlSelf->pe_top__DOT__im2col__DOT__n_cnt = VL_RAND_RESET_I(1);
-    vlSelf->pe_top__DOT__im2col__DOT__h_cnt = VL_RAND_RESET_I(1);
+    vlSelf->pe_top__DOT__im2col__DOT__h_cnt = VL_RAND_RESET_I(2);
     vlSelf->pe_top__DOT__im2col__DOT__w_cnt = VL_RAND_RESET_I(2);
-    vlSelf->pe_top__DOT__im2col__DOT__c_cnt = VL_RAND_RESET_I(2);
+    vlSelf->pe_top__DOT__im2col__DOT__c_cnt = VL_RAND_RESET_I(1);
     vlSelf->pe_top__DOT__im2col__DOT__n_s = VL_RAND_RESET_I(1);
-    vlSelf->pe_top__DOT__im2col__DOT__oh_cnt = VL_RAND_RESET_I(1);
+    vlSelf->pe_top__DOT__im2col__DOT__oh_cnt = VL_RAND_RESET_I(2);
     vlSelf->pe_top__DOT__im2col__DOT__ow_cnt = VL_RAND_RESET_I(2);
     vlSelf->pe_top__DOT__im2col__DOT__fh_cnt = VL_RAND_RESET_I(2);
     vlSelf->pe_top__DOT__im2col__DOT__fw_cnt = VL_RAND_RESET_I(2);
-    vlSelf->pe_top__DOT__im2col__DOT__ch_cnt = VL_RAND_RESET_I(2);
+    vlSelf->pe_top__DOT__im2col__DOT__ch_cnt = VL_RAND_RESET_I(1);
     vlSelf->pe_top__DOT__im2col__DOT__fh_w_cnt = VL_RAND_RESET_I(2);
     vlSelf->pe_top__DOT__im2col__DOT__fw_w_cnt = VL_RAND_RESET_I(2);
-    vlSelf->pe_top__DOT__im2col__DOT__ch_w_cnt = VL_RAND_RESET_I(2);
+    vlSelf->pe_top__DOT__im2col__DOT__ch_w_cnt = VL_RAND_RESET_I(1);
     vlSelf->pe_top__DOT__im2col__DOT__fn_w = VL_RAND_RESET_I(1);
     vlSelf->pe_top__DOT__im2col__DOT__fn_s = VL_RAND_RESET_I(1);
     vlSelf->pe_top__DOT__im2col__DOT__fh_s_cnt = VL_RAND_RESET_I(2);
     vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt = VL_RAND_RESET_I(2);
-    vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt = VL_RAND_RESET_I(2);
+    vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt = VL_RAND_RESET_I(1);
     for (int __Vi0 = 0; __Vi0 < 2; ++__Vi0) {
         for (int __Vi1 = 0; __Vi1 < 3; ++__Vi1) {
             for (int __Vi2 = 0; __Vi2 < 3; ++__Vi2) {
-                for (int __Vi3 = 0; __Vi3 < 4; ++__Vi3) {
+                for (int __Vi3 = 0; __Vi3 < 2; ++__Vi3) {
                     vlSelf->pe_top__DOT__im2col__DOT__weight_map[__Vi0][__Vi1][__Vi2][__Vi3] = VL_RAND_RESET_I(32);
                 }
             }
@@ -339,8 +340,8 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w = VL_RAND_RESET_I(32);
     vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val = VL_RAND_RESET_I(32);
-    vlSelf->pe_top__DOT__im2col__DOT____Vlvbound_h712340ab__0 = VL_RAND_RESET_I(32);
-    vlSelf->pe_top__DOT__im2col__DOT____Vlvbound_h48ab945f__0 = VL_RAND_RESET_I(32);
+    vlSelf->pe_top__DOT__im2col__DOT____Vlvbound_hd1392156__0 = VL_RAND_RESET_I(32);
+    vlSelf->pe_top__DOT__im2col__DOT____Vlvbound_haae88ade__0 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvdim0__pe_top__DOT__mem__v0 = 0;
     vlSelf->__Vdlyvval__pe_top__DOT__mem__v0 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvset__pe_top__DOT__mem__v0 = 0;
@@ -454,114 +455,6 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v35 = 0;
     vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v35 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v35 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v36 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v36 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v36 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v37 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v37 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v37 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v38 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v38 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v38 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v39 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v39 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v39 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v40 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v40 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v40 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v41 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v41 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v41 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v42 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v42 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v42 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v43 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v43 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v43 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v44 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v44 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v44 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v45 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v45 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v45 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v46 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v46 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v46 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v47 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v47 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v47 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v48 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v48 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v48 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v49 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v49 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v49 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v50 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v50 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v50 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v51 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v51 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v51 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v52 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v52 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v52 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v53 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v53 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v53 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v54 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v54 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v54 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v55 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v55 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v55 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v56 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v56 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v56 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v57 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v57 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v57 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v58 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v58 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v58 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v59 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v59 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v59 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v60 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v60 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v60 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v61 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v61 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v61 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v62 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v62 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v62 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v63 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v63 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v63 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v64 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v64 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v64 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v65 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v65 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v65 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v66 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v66 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v66 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v67 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v67 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v67 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v68 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v68 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v68 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v69 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v69 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v69 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v70 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v70 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v70 = 0;
-    vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v71 = 0;
-    vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v71 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v71 = 0;
     vlSelf->__Vdlyvlsb__pe_top__DOT__X_buffer__v0 = 0;
     vlSelf->__Vdlyvval__pe_top__DOT__X_buffer__v0 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvset__pe_top__DOT__X_buffer__v0 = 0;
@@ -1216,7 +1109,7 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__im2col_done = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_systolic = VL_RAND_RESET_I(1);
     vlSelf->__Vtrigrprev__TOP__pe_top__DOT__rst_im2col = VL_RAND_RESET_I(1);
-    for (int __Vi0 = 0; __Vi0 < 4; ++__Vi0) {
+    for (int __Vi0 = 0; __Vi0 < 5; ++__Vi0) {
         vlSelf->__Vm_traceActivity[__Vi0] = 0;
     }
 }
