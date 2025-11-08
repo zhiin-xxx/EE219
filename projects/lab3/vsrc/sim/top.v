@@ -153,6 +153,7 @@ always@(posedge clk) begin
             rst_systolic    <= 1;
             if (systolic_done) begin
                 state       <= `STATE_IDLE;
+                $writememh("../mem/mem_out.txt", mem);
             end
             else begin
                 state       <= `STATE_SYSTOLIC;
