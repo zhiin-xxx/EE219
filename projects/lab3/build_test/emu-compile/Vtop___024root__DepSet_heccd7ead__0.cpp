@@ -21,7 +21,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) 
     vlSelf->__Vdlyvset__pe_top__DOT__mem__v0 = 0U;
     vlSelf->__Vdly__pe_top__DOT__state = vlSelf->pe_top__DOT__state;
     vlSelf->__Vdly__pe_top__DOT__rst_im2col = vlSelf->pe_top__DOT__rst_im2col;
-    if (vlSelf->pe_top__DOT__mem_w_en) {
+    if (VL_UNLIKELY(vlSelf->pe_top__DOT__mem_w_en)) {
         vlSelf->pe_top__DOT____Vlvbound_h2da42aae__0 
             = vlSelf->pe_top__DOT__systolic_array__DOT__Y_reg[0U];
         if ((0x4fffU >= (0x7fffU & ((IData)(0x3000U) 
@@ -33,6 +33,12 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) 
                                                   << 1U)))] 
                 = vlSelf->pe_top__DOT____Vlvbound_h2da42aae__0;
         }
+        VL_WRITEF("Writing Output: ADDR=%x, DATA=%x\n",
+                  32,((IData)(0x3000U) + (vlSelf->pe_top__DOT__mem_addr 
+                                          << 1U)),32,
+                  vlSelf->pe_top__DOT__systolic_array__DOT__Y_reg[0U]);
+    }
+    if (VL_UNLIKELY(vlSelf->pe_top__DOT__mem_w_en)) {
         vlSelf->pe_top__DOT____Vlvbound_h2daa9b3c__0 
             = vlSelf->pe_top__DOT__systolic_array__DOT__Y_reg[1U];
         if ((0x4fffU >= (0x7fffU & ((IData)(0x3001U) 
@@ -44,6 +50,10 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) 
                                                   << 1U)))] 
                 = vlSelf->pe_top__DOT____Vlvbound_h2daa9b3c__0;
         }
+        VL_WRITEF("Writing Output: ADDR=%x, DATA=%x\n",
+                  32,((IData)(0x3001U) + (vlSelf->pe_top__DOT__mem_addr 
+                                          << 1U)),32,
+                  vlSelf->pe_top__DOT__systolic_array__DOT__Y_reg[1U]);
     }
     if (vlSelf->pe_top__DOT__mem_wr_en) {
         vlSelf->pe_top__DOT____Vlvbound_h676f7292__0 

@@ -263,6 +263,7 @@ for (j = 0; j < K; j = j + 1) begin
     always@(posedge clk) begin
         if (mem_w_en) begin
             mem[OUTPUT_BASE + mem_addr*K+j] = Y[(j+1)*DATA_WIDTH-1 : j*DATA_WIDTH];
+            $display("Writing Output: ADDR=%h, DATA=%h", OUTPUT_BASE + mem_addr*K+j, Y[(j+1)*DATA_WIDTH-1 : j*DATA_WIDTH]);
         end
     end
 end
