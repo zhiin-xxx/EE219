@@ -26,6 +26,8 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__5(Vtop___024root* vlSelf) 
     VlWide<18>/*575:0*/ __Vtemp_hf6e11b6b__0;
     VlWide<18>/*575:0*/ __Vtemp_hf6e11bac__0;
     // Body
+    vlSelf->pe_top__DOT__systolic_array__DOT__x_out_arr[3U][3U] 
+        = vlSelf->pe_top__DOT__systolic_array__DOT____Vcellout__pe_row__BRA__3__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__x_out;
     vlSelf->pe_top__DOT__systolic_array__DOT__x_out_arr[3U][2U] 
         = vlSelf->pe_top__DOT__systolic_array__DOT____Vcellout__pe_row__BRA__3__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__x_out;
     vlSelf->pe_top__DOT__systolic_array__DOT__x_out_arr[3U][1U] 

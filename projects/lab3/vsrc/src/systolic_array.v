@@ -118,7 +118,6 @@ module systolic_array #(
                 end
             end
             write_row_idx <= 0;
-            write_col_idx <= 0;
             write_active  <= 1'b0;
             mem_w_en      <= 1'b0;
             mem_addr      <= 32'b0;
@@ -127,7 +126,6 @@ module systolic_array #(
             if (done_first_row && !write_active) begin
                 write_active  <= 1'b1;
                 write_row_idx <= 0;
-                write_col_idx <= 0;
                 mem_w_en      <= 1'b1;
                 mem_addr      <= 32'b0;
                 done          <= 1'b0;
@@ -147,15 +145,15 @@ module systolic_array #(
                 mem_w_en <= 1'b1;
                 mem_addr <= mem_addr + 1;
 
-                if (write_col_idx + 1 < N) begin
-                    write_col_idx <= write_col_idx + 1;
-                end else begin
-                    write_col_idx <= 0;
-                    if (write_row_idx + 1 < M) begin
-                        write_row_idx <= write_row_idx + 1;
+              // 打印当前行的数据（所有列）
+              $write("[%0t] Row %0d ready: ", $time, write_row_idx);
+              for (jj = 0; jj < K; jj = jj + 1) begin
+                  $write("%0d ", y_out_reg_arr[write_row_idx][jj]);
+              end
+              $display(""); // 换行
+              if (write_row_idx + 1 < M) begin
+                  write_row_idx <= write_row_idx + 1;
 
-                         // 打印准备写入下一行的信息
-            $display("[%0t] Row %0d ready to write, mem_addr=%0d", $time, write_row_idx+1, mem_addr);
                         for (ii = 0; ii < ARRAY_SIZE_M_MAX; ii = ii + 1) begin
                             for (jj = 0; jj < ARRAY_SIZE_K_MAX; jj = jj + 1) begin
                                 if (ii == write_row_idx + 1) begin
@@ -175,7 +173,7 @@ module systolic_array #(
                         mem_w_en     <= 1'b0;
                         done         <= 1'b1;
                     end
-                end
+                
             end else begin
                 mem_w_en <= 1'b0;
             end

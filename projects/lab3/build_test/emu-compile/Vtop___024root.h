@@ -2282,7 +2282,6 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__y_out_reg_arr__v190;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__y_out_reg_arr__v191;
         IData/*31:0*/ __Vdly__pe_top__DOT__systolic_array__DOT__write_row_idx;
-        IData/*31:0*/ __Vdly__pe_top__DOT__systolic_array__DOT__write_col_idx;
         IData/*31:0*/ __Vdly__pe_top__DOT__mem_addr;
         IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg;
         IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__addr_wr_reg;
