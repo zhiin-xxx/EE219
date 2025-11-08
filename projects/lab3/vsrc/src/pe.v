@@ -10,19 +10,15 @@ module pe #(
   input [DATA_WIDTH-1:0] y_in,
   input [DATA_WIDTH-1:0] x_in,
   input [DATA_WIDTH-1:0] w_in,
-  output reg [DATA_WIDTH-1:0] x_out,
-  output reg [DATA_WIDTH-1:0] w_out,
+  output [DATA_WIDTH-1:0] x_out,
+  output [DATA_WIDTH-1:0] w_out,
   output reg [DATA_WIDTH-1:0] y_out
 );
 reg [DATA_WIDTH-1:0] acc; //remember
   always @(posedge clk or negedge rst_n) begin
     if (!rst_n) begin
-      x_out <= 0;
-      w_out <= 0;
       acc<=0;
     end else begin
-      x_out <= x_in;
-      w_out <= w_in;
       acc <= acc + x_in * w_in;
   end
   end
@@ -35,7 +31,9 @@ reg [DATA_WIDTH-1:0] acc; //remember
       y_out = acc; //current value
     else
       y_out = 0;
+
   end
 
-
+  assign x_out= (!rst_n) ? 0 : x_in;
+  assign w_out= (!rst_n) ? 0 : w_in;
 endmodule
