@@ -1131,11 +1131,9 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__2(Vtop___024root* vlSelf) 
     __Vdly__pe_top__DOT__X[0x16U] = vlSelf->pe_top__DOT__X[0x16U];
     __Vdly__pe_top__DOT__X[0x17U] = vlSelf->pe_top__DOT__X[0x17U];
     __Vdly__pe_top__DOT__X_count = vlSelf->pe_top__DOT__X_count;
-    if (VL_UNLIKELY(vlSelf->pe_top__DOT__rst_systolic)) {
+    if (vlSelf->pe_top__DOT__rst_systolic) {
         __Vdly__pe_top__DOT__X_count = ((IData)(1U) 
                                         + vlSelf->pe_top__DOT__X_count);
-        vlSelf->pe_top__DOT__a = 0xcU;
-        vlSelf->pe_top__DOT__b = 2U;
         if ((0x12U > vlSelf->pe_top__DOT__X_count)) {
             __Vtemp_hd621b3bb__0[0U] = vlSelf->pe_top__DOT__X_buffer
                 [0U][0U];
@@ -2053,6 +2051,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__2(Vtop___024root* vlSelf) 
         } else {
             __Vdly__pe_top__DOT__X[0xbU] = 0U;
         }
+        vlSelf->pe_top__DOT__a = 0xcU;
         __Vtemp_h3b5b949f__0[0U] = vlSelf->pe_top__DOT__W_buffer
             [0U][0U];
         __Vtemp_h3b5b949f__0[1U] = vlSelf->pe_top__DOT__W_buffer
@@ -2134,18 +2133,28 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__2(Vtop___024root* vlSelf) 
                                                      - (IData)(1U)) 
                                                     << 5U))))
                                        : 0U);
-        VL_WRITEF("Cycle %0#: X = %08x %08x %08x %08x %08x %08x %08x %08x %08x %08x %08x %08x \nCycle %0#: W = %08x %08x \n",
-                  32,vlSelf->pe_top__DOT__X_count,32,
-                  vlSelf->pe_top__DOT__X[0U],32,vlSelf->pe_top__DOT__X[1U],
-                  32,vlSelf->pe_top__DOT__X[2U],32,
-                  vlSelf->pe_top__DOT__X[3U],32,vlSelf->pe_top__DOT__X[4U],
-                  32,vlSelf->pe_top__DOT__X[5U],32,
-                  vlSelf->pe_top__DOT__X[6U],32,vlSelf->pe_top__DOT__X[7U],
-                  32,vlSelf->pe_top__DOT__X[8U],32,
-                  vlSelf->pe_top__DOT__X[9U],32,vlSelf->pe_top__DOT__X[0xaU],
-                  32,vlSelf->pe_top__DOT__X[0xbU],32,
-                  vlSelf->pe_top__DOT__X_count,32,vlSelf->pe_top__DOT__W[0U],
-                  32,vlSelf->pe_top__DOT__W[1U]);
+        vlSelf->pe_top__DOT__b = 2U;
+        if (VL_UNLIKELY((0xaU >= vlSelf->pe_top__DOT__X_count))) {
+            VL_WRITEF("Cycle %0#: X = ",32,vlSelf->pe_top__DOT__X_count);
+            vlSelf->pe_top__DOT__a = 0xcU;
+            vlSelf->pe_top__DOT__b = 2U;
+            VL_WRITEF("%08x %08x %08x %08x %08x %08x %08x %08x %08x %08x %08x %08x \nCycle %0#: W = %08x %08x \n",
+                      32,vlSelf->pe_top__DOT__X[0U],
+                      32,vlSelf->pe_top__DOT__X[1U],
+                      32,vlSelf->pe_top__DOT__X[2U],
+                      32,vlSelf->pe_top__DOT__X[3U],
+                      32,vlSelf->pe_top__DOT__X[4U],
+                      32,vlSelf->pe_top__DOT__X[5U],
+                      32,vlSelf->pe_top__DOT__X[6U],
+                      32,vlSelf->pe_top__DOT__X[7U],
+                      32,vlSelf->pe_top__DOT__X[8U],
+                      32,vlSelf->pe_top__DOT__X[9U],
+                      32,vlSelf->pe_top__DOT__X[0xaU],
+                      32,vlSelf->pe_top__DOT__X[0xbU],
+                      32,vlSelf->pe_top__DOT__X_count,
+                      32,vlSelf->pe_top__DOT__W[0U],
+                      32,vlSelf->pe_top__DOT__W[1U]);
+        }
     } else {
         __Vdly__pe_top__DOT__X[0U] = 0U;
         __Vdly__pe_top__DOT__X[1U] = 0U;

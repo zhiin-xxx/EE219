@@ -232,18 +232,20 @@ always@(posedge clk or negedge rst_systolic) begin
         end
 
         // 打印完整 X
-        $write("Cycle %0d: X = ", X_count);
-        for (a = 0; a < M; a = a + 1) begin
-            $write("%08h ", X[a*DATA_WIDTH +: DATA_WIDTH]);
-        end
-        $display("");  // 换行
+        if(X_count<=10) begin
+            $write("Cycle %0d: X = ", X_count);
+            for (a = 0; a < M; a = a + 1) begin
+                $write("%08h ", X[a*DATA_WIDTH +: DATA_WIDTH]);
+            end
+            $display("");  // 换行
 
-        // 打印完整 W
-        $write("Cycle %0d: W = ", X_count);
-        for (b = 0; b < K; b = b + 1) begin
-            $write("%08h ", W[b*DATA_WIDTH +: DATA_WIDTH]);
+            // 打印完整 W
+            $write("Cycle %0d: W = ", X_count);
+            for (b = 0; b < K; b = b + 1) begin
+                $write("%08h ", W[b*DATA_WIDTH +: DATA_WIDTH]);
+            end
+            $display("");  // 换行
         end
-        $display("");  // 换行
     end
 end
 
