@@ -134,6 +134,13 @@ module systolic_array#(
                     end
                 end
 
+               // 写入完成，打印当前行数据
+$display("Cycle %0t: Row %0d written: ", $time, write_row_idx);
+for (jj = 0; jj < K; jj = jj + 1) begin
+    $write("%h ", Y_reg[DATA_WIDTH*jj +: DATA_WIDTH]);
+end
+$display("");
+
                 // 下一行
                 if (write_row_idx + 1 < M)
                     write_row_idx <= write_row_idx + 1;

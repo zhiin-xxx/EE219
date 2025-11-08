@@ -11,6 +11,8 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__5(Vtop___024root* vlSelf) 
     Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
     VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___nba_sequent__TOP__5\n"); );
     // Body
+    vlSelf->pe_top__DOT__systolic_array__DOT__w_out_arr[0U][3U] 
+        = vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v3;
     vlSelf->pe_top__DOT__systolic_array__DOT__w_out_arr[0U][4U] 
         = vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v4;
     vlSelf->pe_top__DOT__systolic_array__DOT__w_out_arr[0U][5U] 
