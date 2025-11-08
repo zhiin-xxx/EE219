@@ -44,8 +44,8 @@ wire [DATA_WIDTH*ARRAY_SIZE_K_MAX-1:0]  Y;
 wire                                    mem_w_en;
 wire [31:0]                             mem_addr;
 
-reg [DATA_WIDTH*ARRAY_SIZE_M_MAX-1:0] X_buffer [0:N-1];
-reg [DATA_WIDTH*ARRAY_SIZE_K_MAX-1:0] W_buffer [0:N-1];
+reg [DATA_WIDTH*N-1:0] X_buffer [0:ARRAY_SIZE_M_MAX-1];
+reg [DATA_WIDTH*N-1:0] W_buffer [0:ARRAY_SIZE_K_MAX-1];
 
 genvar i, j, k;
 
@@ -182,10 +182,10 @@ initial begin
     rst_cnt      = 2'b11;
 end
 
-for (i = 0; i < N; i = i + 1) begin
-    for (j = 0; j < K; j = j + 1) begin
+for (i = 0; i < K; i = i + 1) begin
+    for (j = 0; j < N; j = j + 1) begin
         always@(posedge im2col_done) begin
-            W_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[WEIGHT_BASE + i*K +j];
+            W_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[WEIGHT_BASE + i*N +j];
         end
     end
 end
@@ -193,7 +193,8 @@ end
 for (i = 0; i < M; i = i + 1) begin
     for (j = 0; j < N; j = j + 1) begin
         always@(posedge im2col_done) begin
-            X_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[IM2COL_BASE + i*N +j];
+                X_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[IM2COL_BASE + i*N +j];
+
         end
     end
 end

@@ -48,79 +48,43 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__mem__v0;
         CData/*1:0*/ __Vdly__pe_top__DOT__state;
         CData/*1:0*/ __Vdly__pe_top__DOT__rst_cnt;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v0;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v0;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v1;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v1;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v2;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v2;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v3;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v3;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v4;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v4;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v5;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v5;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v6;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v6;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v7;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v7;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v8;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v8;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v9;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v9;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v10;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v10;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v11;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v11;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v12;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v12;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v13;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v13;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v14;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v14;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v15;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v15;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v16;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v17;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v18;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v19;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v20;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v21;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v22;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v23;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v24;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v25;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v26;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v27;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v28;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v29;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v30;
     };
     struct {
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v15;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v16;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v16;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v17;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v17;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v18;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v18;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v19;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v19;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v20;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v20;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v21;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v21;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v22;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v22;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v23;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v23;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v24;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v24;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v25;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v25;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v26;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v26;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v27;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v27;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v28;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v28;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v29;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v29;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v30;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v30;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v31;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v31;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v32;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v32;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v33;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v33;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v34;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v34;
-        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v35;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v35;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v0;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v1;
@@ -145,8 +109,6 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v20;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v21;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v22;
-    };
-    struct {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v23;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v24;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v25;
@@ -183,6 +145,8 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v56;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v57;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v58;
+    };
+    struct {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v59;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v60;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v61;
@@ -211,8 +175,6 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v84;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v85;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v86;
-    };
-    struct {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v87;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v88;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v89;
@@ -249,6 +211,8 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v120;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v121;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v122;
+    };
+    struct {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v123;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v124;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v125;
@@ -277,8 +241,6 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v148;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v149;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v150;
-    };
-    struct {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v151;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v152;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v153;
@@ -315,6 +277,8 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v184;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v185;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v186;
+    };
+    struct {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v187;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v188;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v189;
@@ -343,8 +307,6 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v212;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v213;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v214;
-    };
-    struct {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v215;
         CData/*0:0*/ __Vdly__pe_top__DOT__im2col_done;
         CData/*0:0*/ __Vtrigrprev__TOP__clk;
@@ -353,6 +315,44 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vtrigrprev__TOP__pe_top__DOT__rst_im2col;
         CData/*0:0*/ __VactContinue;
         SData/*14:0*/ __Vdlyvdim0__pe_top__DOT__mem__v0;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v0;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v1;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v2;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v3;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v4;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v5;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v6;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v7;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v8;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v9;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v10;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v11;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v12;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v13;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v14;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v15;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v16;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v17;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v18;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v19;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v20;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v21;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v22;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v23;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v24;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v25;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v26;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v27;
+    };
+    struct {
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v28;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v29;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v30;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v31;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v32;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v33;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v34;
+        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v35;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v0;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v1;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v2;
@@ -575,6 +575,7 @@ class Vtop___024root final : public VerilatedModule {
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v213;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v214;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v215;
+        IData/*31:0*/ pe_top__DOT____Vxrand_h9b47bc05__4;
         IData/*31:0*/ pe_top__DOT____Vxrand_h9b47bc05__3;
         IData/*31:0*/ pe_top__DOT____Vxrand_h9b47bc05__0;
         VlWide<24>/*767:0*/ pe_top__DOT__X;
@@ -606,9 +607,9 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__im2col__DOT____Vlvbound_hd1392156__0;
         IData/*31:0*/ pe_top__DOT__im2col__DOT____Vlvbound_haae88ade__0;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__mem__v0;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v0;
     };
     struct {
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v0;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v1;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v2;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v3;
@@ -672,9 +673,9 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v25;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v26;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v27;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v28;
     };
     struct {
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v28;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v29;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v30;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v31;
@@ -738,9 +739,9 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v89;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v90;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v91;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v92;
     };
     struct {
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v92;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v93;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v94;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v95;
@@ -804,9 +805,9 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v153;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v154;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v155;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v156;
     };
     struct {
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v156;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v157;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v158;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v159;
@@ -868,11 +869,11 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v215;
         IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__addr_rd_reg;
         IData/*31:0*/ __VactIterCount;
-        VlUnpacked<VlWide<24>/*767:0*/, 18> pe_top__DOT__X_buffer;
-        VlUnpacked<VlWide<8>/*255:0*/, 18> pe_top__DOT__W_buffer;
-        VlUnpacked<IData/*31:0*/, 20480> pe_top__DOT__mem;
+        VlUnpacked<VlWide<18>/*575:0*/, 24> pe_top__DOT__X_buffer;
+        VlUnpacked<VlWide<18>/*575:0*/, 8> pe_top__DOT__W_buffer;
     };
     struct {
+        VlUnpacked<IData/*31:0*/, 20480> pe_top__DOT__mem;
         VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 2>, 4>, 3>, 1> pe_top__DOT__im2col__DOT__feature_map;
         VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 2>, 3>, 3>, 2> pe_top__DOT__im2col__DOT__weight_map;
         VlUnpacked<CData/*0:0*/, 5> __Vm_traceActivity;
