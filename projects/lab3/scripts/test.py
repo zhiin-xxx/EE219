@@ -96,6 +96,19 @@ def main():
     
     im2col_groundtruth,_ = im2col_fun(input_nchw,FILTER_SIZE,FILTER_SIZE)
     print("###############")
+    print("Your im2col output:")
+    for row in im2col:
+        for val in row:
+            print("%02X "%val, end='')
+        print('')
+    
+    print("\nGroundtruth im2col:")
+    for row in im2col_groundtruth.tolist():
+        for val in row:
+            print("%02X "%val, end='')
+        print('')
+    
+    print("\nResult:")
     if im2col == im2col_groundtruth.tolist():
         print('im2col pass')
     else:
