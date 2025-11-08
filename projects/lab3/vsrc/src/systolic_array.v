@@ -1,6 +1,6 @@
 `timescale 1ns / 1ps
 
-module systolic_array #(
+module systolic_array#(
     parameter ARRAY_SIZE_M_MAX = 31,
     parameter ARRAY_SIZE_N_MAX = 31,
     parameter ARRAY_SIZE_K_MAX = 31,
@@ -20,54 +20,40 @@ module systolic_array #(
     input                                    done_first_row
 );
 
-    genvar i,j;
-
     // ------------------------
-    // 输出寄存器
+    // 输出寄存器，只存最后一行
     // ------------------------
     reg [DATA_WIDTH*ARRAY_SIZE_K_MAX-1:0] Y_reg;
     assign Y = Y_reg;
 
     // ------------------------
-    // PE 控制信号数组
+    // PE 控制数组
     // ------------------------
     reg output_en_arr [0:ARRAY_SIZE_M_MAX-1][0:ARRAY_SIZE_K_MAX-1];
     reg bypass_arr     [0:ARRAY_SIZE_M_MAX-1][0:ARRAY_SIZE_K_MAX-1];
 
     // ------------------------
-    // 写 FSM 状态
+    // PE 输出寄存器数组
     // ------------------------
-    reg [31:0] write_row_idx;
-    reg [31:0] write_col_idx;
-    reg        write_active;
-
-    // ------------------------
-    // PE 输出数组（wire -> 原始非寄存输出）
-    // ------------------------
-    wire [DATA_WIDTH-1:0] x_out_arr [0:ARRAY_SIZE_M_MAX-1][0:ARRAY_SIZE_K_MAX-1];
-    wire [DATA_WIDTH-1:0] w_out_arr [0:ARRAY_SIZE_M_MAX-1][0:ARRAY_SIZE_K_MAX-1];
-    wire [DATA_WIDTH-1:0] y_out_arr  [0:ARRAY_SIZE_M_MAX-1][0:ARRAY_SIZE_K_MAX-1];
-
-    // ------------------------
-    // 将 y_out 寄存以断开组合环路
-    // ------------------------
-    reg  [DATA_WIDTH-1:0] y_out_reg_arr [0:ARRAY_SIZE_M_MAX-1][0:ARRAY_SIZE_K_MAX-1];
+    reg [DATA_WIDTH-1:0] x_out_arr [0:ARRAY_SIZE_M_MAX-1][0:ARRAY_SIZE_K_MAX-1];
+    reg [DATA_WIDTH-1:0] w_out_arr [0:ARRAY_SIZE_M_MAX-1][0:ARRAY_SIZE_K_MAX-1];
+    reg [DATA_WIDTH-1:0] y_out_arr [0:ARRAY_SIZE_M_MAX-1][0:ARRAY_SIZE_K_MAX-1];
 
     // ------------------------
     // 生成 PE 阵列
     // ------------------------
+    genvar i,j;
     generate
         for (i = 0; i < ARRAY_SIZE_M_MAX; i = i + 1) begin: pe_row
             for (j = 0; j < ARRAY_SIZE_K_MAX; j = j + 1) begin: pe_col
                 wire [DATA_WIDTH-1:0] x_in, w_in, y_in;
-                // 使用寄存的上行 y 输出作为 y_in，避免组合环路
-                assign y_in = (i == 0) ? {DATA_WIDTH{1'b0}}
-                                       : y_out_reg_arr[i-1][j];
-                assign x_in = (j == 0) ? X[DATA_WIDTH*(i+1)-1:DATA_WIDTH*i]
-                                       : x_out_arr[i][j-1];
-                assign w_in = (i == 0) ? W[DATA_WIDTH*(j+1)-1:DATA_WIDTH*j]
-                                       : w_out_arr[i-1][j];
 
+                // 输入连接（寄存器版本）
+                assign x_in = (j == 0) ? X[DATA_WIDTH*(i+1)-1:DATA_WIDTH*i] : x_out_arr[i][j-1];
+                assign w_in = (i == 0) ? W[DATA_WIDTH*(j+1)-1:DATA_WIDTH*j] : w_out_arr[i-1][j];
+                assign y_in = (i == 0) ? {DATA_WIDTH{1'b0}} : y_out_arr[i-1][j];
+
+                // 实例化 PE
                 pe #(
                     .DATA_WIDTH(DATA_WIDTH)
                 ) PE_inst (
@@ -78,104 +64,86 @@ module systolic_array #(
                     .y_in(y_in),
                     .x_in(x_in),
                     .w_in(w_in),
-                    .x_out(x_out_arr[i][j]),
-                    .w_out(w_out_arr[i][j]),
-                    .y_out(y_out_arr[i][j])
+                    .x_out(),  // 输出连接到寄存器
+                    .w_out(),
+                    .y_out()
                 );
 
-                // 在时钟沿寄存每个 PE 的 y_out，断开组合路径
+                // 用寄存器接收 PE 输出
                 always @(posedge clk or negedge rst_n) begin
                     if (!rst_n) begin
-                        y_out_reg_arr[i][j] <= {DATA_WIDTH{1'b0}};
+                        x_out_arr[i][j] <= 0;
+                        w_out_arr[i][j] <= 0;
+                        y_out_arr[i][j] <= 0;
                     end else begin
-                        y_out_reg_arr[i][j] <= y_out_arr[i][j];
+                        x_out_arr[i][j] <= PE_inst.x_out;
+                        w_out_arr[i][j] <= PE_inst.w_out;
+                        y_out_arr[i][j] <= PE_inst.y_out;
+
+                        // 只寄存最后一行
+                        if (i == M-1)
+                            Y_reg[DATA_WIDTH*(j+1)-1:DATA_WIDTH*j] <= PE_inst.y_out;
                     end
                 end
-
-                // 捕获底行输出到 Y_reg（使用寄存后的值）
-                always @(posedge clk or negedge rst_n) begin
-                    if (!rst_n) begin
-                        Y_reg[DATA_WIDTH*(j+1)-1:DATA_WIDTH*j] <= {DATA_WIDTH{1'b0}};
-                    end else if (done_first_row && (i == M-1)) begin
-                        Y_reg[DATA_WIDTH*(j+1)-1:DATA_WIDTH*j] <= y_out_reg_arr[i][j];
-                    end
-                end
-
             end
         end
     endgenerate
 
     // ------------------------
-    // 初始化控制数组和写 FSM
+    // 写内存 FSM
     // ------------------------
+    reg [31:0] write_row_idx;
+    reg write_active;
+
     integer ii,jj;
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
-            for (ii = 0; ii < ARRAY_SIZE_M_MAX; ii = ii + 1) begin
-                for (jj = 0; jj < ARRAY_SIZE_K_MAX; jj = jj + 1) begin
-                    output_en_arr[ii][jj] <= 1'b0;
-                    bypass_arr[ii][jj]    <= 1'b1;
-                end
-            end
             write_row_idx <= 0;
-            write_active  <= 1'b0;
-            mem_w_en      <= 1'b0;
-            mem_addr      <= 32'b0;
-            done          <= 1'b0;
+            write_active  <= 0;
+            mem_w_en      <= 0;
+            mem_addr      <= 0;
+            done          <= 0;
+            for (ii=0; ii<ARRAY_SIZE_M_MAX; ii=ii+1)
+                for (jj=0; jj<ARRAY_SIZE_K_MAX; jj=jj+1) begin
+                    output_en_arr[ii][jj] <= 0;
+                    bypass_arr[ii][jj]    <= 1;
+                end
         end else begin
             if (done_first_row && !write_active) begin
-                write_active  <= 1'b1;
+                write_active  <= 1;
                 write_row_idx <= 0;
-                mem_w_en      <= 1'b1;
-                mem_addr      <= 32'b0;
-                done          <= 1'b0;
+                mem_w_en      <= 1;
+                mem_addr      <= 0;
+            end else if (write_active) begin
+                mem_w_en <= 1;
+                mem_addr <= mem_addr + 1;
 
-                for (ii = 0; ii < ARRAY_SIZE_M_MAX; ii = ii + 1) begin
-                    for (jj = 0; jj < ARRAY_SIZE_K_MAX; jj = jj + 1) begin
-                        if (ii == 0) begin
-                            output_en_arr[ii][jj] <= 1'b1;
-                            bypass_arr[ii][jj]    <= 1'b0;
+                // 控制 output_en / bypass
+                for (ii=0; ii<ARRAY_SIZE_M_MAX; ii=ii+1) begin
+                    for (jj=0; jj<ARRAY_SIZE_K_MAX; jj=jj+1) begin
+                        if (ii == write_row_idx) begin
+                            output_en_arr[ii][jj] <= 1;
+                            bypass_arr[ii][jj]    <= 0;
+                        end else if (ii > write_row_idx) begin
+                            output_en_arr[ii][jj] <= 0;
+                            bypass_arr[ii][jj]    <= 1;
                         end else begin
-                            output_en_arr[ii][jj] <= 1'b0;
-                            bypass_arr[ii][jj]    <= 1'b1;
+                            output_en_arr[ii][jj] <= 0;
+                            bypass_arr[ii][jj]    <= 0;
                         end
                     end
                 end
-            end else if (write_active) begin
-                mem_w_en <= 1'b1;
-                mem_addr <= mem_addr + 1;
 
-              // 打印当前行的数据（所有列）
-              $write("[%0t] Row %0d ready: ", $time, write_row_idx);
-              for (jj = 0; jj < K; jj = jj + 1) begin
-                  $write("%0d ", y_out_reg_arr[write_row_idx][jj]);
-              end
-              $display(""); // 换行
-              if (write_row_idx + 1 < M) begin
-                  write_row_idx <= write_row_idx + 1;
-
-                        for (ii = 0; ii < ARRAY_SIZE_M_MAX; ii = ii + 1) begin
-                            for (jj = 0; jj < ARRAY_SIZE_K_MAX; jj = jj + 1) begin
-                                if (ii == write_row_idx + 1) begin
-                                    output_en_arr[ii][jj] <= 1'b1;
-                                    bypass_arr[ii][jj]    <= 1'b0;
-                                end else if (ii > write_row_idx + 1) begin
-                                    output_en_arr[ii][jj] <= 1'b0;
-                                    bypass_arr[ii][jj]    <= 1'b1;
-                                end else begin
-                                    output_en_arr[ii][jj] <= 1'b0;
-                                    bypass_arr[ii][jj]    <= 1'b0;
-                                end
-                            end
-                        end
-                    end else begin
-                        write_active <= 1'b0;
-                        mem_w_en     <= 1'b0;
-                        done         <= 1'b1;
-                    end
-                
+                // 下一行
+                if (write_row_idx + 1 < M)
+                    write_row_idx <= write_row_idx + 1;
+                else begin
+                    write_active <= 0;
+                    mem_w_en     <= 0;
+                    done         <= 1;
+                end
             end else begin
-                mem_w_en <= 1'b0;
+                mem_w_en <= 0;
             end
         end
     end
