@@ -38,10 +38,13 @@ module im2col #(
     localparam FILTER_WIDTH   = `CLOG2_SAFE(FILTER_SIZE);
     localparam FILTER_NUM_WIDTH = `CLOG2_SAFE(FILTER_NUM);
 
-    // 添加常量位宽定义
-    localparam IMG_C_M1      = IMG_C - 1;
-    localparam FILTER_NUM_M1 = FILTER_NUM - 1;
-    localparam FILTER_SIZE_M1 = FILTER_SIZE - 1;
+    // 修改位宽常量定义，确保结果位宽正确
+    localparam [H_WIDTH-1:0] IMG_H_M1 = H_WIDTH'(IMG_H - 1);
+    localparam [W_WIDTH-1:0] IMG_W_M1 = W_WIDTH'(IMG_W - 1);
+    localparam [OUT_H_WIDTH-1:0] OUT_H_M1 = OUT_H_WIDTH'(OUT_H - 1);
+    localparam [OUT_W_WIDTH-1:0] OUT_W_M1 = OUT_W_WIDTH'(OUT_W - 1);
+    localparam [C_WIDTH-1:0] IMG_C_M1 = C_WIDTH'(IMG_C - 1);
+    localparam [FILTER_NUM_WIDTH-1:0] FILTER_NUM_M1 = FILTER_NUM_WIDTH'(FILTER_NUM - 1);
 
     // 计数器
     reg [N_WIDTH-1:0]  n_cnt;
@@ -124,9 +127,9 @@ module im2col #(
                     $display("Read Feature Map: N=%d, H=%d, W=%d, C=%d, Data=%h", n_cnt, h_cnt, w_cnt, c_cnt, data_rd);
                     if (c_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
                         c_cnt <= 0;
-                        if (w_cnt == IMG_W-1) begin
+                        if (w_cnt == IMG_W_M1) begin
                             w_cnt <= 0;
-                            if (h_cnt == IMG_H-1) begin
+                            if (h_cnt == IMG_H_M1) begin
                                 h_cnt <= 0;
                                 if (n_cnt == N-1) begin
                                     n_cnt <= 0;
@@ -199,9 +202,9 @@ module im2col #(
                                 fw_cnt <= 0;
                                 if (fh_cnt == FILTER_SIZE-1) begin
                                     fh_cnt <= 0;
-                                    if (ow_cnt == OUT_W-1) begin
+                                    if (ow_cnt == W_WIDTH'(OUT_W-1)) begin
                                             ow_cnt <= 0;
-                                        if (oh_cnt == OUT_H-1) begin
+                                        if (oh_cnt == H_WIDTH'(OUT_H-1)) begin
                                                 oh_cnt <= 0;
                                             if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
                                                 ch_cnt <= 0;
