@@ -185,7 +185,7 @@ end
 for (i = 0; i < N; i = i + 1) begin
     for (j = 0; j < K; j = j + 1) begin
         always@(posedge im2col_done) begin
-            W_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[WEIGHT_BASE + i*N +j];
+            W_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[WEIGHT_BASE + i*K +j];
         end
     end
 end
@@ -193,13 +193,14 @@ end
 for (i = 0; i < M; i = i + 1) begin
     for (j = 0; j < N; j = j + 1) begin
         always@(posedge im2col_done) begin
-            X_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[IM2COL_BASE + i*M +j];
+            X_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[IM2COL_BASE + i*N +j];
         end
     end
 end
 
 reg [31:0] X_count;
 integer a;
+integer b;
 
 always@(posedge clk or negedge rst_systolic) begin
     if (!rst_systolic) begin
@@ -209,28 +210,41 @@ always@(posedge clk or negedge rst_systolic) begin
     end
     else begin
         X_count <= X_count + 1;
-        if (X_count < N) begin
-            X   <= X_buffer[X_count];  
-            W   <= W_buffer[X_count];
-            $display("Systolic Array Input at time %0t:", $time);
-            // 打印 X_buffer
-            $write("X = ");
-                $write("%08h ", X_buffer[X_count]);  // 固定 8 位 hex
-            $display("");  // 换行
-            // 打印 W_buffer
-            $write("W = ");
-                $write("%08h ", W_buffer[X_count]);
-            $display("");  // 换行
+        for (a = 0; a < M; a = a + 1) begin
+            if (X_count >= a && X_count < N + a) begin
+                // RHS: 从 X_buffer[a] 中以 (X_count - a) * DATA_WIDTH 为 base 取 DATA_WIDTH 位
+                X[a*DATA_WIDTH +: DATA_WIDTH]
+                    <= X_buffer[a][(X_count - a)*DATA_WIDTH +: DATA_WIDTH];
+            end
+            else begin
+                X[a*DATA_WIDTH +: DATA_WIDTH] <= 0;
+            end
+        end
 
+        for (b = 0; b < K; b = b + 1) begin
+            if (X_count >= b && X_count < N + b) begin
+                W[b*DATA_WIDTH +: DATA_WIDTH]
+                    <= W_buffer[b][(X_count - b)*DATA_WIDTH +: DATA_WIDTH];
+            end
+            else begin
+                W[b*DATA_WIDTH +: DATA_WIDTH] <= 0;
+            end
         end
-        // else begin
-        //     X   <= 0;
-        // end
-        else if (X_count < N + M) begin
-            // 让 systolic flush 完
-            X <= 0;
-            W <= 0;
-        end
+
+        $display("Systolic Array Input at time %0t:", $time);
+        // 打印 X_buffer 和 W_buffer 注意：直接打印宽向量也可以，但如果想打印当前 X/W 的值也可用下面的方式
+        $write("X = ");
+            // 打印整个 X 的低几段样例（若希望显示全部需循环）
+            for (a = 0; a < M; a = a + 1) begin
+                $write("%08h ", X[a*DATA_WIDTH +: DATA_WIDTH]);
+            end
+        $display("");
+
+        $write("W = ");
+            for (b = 0; b < K; b = b + 1) begin
+                $write("%08h ", W[b*DATA_WIDTH +: DATA_WIDTH]);
+            end
+        $display("");
     end
 end
 
