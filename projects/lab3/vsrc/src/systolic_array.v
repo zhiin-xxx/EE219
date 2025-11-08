@@ -153,6 +153,9 @@ module systolic_array #(
                     write_col_idx <= 0;
                     if (write_row_idx + 1 < M) begin
                         write_row_idx <= write_row_idx + 1;
+
+                         // 打印准备写入下一行的信息
+            $display("[%0t] Row %0d ready to write, mem_addr=%0d", $time, write_row_idx+1, mem_addr);
                         for (ii = 0; ii < ARRAY_SIZE_M_MAX; ii = ii + 1) begin
                             for (jj = 0; jj < ARRAY_SIZE_K_MAX; jj = jj + 1) begin
                                 if (ii == write_row_idx + 1) begin
