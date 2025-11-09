@@ -80,19 +80,19 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__1(Vtop___024root* vlSelf) 
     vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v3 = 1U;
     vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v3 = 0x60U;
     vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v4 = 
-        vlSelf->pe_top__DOT__mem[0x1002U];
+        vlSelf->pe_top__DOT__mem[0x1004U];
     vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v4 = 1U;
     vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v4 = 0U;
     vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v5 = 
-        vlSelf->pe_top__DOT__mem[0x1003U];
+        vlSelf->pe_top__DOT__mem[0x1005U];
     vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v5 = 1U;
     vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v5 = 0x20U;
     vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v6 = 
-        vlSelf->pe_top__DOT__mem[0x1004U];
+        vlSelf->pe_top__DOT__mem[0x1006U];
     vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v6 = 1U;
     vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v6 = 0x40U;
     vlSelf->__Vdlyvval__pe_top__DOT__W_buffer__v7 = 
-        vlSelf->pe_top__DOT__mem[0x1005U];
+        vlSelf->pe_top__DOT__mem[0x1007U];
     vlSelf->__Vdlyvset__pe_top__DOT__W_buffer__v7 = 1U;
     vlSelf->__Vdlyvlsb__pe_top__DOT__W_buffer__v7 = 0x60U;
     vlSelf->__Vdlyvval__pe_top__DOT__X_buffer__v0 = 
