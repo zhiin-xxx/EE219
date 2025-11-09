@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 `define IMG_C 2
-`define IMG_W 4
-`define IMG_H 3
+`define IMG_W 2
+`define IMG_H 2
 `define FILTER_NUM 2
 `define FILTER_SIZE 3
 `define DEBUG 0
