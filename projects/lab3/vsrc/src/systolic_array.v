@@ -142,7 +142,7 @@ module systolic_array#(
                 //第三行 bypass第二行的结果，第三行算出来out
                 for (ii=0; ii<M; ii=ii+1) begin
                     for (jj=0; jj<K; jj=jj+1) begin
-                        if (write_row_idx == ii*(ii+1)/2) begin
+                        if (write_row_idx == 2*ii-1) begin
                             output_en_arr[ii][jj] <= 1;
                             bypass_arr[ii][jj]    <= 0;
                         end else begin
