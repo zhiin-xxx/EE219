@@ -1,4 +1,4 @@
-main.o: /home/ubuntu/hw/lab3/Lab3/projects/lab3/csrc/main.cpp \
+main.o: /home/ubuntu/hw/lab3/Lab3/./projects/lab3/csrc/main.cpp \
  /usr/local/share/verilator/include/verilated.h \
  /usr/local/share/verilator/include/verilatedos.h \
  /usr/local/share/verilator/include/verilated_config.h \
