@@ -112,12 +112,10 @@ module systolic_array#(
             if (done_first_row && !write_active) begin //状态转换
                 write_active  <= 1;
                 write_row_idx <= 0;
-                mem_addr      <= 0;
-                for (jj=0; jj<ARRAY_SIZE_K_MAX; jj=jj+1) begin
+                for (jj=0; jj<ARRAY_SIZE_K_MAX; jj=jj+1) begin //第一行输出数据
                     output_en_arr[0][jj] <= 1;
                     bypass_arr[0][jj]    <= 0;
                 end
-                mem_w_en <= 1;
             end else if (write_active) begin
                  // 写入完成，打印当前行数据
                 $display("Cycle %0t: Row %0d written: ", $time, write_row_idx);
@@ -129,15 +127,22 @@ module systolic_array#(
                 // 下一行
                 if (write_row_idx + 1 < M) begin
                     write_row_idx <= write_row_idx + 1;
-                    mem_addr <= mem_addr + 1;
+                end
+                else if(write_row_idx  == ARRAY_SIZE_M_MAX) begin //第一行的数据移动到阵列的最低端再过一个周期到达Y
+                    mem_w_en<=1;
+                    mem_addr<=0;
+                end
+                else if(write_row_idx < ARRAY_SIZE_M_MAX+M) begin //继续写剩余行 直到M
+                    mem_addr<=mem_addr+1;
                 end
                 else begin
+                    write_active <= 0;
                     mem_w_en     <= 0;
-                    done      <= 1;
+                    done         <= 1;
                 end
-                // 控制 output_en / bypass
-                for (ii=0; ii<ARRAY_SIZE_M_MAX; ii=ii+1) begin
-                    for (jj=0; jj<ARRAY_SIZE_K_MAX; jj=jj+1) begin
+                // 控制 output_en / bypass 对于超出边界的部分只要bypass就可以
+                for (ii=0; ii<M; ii=ii+1) begin
+                    for (jj=0; jj<K; jj=jj+1) begin
                         if (ii == write_row_idx) begin
                             output_en_arr[ii][jj] <= 1;
                             bypass_arr[ii][jj]    <= 0;
