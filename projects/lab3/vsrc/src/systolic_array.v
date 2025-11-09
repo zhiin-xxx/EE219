@@ -121,12 +121,9 @@ module systolic_array#(
                         if (ii == write_row_idx) begin
                             output_en_arr[ii][jj] <= 1;
                             bypass_arr[ii][jj]    <= 0;
-                        end else if (ii > write_row_idx) begin
-                            output_en_arr[ii][jj] <= 0;
-                            bypass_arr[ii][jj]    <= 1;
                         end else begin
-                            output_en_arr[ii][jj] <= 0;
-                            bypass_arr[ii][jj]    <= 0;
+                            output_en_arr[ii][jj] <= output_en_arr[ii][jj];
+                            bypass_arr[ii][jj]    <= bypass_arr[ii][jj];
                         end
                     end
                 end
