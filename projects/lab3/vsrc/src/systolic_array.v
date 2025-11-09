@@ -145,6 +145,10 @@ module systolic_array#(
                         end
                     end
                 end
+                // >>> 在这里添加打印逻辑 <<<
+                if (mem_w_en) begin
+                    $display("[%0t] MEM WRITE: addr = %0d, data = %h", $time, mem_addr, Y_reg);
+                end
             end else begin
                 mem_w_en <= 0;
             end
