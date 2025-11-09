@@ -124,12 +124,6 @@ module systolic_array#(
                     mem_addr<=0;
                 end
                 else if(write_row_idx < ARRAY_SIZE_M_MAX+M-1) begin //继续写剩余行 直到M
-                    // 写入完成，打印当前行数据
-                    $display("Cycle %0t: Row %0d written: ", $time, write_row_idx);
-                    for (jj = 0; jj < K; jj = jj + 1) begin
-                        $write("%h ", Y_reg[DATA_WIDTH*jj +: DATA_WIDTH]);
-                    end
-                    $display("");
                     mem_addr<=mem_addr+1;
                 end
                 else begin
