@@ -125,10 +125,9 @@ module systolic_array#(
                 $display("");
 
                 // 下一行
-                if (write_row_idx + 1 < M) begin
-                    write_row_idx <= write_row_idx + 1;
-                end
-                else if(write_row_idx  == ARRAY_SIZE_M_MAX) begin //第一行的数据移动到阵列的最低端再过一个周期到达Y
+                write_row_idx <= write_row_idx + 1;
+
+                if(write_row_idx  == ARRAY_SIZE_M_MAX) begin //第一行的数据移动到阵列的最低端再过一个周期到达Y
                     mem_w_en<=1;
                     mem_addr<=0;
                 end
