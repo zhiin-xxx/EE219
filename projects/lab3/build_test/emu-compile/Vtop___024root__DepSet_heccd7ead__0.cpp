@@ -6582,12 +6582,12 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__6(Vtop___024root* vlSelf) 
         vlSelf->pe_top__DOT__rst_systolic = 0U;
         if (VL_UNLIKELY(vlSelf->pe_top__DOT__im2col_done)) {
             VL_WRITEF("Completed writing im2col. Dumping contents:\n");
-            vlSelf->pe_top__DOT__pc = 4U;
-            vlSelf->pe_top__DOT__ph = 2U;
+            vlSelf->pe_top__DOT__pc = 2U;
+            vlSelf->pe_top__DOT__ph = 4U;
             VL_WRITEF("im2col[0][0] = %0x\n",32,vlSelf->pe_top__DOT__mem
                       [0x2000U]);
             vlSelf->__Vdly__pe_top__DOT__state = 2U;
-            VL_WRITEF("im2col[0][1] = %0x\nim2col[0][2] = %0x\nim2col[0][3] = %0x\nim2col[1][0] = %0x\nim2col[1][1] = %0x\nim2col[1][2] = %0x\nim2col[1][3] = %0x\nim2col[2][0] = %0x\nim2col[2][1] = %0x\nim2col[2][2] = %0x\nim2col[2][3] = %0x\nCompleted writing weight. Dumping contents:\nweight[0][0] = %0x\nweight[0][1] = %0x\nweight[0][2] = %0x\nweight[0][3] = %0x\nweight[1][0] = %0x\nweight[1][1] = %0x\nweight[1][2] = %0x\nweight[1][3] = %0x\n",
+            VL_WRITEF("im2col[0][1] = %0x\nim2col[0][2] = %0x\nim2col[0][3] = %0x\nim2col[1][0] = %0x\nim2col[1][1] = %0x\nim2col[1][2] = %0x\nim2col[1][3] = %0x\nim2col[2][0] = %0x\nim2col[2][1] = %0x\nim2col[2][2] = %0x\nim2col[2][3] = %0x\nCompleted writing weight. Dumping contents:\nweight[0][0] = %0x\nweight[0][1] = %0x\nweight[1][0] = %0x\nweight[1][1] = %0x\nweight[2][0] = %0x\nweight[2][1] = %0x\nweight[3][0] = %0x\nweight[3][1] = %0x\n",
                       32,vlSelf->pe_top__DOT__mem[0x2001U],
                       32,vlSelf->pe_top__DOT__mem[0x2002U],
                       32,vlSelf->pe_top__DOT__mem[0x2003U],
@@ -6601,12 +6601,12 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__6(Vtop___024root* vlSelf) 
                       32,vlSelf->pe_top__DOT__mem[0x200bU],
                       32,vlSelf->pe_top__DOT__mem[0x1000U],
                       32,vlSelf->pe_top__DOT__mem[0x1001U],
-                      32,vlSelf->pe_top__DOT__mem[0x1002U],
-                      32,vlSelf->pe_top__DOT__mem[0x1003U],
                       32,vlSelf->pe_top__DOT__mem[0x1004U],
                       32,vlSelf->pe_top__DOT__mem[0x1005U],
-                      32,vlSelf->pe_top__DOT__mem[0x1006U],
-                      32,vlSelf->pe_top__DOT__mem[0x1007U]);
+                      32,vlSelf->pe_top__DOT__mem[0x1008U],
+                      32,vlSelf->pe_top__DOT__mem[0x1009U],
+                      32,vlSelf->pe_top__DOT__mem[0x100cU],
+                      32,vlSelf->pe_top__DOT__mem[0x100dU]);
         } else {
             vlSelf->__Vdly__pe_top__DOT__state = 1U;
         }
