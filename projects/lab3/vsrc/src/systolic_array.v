@@ -109,13 +109,33 @@ module systolic_array#(
                     bypass_arr[ii][jj]    <= 1;
                 end
         end else begin
-            if (done_first_row && !write_active) begin
+            if (done_first_row && !write_active) begin //状态转换
                 write_active  <= 1;
                 write_row_idx <= 0;
                 mem_addr      <= 0;
-            end else if (write_active) begin
-                // 控制 output_en / bypass
+                for (jj=0; jj<ARRAY_SIZE_K_MAX; jj=jj+1) begin
+                    output_en_arr[0][jj] <= 1;
+                    bypass_arr[0][jj]    <= 0;
+                end
                 mem_w_en <= 1;
+            end else if (write_active) begin
+                 // 写入完成，打印当前行数据
+                $display("Cycle %0t: Row %0d written: ", $time, write_row_idx);
+                for (jj = 0; jj < K; jj = jj + 1) begin
+                    $write("%h ", Y_reg[DATA_WIDTH*jj +: DATA_WIDTH]);
+                end
+                $display("");
+
+                // 下一行
+                if (write_row_idx + 1 < M) begin
+                    write_row_idx <= write_row_idx + 1;
+                    mem_addr <= mem_addr + 1;
+                end
+                else begin
+                    mem_w_en     <= 0;
+                    done      <= 1;
+                end
+                // 控制 output_en / bypass
                 for (ii=0; ii<ARRAY_SIZE_M_MAX; ii=ii+1) begin
                     for (jj=0; jj<ARRAY_SIZE_K_MAX; jj=jj+1) begin
                         if (ii == write_row_idx) begin
@@ -127,25 +147,8 @@ module systolic_array#(
                         end
                     end
                 end
-
-               // 写入完成，打印当前行数据
-              $display("Cycle %0t: Row %0d written: ", $time, write_row_idx);
-              for (jj = 0; jj < K; jj = jj + 1) begin
-                  $write("%h ", Y_reg[DATA_WIDTH*jj +: DATA_WIDTH]);
-              end
-              $display("");
-
-                // 下一行
-                if (write_row_idx + 1 < M) begin
-                    write_row_idx <= write_row_idx + 1;
-                    mem_addr <= mem_addr + 1;
-                end
-                else begin
-                    mem_w_en     <= 0;
-                end
             end else begin
                 mem_w_en <= 0;
-                // done      <= 1;
             end
         end
     end
