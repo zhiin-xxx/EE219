@@ -117,21 +117,19 @@ module systolic_array#(
                     bypass_arr[0][jj]    <= 0;
                 end
             end else if (write_active && !done) begin
-                 // 写入完成，打印当前行数据
-                $display("Cycle %0t: Row %0d written: ", $time, write_row_idx);
-                for (jj = 0; jj < K; jj = jj + 1) begin
-                    $write("%h ", Y_reg[DATA_WIDTH*jj +: DATA_WIDTH]);
-                end
-                $display("");
-
-                // 下一行
                 write_row_idx <= write_row_idx + 1;
 
-                if(write_row_idx  == ARRAY_SIZE_M_MAX) begin //第一行的数据移动到阵列的最低端再过一个周期到达Y
+                if(write_row_idx  == ARRAY_SIZE_M_MAX-1) begin //第一行的数据移动到阵列的最低端再过一个周期到达Y
                     mem_w_en<=1;
                     mem_addr<=0;
                 end
-                else if(write_row_idx < ARRAY_SIZE_M_MAX+M) begin //继续写剩余行 直到M
+                else if(write_row_idx < ARRAY_SIZE_M_MAX+M-1) begin //继续写剩余行 直到M
+                    // 写入完成，打印当前行数据
+                    $display("Cycle %0t: Row %0d written: ", $time, write_row_idx);
+                    for (jj = 0; jj < K; jj = jj + 1) begin
+                        $write("%h ", Y_reg[DATA_WIDTH*jj +: DATA_WIDTH]);
+                    end
+                    $display("");
                     mem_addr<=mem_addr+1;
                 end
                 else begin
@@ -139,9 +137,12 @@ module systolic_array#(
                     done         <= 1;
                 end
                 // 控制 output_en / bypass 对于超出边界的部分只要bypass就可以
+                //第一行 算出来直接out
+                //第二行 bypass第一行的结果1，第二行算出来out
+                //第三行 bypass第二行的结果，第三行算出来out
                 for (ii=0; ii<M; ii=ii+1) begin
                     for (jj=0; jj<K; jj=jj+1) begin
-                        if (ii == write_row_idx) begin
+                        if (write_row_idx == ii*(ii+1)/2) begin
                             output_en_arr[ii][jj] <= 1;
                             bypass_arr[ii][jj]    <= 0;
                         end else begin
