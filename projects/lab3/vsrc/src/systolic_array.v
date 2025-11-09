@@ -81,7 +81,7 @@ module systolic_array#(
                         y_out_arr[i][j] <= PE_inst.y_out;
 
                         // 只寄存最后一行
-                        if (i == M-1)
+                        if (i == ARRAY_SIZE_M_MAX-1)
                             Y_reg[DATA_WIDTH*(j+1)-1:DATA_WIDTH*j] <= PE_inst.y_out;
                     end
                 end
