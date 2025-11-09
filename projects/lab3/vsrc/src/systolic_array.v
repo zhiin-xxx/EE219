@@ -116,7 +116,7 @@ module systolic_array#(
                     output_en_arr[0][jj] <= 1;
                     bypass_arr[0][jj]    <= 0;
                 end
-            end else if (write_active) begin
+            end else if (write_active && !done) begin
                  // 写入完成，打印当前行数据
                 $display("Cycle %0t: Row %0d written: ", $time, write_row_idx);
                 for (jj = 0; jj < K; jj = jj + 1) begin
