@@ -138,7 +138,7 @@ always@(posedge clk) begin
             $display("Completed writing weight. Dumping contents:");
                 for (ph = 0; ph < N; ph = ph + 1) begin
                     for (pc = 0; pc < K; pc = pc + 1) begin
-                        $display("weight[%0d][%0d] = %0h",ph, pc, mem[WEIGHT_BASE+ph*N+pc]);
+                        $display("weight[%0d][%0d] = %0h",ph, pc, mem[WEIGHT_BASE+ph*K+pc]);
                     end
                 end
                 // $writememh("../mem/mem_out.txt", mem);

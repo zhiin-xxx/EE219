@@ -6592,12 +6592,12 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__6(Vtop___024root* vlSelf) 
                       32,vlSelf->pe_top__DOT__mem[0x200bU],
                       32,vlSelf->pe_top__DOT__mem[0x1000U],
                       32,vlSelf->pe_top__DOT__mem[0x1001U],
+                      32,vlSelf->pe_top__DOT__mem[0x1002U],
+                      32,vlSelf->pe_top__DOT__mem[0x1003U],
                       32,vlSelf->pe_top__DOT__mem[0x1004U],
                       32,vlSelf->pe_top__DOT__mem[0x1005U],
-                      32,vlSelf->pe_top__DOT__mem[0x1008U],
-                      32,vlSelf->pe_top__DOT__mem[0x1009U],
-                      32,vlSelf->pe_top__DOT__mem[0x100cU],
-                      32,vlSelf->pe_top__DOT__mem[0x100dU]);
+                      32,vlSelf->pe_top__DOT__mem[0x1006U],
+                      32,vlSelf->pe_top__DOT__mem[0x1007U]);
         } else {
             vlSelf->__Vdly__pe_top__DOT__state = 1U;
         }
