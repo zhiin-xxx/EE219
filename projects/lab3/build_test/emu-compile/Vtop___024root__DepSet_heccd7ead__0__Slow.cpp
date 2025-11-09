@@ -1954,7 +1954,6 @@ VL_ATTR_COLD void Vtop___024root___ctor_var_reset(Vtop___024root* vlSelf) {
     vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__y_out_arr__v159 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__y_out_arr__v160 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__y_out_arr__v161 = VL_RAND_RESET_I(32);
-    vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v161 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__y_out_arr__v162 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__w_out_arr__v162 = VL_RAND_RESET_I(32);
     vlSelf->__Vdlyvval__pe_top__DOT__systolic_array__DOT__y_out_arr__v163 = VL_RAND_RESET_I(32);
