@@ -246,89 +246,92 @@ module im2col #(
                     end
                 INPUT_LATENCY_WEIGHT: begin
                     // // do nothing, just wait one cycle
-                    state <= WEIGHT_READ;
-                    addr_rd_reg <= addr_rd_reg+1;
+                    // state <= WEIGHT_READ;
+                    // addr_rd_reg <= addr_rd_reg+1;
+                    done <= 1;
+                    mem_wr_en <= 0;
+                    state <= QUIT;
                     //打印数组中的读取结果
                 end
-                WEIGHT_READ: begin
-                    weight_map[fn_w][fh_w_cnt][fw_w_cnt][ch_w_cnt] <= data_rd;
-                    $display("Read Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h", fn_w, fh_w_cnt, fw_w_cnt, ch_w_cnt, data_rd);
-                    if (ch_w_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-                        ch_w_cnt <= 0;
-                        if (fw_w_cnt == FILTER_SIZE-1) begin
-                            fw_w_cnt <= 0;
-                            if (fh_w_cnt == FILTER_SIZE-1) begin
-                                fh_w_cnt <= 0;
-                                if (fn_w == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
-                                    fn_w <= 0;
-                                    state <= WEIGHT_STORE;
-                                    write_phase<= WP_PREP;
-                                    addr_wr_reg <= WEIGHT_BASE;
-                                end else begin
-                                    fn_w <= fn_w + 1;
-                                    addr_rd_reg <= addr_rd_reg + 1;
-                                end
-                            end else begin
-                                fh_w_cnt <= fh_w_cnt + 1;
-                                addr_rd_reg <= addr_rd_reg + 1;
-                            end
-                        end else begin
-                            fw_w_cnt <= fw_w_cnt + 1;
-                            addr_rd_reg <= addr_rd_reg + 1;
-                        end
-                    end else begin
-                        ch_w_cnt <= ch_w_cnt + 1;
-                        addr_rd_reg <= addr_rd_reg + 1;
-                    end
-                end
-                WEIGHT_STORE: begin
-                    case(write_phase)
-                        WP_PREP:begin
-                            data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
-                            write_phase <= WP_FIRE;
-                        end
-                        WP_FIRE: begin
-                            mem_wr_en <= 1;
-                            write_phase <= WP_POST;
-                        end
-                        WP_POST: begin
-                            mem_wr_en <= 0;
-                            write_phase <= WP_PREP;
-                            $display("Write Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h,ADDR=%h", fn_s, fh_s_cnt, fw_s_cnt, ch_s_cnt, weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt], addr_wr_reg);
+                // WEIGHT_READ: begin
+                //     weight_map[fn_w][fh_w_cnt][fw_w_cnt][ch_w_cnt] <= data_rd;
+                //     $display("Read Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h", fn_w, fh_w_cnt, fw_w_cnt, ch_w_cnt, data_rd);
+                //     if (ch_w_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                //         ch_w_cnt <= 0;
+                //         if (fw_w_cnt == FILTER_SIZE-1) begin
+                //             fw_w_cnt <= 0;
+                //             if (fh_w_cnt == FILTER_SIZE-1) begin
+                //                 fh_w_cnt <= 0;
+                //                 if (fn_w == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
+                //                     fn_w <= 0;
+                //                     state <= WEIGHT_STORE;
+                //                     write_phase<= WP_PREP;
+                //                     addr_wr_reg <= WEIGHT_BASE;
+                //                 end else begin
+                //                     fn_w <= fn_w + 1;
+                //                     addr_rd_reg <= addr_rd_reg + 1;
+                //                 end
+                //             end else begin
+                //                 fh_w_cnt <= fh_w_cnt + 1;
+                //                 addr_rd_reg <= addr_rd_reg + 1;
+                //             end
+                //         end else begin
+                //             fw_w_cnt <= fw_w_cnt + 1;
+                //             addr_rd_reg <= addr_rd_reg + 1;
+                //         end
+                //     end else begin
+                //         ch_w_cnt <= ch_w_cnt + 1;
+                //         addr_rd_reg <= addr_rd_reg + 1;
+                //     end
+                // end
+                // WEIGHT_STORE: begin
+                //     case(write_phase)
+                //         WP_PREP:begin
+                //             data_wr_reg <= weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt];
+                //             write_phase <= WP_FIRE;
+                //         end
+                //         WP_FIRE: begin
+                //             mem_wr_en <= 1;
+                //             write_phase <= WP_POST;
+                //         end
+                //         WP_POST: begin
+                //             mem_wr_en <= 0;
+                //             write_phase <= WP_PREP;
+                //             $display("Write Weight Map: FN=%d, FH=%d, FW=%d, CH=%d, Data=%h,ADDR=%h", fn_s, fh_s_cnt, fw_s_cnt, ch_s_cnt, weight_map[fn_s][fh_s_cnt][fw_s_cnt][ch_s_cnt], addr_wr_reg);
                            
-                            if (fw_s_cnt == FILTER_SIZE-1) begin
-                                fw_s_cnt <= 0;
-                                if (fh_s_cnt == FILTER_SIZE-1) begin
-                                    fh_s_cnt <= 0;
-                                    if (ch_s_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
-                                        ch_s_cnt <= 0;
-                                        if (fn_s == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
-                                            fn_s <= 0;  
-                                            done <= 1;
-                                            mem_wr_en <= 0;
-                                            state <= QUIT;
-                                        end else begin
-                                            fn_s <= fn_s + 1;
-                                            addr_wr_reg <= addr_wr_reg + 1;
-                                        end
-                                    end else begin
-                                        ch_s_cnt <= ch_s_cnt + 1;
-                                        addr_wr_reg <= addr_wr_reg + 1;
-                                    end
-                                end else begin
-                                    fh_s_cnt <= fh_s_cnt + 1;
-                                    addr_wr_reg <= addr_wr_reg + 1;
-                                end
-                            end else begin
-                                fw_s_cnt <= fw_s_cnt + 1;
-                                addr_wr_reg <= addr_wr_reg + 1;
-                            end
-                        end
-                        default: begin
-                            // do notwhing
-                        end
-                    endcase
-                end
+                //             if (fw_s_cnt == FILTER_SIZE-1) begin
+                //                 fw_s_cnt <= 0;
+                //                 if (fh_s_cnt == FILTER_SIZE-1) begin
+                //                     fh_s_cnt <= 0;
+                //                     if (ch_s_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                //                         ch_s_cnt <= 0;
+                //                         if (fn_s == FILTER_NUM_M1[FILTER_NUM_WIDTH-1:0]) begin
+                //                             fn_s <= 0;  
+                //                             done <= 1;
+                //                             mem_wr_en <= 0;
+                //                             state <= QUIT;
+                //                         end else begin
+                //                             fn_s <= fn_s + 1;
+                //                             addr_wr_reg <= addr_wr_reg + 1;
+                //                         end
+                //                     end else begin
+                //                         ch_s_cnt <= ch_s_cnt + 1;
+                //                         addr_wr_reg <= addr_wr_reg + 1;
+                //                     end
+                //                 end else begin
+                //                     fh_s_cnt <= fh_s_cnt + 1;
+                //                     addr_wr_reg <= addr_wr_reg + 1;
+                //                 end
+                //             end else begin
+                //                 fw_s_cnt <= fw_s_cnt + 1;
+                //                 addr_wr_reg <= addr_wr_reg + 1;
+                //             end
+                //         end
+                //         default: begin
+                //             // do notwhing
+                //         end
+                //     endcase
+                // end
                 default: begin
                     // do nothing
                 end
