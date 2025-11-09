@@ -136,7 +136,6 @@ module systolic_array#(
                     mem_addr<=mem_addr+1;
                 end
                 else begin
-                    write_active <= 0;
                     mem_w_en     <= 0;
                     done         <= 1;
                 end
