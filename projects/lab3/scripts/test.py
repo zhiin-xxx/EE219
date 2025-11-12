@@ -85,26 +85,15 @@ def main():
     print('')
 
     print('\nim2col:')
-    # for i in range(IMG_H*IMG_W):
-    #     row = []
-    #     for j in range(FILTER_SIZE*FILTER_SIZE*IMG_C):
-    #         val = int(eval('0x'+mem_out[IM2COL_BASE + j * IMG_H*IMG_W + i].strip()))
-    #         row.append(val)
-    #         print("%02X "%val, end='')
-    #     print('')
-    #     im2col.append(row)
-    # for i in range(IMG_H*IMG_W):
-    # row = []
-    for j in range(FILTER_SIZE*FILTER_SIZE*IMG_C):
-        idx = IM2COL_BASE + j * IMG_H*IMG_W + i
-        if idx >= len(mem_out):
-            print(f"Index out of range! idx={idx}, len(mem_out)={len(mem_out)}")
-        val = int(eval('0x'+mem_out[idx].strip()))
-        row.append(val)
-        print("%02X "%val, end='')
-    print('')
-    im2col.append(row)
-
+    for i in range(IMG_H*IMG_W):
+        row = []
+        for j in range(FILTER_SIZE*FILTER_SIZE*IMG_C):
+            val = int(eval('0x'+mem_out[IM2COL_BASE + j * IMG_H*IMG_W + i].strip()))
+            row.append(val)
+            print("%02X "%val, end='')
+        print('')
+        im2col.append(row)
+    
     im2col_groundtruth,_ = im2col_fun(input_nchw,FILTER_SIZE,FILTER_SIZE)
     print("###############")
     print("Your im2col output:")
