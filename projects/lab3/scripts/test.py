@@ -6,7 +6,7 @@ import numpy as np
 IMG_BASE    = 0x00000000
 WEIGHT_BASE = 0x00001000
 IM2COL_BASE = 0x00002000
-OUTPUT_BASE = 0x00003000
+OUTPUT_BASE = 0x00004000
 
 mem_file1 = './mem/mem_init.txt'
 mem_file2 = './mem/mem_out.txt'

@@ -35,7 +35,7 @@ parameter MEM_SIZE                 = 32'h00010000;
 parameter IMG_BASE                 = 32'h00000000;
 parameter WEIGHT_BASE              = 32'h00001000;
 parameter IM2COL_BASE              = 32'h00002000;
-parameter OUTPUT_BASE              = 32'h00003000;
+parameter OUTPUT_BASE              = 32'h00004000;
 
 reg [DATA_WIDTH*ARRAY_SIZE_M_MAX-1:0] X;
 reg [DATA_WIDTH*ARRAY_SIZE_K_MAX-1:0] W;
