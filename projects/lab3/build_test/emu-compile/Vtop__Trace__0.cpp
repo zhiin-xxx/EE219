@@ -2103,7 +2103,7 @@ void Vtop___024root__trace_chg_sub_0(Vtop___024root* vlSelf, VerilatedVcd::Buffe
         bufp->chgIData(oldp+1193,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__9__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__acc),32);
     }
     if (VL_UNLIKELY((vlSelf->__Vm_traceActivity[1U] 
-                     | vlSelf->__Vm_traceActivity[2U]))) {
+                     | vlSelf->__Vm_traceActivity[3U]))) {
         bufp->chgIData(oldp+1194,(((IData)(vlSelf->pe_top__DOT__rst_systolic)
                                     ? vlSelf->pe_top__DOT__X[0U]
                                     : 0U)),32);
@@ -4946,57 +4946,75 @@ void Vtop___024root__trace_chg_sub_0(Vtop___024root* vlSelf, VerilatedVcd::Buffe
                                     : 0U)),32);
     }
     if (VL_UNLIKELY(vlSelf->__Vm_traceActivity[2U])) {
-        bufp->chgBit(oldp+1762,(vlSelf->pe_top__DOT__rst_systolic));
-        bufp->chgCData(oldp+1763,(vlSelf->pe_top__DOT__state),2);
-        bufp->chgBit(oldp+1764,(vlSelf->pe_top__DOT__rst_n));
-        bufp->chgCData(oldp+1765,(vlSelf->pe_top__DOT__rst_cnt),2);
-        bufp->chgIData(oldp+1766,(vlSelf->pe_top__DOT__ph),32);
-        bufp->chgIData(oldp+1767,(vlSelf->pe_top__DOT__pc),32);
+        bufp->chgWData(oldp+1762,(vlSelf->pe_top__DOT__X_buffer[0]),768);
+        bufp->chgWData(oldp+1786,(vlSelf->pe_top__DOT__X_buffer[1]),768);
+        bufp->chgWData(oldp+1810,(vlSelf->pe_top__DOT__X_buffer[2]),768);
+        bufp->chgWData(oldp+1834,(vlSelf->pe_top__DOT__X_buffer[3]),768);
+        bufp->chgWData(oldp+1858,(vlSelf->pe_top__DOT__X_buffer[4]),768);
+        bufp->chgWData(oldp+1882,(vlSelf->pe_top__DOT__X_buffer[5]),768);
+        bufp->chgWData(oldp+1906,(vlSelf->pe_top__DOT__X_buffer[6]),768);
+        bufp->chgWData(oldp+1930,(vlSelf->pe_top__DOT__X_buffer[7]),768);
+        bufp->chgWData(oldp+1954,(vlSelf->pe_top__DOT__W_buffer[0]),256);
+        bufp->chgWData(oldp+1962,(vlSelf->pe_top__DOT__W_buffer[1]),256);
+        bufp->chgWData(oldp+1970,(vlSelf->pe_top__DOT__W_buffer[2]),256);
+        bufp->chgWData(oldp+1978,(vlSelf->pe_top__DOT__W_buffer[3]),256);
+        bufp->chgWData(oldp+1986,(vlSelf->pe_top__DOT__W_buffer[4]),256);
+        bufp->chgWData(oldp+1994,(vlSelf->pe_top__DOT__W_buffer[5]),256);
+        bufp->chgWData(oldp+2002,(vlSelf->pe_top__DOT__W_buffer[6]),256);
+        bufp->chgWData(oldp+2010,(vlSelf->pe_top__DOT__W_buffer[7]),256);
     }
     if (VL_UNLIKELY(vlSelf->__Vm_traceActivity[3U])) {
-        bufp->chgIData(oldp+1768,(vlSelf->pe_top__DOT__im2col__DOT__addr_wr_reg),32);
-        bufp->chgIData(oldp+1769,(vlSelf->pe_top__DOT__im2col__DOT__data_wr_reg),32);
-        bufp->chgBit(oldp+1770,(vlSelf->pe_top__DOT__mem_wr_en));
-        bufp->chgBit(oldp+1771,(vlSelf->pe_top__DOT__im2col_done));
-        bufp->chgBit(oldp+1772,(vlSelf->pe_top__DOT__im2col__DOT__n_cnt));
-        bufp->chgCData(oldp+1773,(vlSelf->pe_top__DOT__im2col__DOT__h_cnt),2);
-        bufp->chgCData(oldp+1774,(vlSelf->pe_top__DOT__im2col__DOT__w_cnt),3);
-        bufp->chgCData(oldp+1775,(vlSelf->pe_top__DOT__im2col__DOT__c_cnt),3);
-        bufp->chgBit(oldp+1776,(vlSelf->pe_top__DOT__im2col__DOT__n_s));
-        bufp->chgCData(oldp+1777,(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt),2);
-        bufp->chgCData(oldp+1778,(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt),3);
-        bufp->chgCData(oldp+1779,(vlSelf->pe_top__DOT__im2col__DOT__fh_cnt),2);
-        bufp->chgCData(oldp+1780,(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt),2);
-        bufp->chgCData(oldp+1781,(vlSelf->pe_top__DOT__im2col__DOT__ch_cnt),3);
-        bufp->chgCData(oldp+1782,(vlSelf->pe_top__DOT__im2col__DOT__fh_w_cnt),2);
-        bufp->chgCData(oldp+1783,(vlSelf->pe_top__DOT__im2col__DOT__fw_w_cnt),2);
-        bufp->chgCData(oldp+1784,(vlSelf->pe_top__DOT__im2col__DOT__ch_w_cnt),3);
-        bufp->chgCData(oldp+1785,(vlSelf->pe_top__DOT__im2col__DOT__fn_w),2);
-        bufp->chgCData(oldp+1786,(vlSelf->pe_top__DOT__im2col__DOT__fn_s),2);
-        bufp->chgCData(oldp+1787,(vlSelf->pe_top__DOT__im2col__DOT__fh_s_cnt),2);
-        bufp->chgCData(oldp+1788,(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt),2);
-        bufp->chgCData(oldp+1789,(vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt),3);
-        bufp->chgCData(oldp+1790,(vlSelf->pe_top__DOT__im2col__DOT__state),3);
-        bufp->chgCData(oldp+1791,(vlSelf->pe_top__DOT__im2col__DOT__write_phase),2);
-        bufp->chgIData(oldp+1792,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h),32);
-        bufp->chgIData(oldp+1793,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w),32);
-        bufp->chgIData(oldp+1794,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val),32);
+        bufp->chgBit(oldp+2018,(vlSelf->pe_top__DOT__rst_systolic));
+        bufp->chgCData(oldp+2019,(vlSelf->pe_top__DOT__state),2);
+        bufp->chgBit(oldp+2020,(vlSelf->pe_top__DOT__rst_n));
+        bufp->chgCData(oldp+2021,(vlSelf->pe_top__DOT__rst_cnt),2);
+        bufp->chgIData(oldp+2022,(vlSelf->pe_top__DOT__ph),32);
+        bufp->chgIData(oldp+2023,(vlSelf->pe_top__DOT__pc),32);
     }
     if (VL_UNLIKELY(vlSelf->__Vm_traceActivity[4U])) {
-        bufp->chgIData(oldp+1795,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__0__KET____DOT__PE_inst__DOT__y_out),32);
-        bufp->chgIData(oldp+1796,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__y_out),32);
-        bufp->chgIData(oldp+1797,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__y_out),32);
-        bufp->chgIData(oldp+1798,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__y_out),32);
-        bufp->chgIData(oldp+1799,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__y_out),32);
-        bufp->chgIData(oldp+1800,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__y_out),32);
-        bufp->chgIData(oldp+1801,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__y_out),32);
-        bufp->chgIData(oldp+1802,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__y_out),32);
+        bufp->chgIData(oldp+2024,(vlSelf->pe_top__DOT__im2col__DOT__addr_wr_reg),32);
+        bufp->chgIData(oldp+2025,(vlSelf->pe_top__DOT__im2col__DOT__data_wr_reg),32);
+        bufp->chgBit(oldp+2026,(vlSelf->pe_top__DOT__mem_wr_en));
+        bufp->chgBit(oldp+2027,(vlSelf->pe_top__DOT__im2col_done));
+        bufp->chgBit(oldp+2028,(vlSelf->pe_top__DOT__im2col__DOT__n_cnt));
+        bufp->chgCData(oldp+2029,(vlSelf->pe_top__DOT__im2col__DOT__h_cnt),2);
+        bufp->chgCData(oldp+2030,(vlSelf->pe_top__DOT__im2col__DOT__w_cnt),2);
+        bufp->chgCData(oldp+2031,(vlSelf->pe_top__DOT__im2col__DOT__c_cnt),3);
+        bufp->chgBit(oldp+2032,(vlSelf->pe_top__DOT__im2col__DOT__n_s));
+        bufp->chgCData(oldp+2033,(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt),2);
+        bufp->chgCData(oldp+2034,(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt),2);
+        bufp->chgBit(oldp+2035,(vlSelf->pe_top__DOT__im2col__DOT__fh_cnt));
+        bufp->chgBit(oldp+2036,(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt));
+        bufp->chgCData(oldp+2037,(vlSelf->pe_top__DOT__im2col__DOT__ch_cnt),3);
+        bufp->chgBit(oldp+2038,(vlSelf->pe_top__DOT__im2col__DOT__fh_w_cnt));
+        bufp->chgBit(oldp+2039,(vlSelf->pe_top__DOT__im2col__DOT__fw_w_cnt));
+        bufp->chgCData(oldp+2040,(vlSelf->pe_top__DOT__im2col__DOT__ch_w_cnt),3);
+        bufp->chgCData(oldp+2041,(vlSelf->pe_top__DOT__im2col__DOT__fn_w),3);
+        bufp->chgCData(oldp+2042,(vlSelf->pe_top__DOT__im2col__DOT__fn_s),3);
+        bufp->chgBit(oldp+2043,(vlSelf->pe_top__DOT__im2col__DOT__fh_s_cnt));
+        bufp->chgBit(oldp+2044,(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt));
+        bufp->chgCData(oldp+2045,(vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt),3);
+        bufp->chgCData(oldp+2046,(vlSelf->pe_top__DOT__im2col__DOT__state),3);
+        bufp->chgCData(oldp+2047,(vlSelf->pe_top__DOT__im2col__DOT__write_phase),2);
+        bufp->chgIData(oldp+2048,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h),32);
+        bufp->chgIData(oldp+2049,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w),32);
+        bufp->chgIData(oldp+2050,(vlSelf->pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val),32);
     }
-    bufp->chgBit(oldp+1803,(vlSelf->clk));
-    bufp->chgIData(oldp+1804,(vlSelf->pe_top__DOT__im2col__DOT__addr_rd_reg),32);
-    bufp->chgIData(oldp+1805,(vlSelf->pe_top__DOT__data_rd),32);
-    bufp->chgBit(oldp+1806,(vlSelf->pe_top__DOT__rst_im2col));
-    bufp->chgBit(oldp+1807,(vlSelf->pe_top__DOT__systolic_done));
+    if (VL_UNLIKELY(vlSelf->__Vm_traceActivity[5U])) {
+        bufp->chgIData(oldp+2051,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__0__KET____DOT__PE_inst__DOT__y_out),32);
+        bufp->chgIData(oldp+2052,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__y_out),32);
+        bufp->chgIData(oldp+2053,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__y_out),32);
+        bufp->chgIData(oldp+2054,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__y_out),32);
+        bufp->chgIData(oldp+2055,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__y_out),32);
+        bufp->chgIData(oldp+2056,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__y_out),32);
+        bufp->chgIData(oldp+2057,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__y_out),32);
+        bufp->chgIData(oldp+2058,(vlSelf->pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__y_out),32);
+    }
+    bufp->chgBit(oldp+2059,(vlSelf->clk));
+    bufp->chgIData(oldp+2060,(vlSelf->pe_top__DOT__im2col__DOT__addr_rd_reg),32);
+    bufp->chgIData(oldp+2061,(vlSelf->pe_top__DOT__data_rd),32);
+    bufp->chgBit(oldp+2062,(vlSelf->pe_top__DOT__rst_im2col));
+    bufp->chgBit(oldp+2063,(vlSelf->pe_top__DOT__systolic_done));
 }
 
 void Vtop___024root__trace_cleanup(void* voidSelf, VerilatedVcd* /*unused*/) {
@@ -5011,4 +5029,5 @@ void Vtop___024root__trace_cleanup(void* voidSelf, VerilatedVcd* /*unused*/) {
     vlSymsp->TOP.__Vm_traceActivity[2U] = 0U;
     vlSymsp->TOP.__Vm_traceActivity[3U] = 0U;
     vlSymsp->TOP.__Vm_traceActivity[4U] = 0U;
+    vlSymsp->TOP.__Vm_traceActivity[5U] = 0U;
 }
