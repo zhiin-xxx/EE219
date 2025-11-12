@@ -121,9 +121,9 @@ module im2col #(
                     $display("Read Feature Map: N=%d, H=%d, W=%d, C=%d, Data=%h", n_cnt, h_cnt, w_cnt, c_cnt, data_rd);
                     if (c_cnt == IMG_C-1) begin
                         c_cnt <= 0;
-                        if (w_cnt == IMG_W) begin
+                        if (w_cnt == IMG_W-1) begin
                             w_cnt <= 0;
-                            if (h_cnt == IMG_H) begin
+                            if (h_cnt == IMG_H-1) begin
                                 h_cnt <= 0;
                                 if (n_cnt == N-1) begin
                                     n_cnt <= 0;

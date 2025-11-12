@@ -6642,9 +6642,9 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__8(Vtop___024root* vlSelf) 
                       32,vlSelf->pe_top__DOT__data_rd);
             if ((3U == vlSelf->pe_top__DOT__im2col__DOT__c_cnt)) {
                 vlSelf->__Vdly__pe_top__DOT__im2col__DOT__c_cnt = 0U;
-                if ((1U == vlSelf->pe_top__DOT__im2col__DOT__w_cnt)) {
+                if ((0U == vlSelf->pe_top__DOT__im2col__DOT__w_cnt)) {
                     vlSelf->__Vdly__pe_top__DOT__im2col__DOT__w_cnt = 0U;
-                    if ((3U == vlSelf->pe_top__DOT__im2col__DOT__h_cnt)) {
+                    if ((2U == vlSelf->pe_top__DOT__im2col__DOT__h_cnt)) {
                         vlSelf->__Vdly__pe_top__DOT__im2col__DOT__h_cnt = 0U;
                         if ((0U == vlSelf->pe_top__DOT__im2col__DOT__n_cnt)) {
                             vlSelf->__Vdly__pe_top__DOT__im2col__DOT__n_cnt = 0U;
