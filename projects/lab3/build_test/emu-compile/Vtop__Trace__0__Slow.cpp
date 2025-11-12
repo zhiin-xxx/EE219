@@ -40,8 +40,8 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     for (int i = 0; i < 4; ++i) {
         tracep->declArray(c+1763+i*24,"X_buffer", true,(i+0), 767,0);
     }
-    for (int i = 0; i < 8; ++i) {
-        tracep->declArray(c+1859+i*4,"W_buffer", true,(i+0), 127,0);
+    for (int i = 0; i < 4; ++i) {
+        tracep->declArray(c+1859+i*8,"W_buffer", true,(i+0), 255,0);
     }
     tracep->declBus(c+1953,"addr_rd", false,-1, 31,0);
     tracep->declBus(c+1897,"addr_wr", false,-1, 31,0);
@@ -8651,14 +8651,10 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullWData(oldp+1787,(vlSelf->pe_top__DOT__X_buffer[1]),768);
     bufp->fullWData(oldp+1811,(vlSelf->pe_top__DOT__X_buffer[2]),768);
     bufp->fullWData(oldp+1835,(vlSelf->pe_top__DOT__X_buffer[3]),768);
-    bufp->fullWData(oldp+1859,(vlSelf->pe_top__DOT__W_buffer[0]),128);
-    bufp->fullWData(oldp+1863,(vlSelf->pe_top__DOT__W_buffer[1]),128);
-    bufp->fullWData(oldp+1867,(vlSelf->pe_top__DOT__W_buffer[2]),128);
-    bufp->fullWData(oldp+1871,(vlSelf->pe_top__DOT__W_buffer[3]),128);
-    bufp->fullWData(oldp+1875,(vlSelf->pe_top__DOT__W_buffer[4]),128);
-    bufp->fullWData(oldp+1879,(vlSelf->pe_top__DOT__W_buffer[5]),128);
-    bufp->fullWData(oldp+1883,(vlSelf->pe_top__DOT__W_buffer[6]),128);
-    bufp->fullWData(oldp+1887,(vlSelf->pe_top__DOT__W_buffer[7]),128);
+    bufp->fullWData(oldp+1859,(vlSelf->pe_top__DOT__W_buffer[0]),256);
+    bufp->fullWData(oldp+1867,(vlSelf->pe_top__DOT__W_buffer[1]),256);
+    bufp->fullWData(oldp+1875,(vlSelf->pe_top__DOT__W_buffer[2]),256);
+    bufp->fullWData(oldp+1883,(vlSelf->pe_top__DOT__W_buffer[3]),256);
     bufp->fullBit(oldp+1891,(vlSelf->pe_top__DOT__rst_systolic));
     bufp->fullCData(oldp+1892,(vlSelf->pe_top__DOT__state),2);
     bufp->fullBit(oldp+1893,(vlSelf->pe_top__DOT__rst_n));

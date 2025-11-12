@@ -45,8 +45,7 @@ wire                                    mem_w_en;
 wire [31:0]                             mem_addr;
 
 reg [DATA_WIDTH*ARRAY_SIZE_M_MAX-1:0] X_buffer [0:N-1];
-reg [DATA_WIDTH*N-1:0] W_buffer [0:ARRAY_SIZE_K_MAX-1];
-
+reg [DATA_WIDTH*ARRAY_SIZE_K_MAX-1:0] W_buffer [0:N-1];
 genvar i, j, k;
 
 wire [ADDR_WIDTH-1:0] addr_rd, addr_wr;
@@ -136,9 +135,9 @@ always@(posedge clk) begin
                     end
                 end
             $display("Completed writing weight. Dumping contents:");
-                for (ph = 0; ph < K; ph = ph + 1) begin
-                    for (pc = 0; pc < N; pc = pc + 1) begin
-                        $display("weight[%0d][%0d] = %0h",ph, pc, mem[WEIGHT_BASE+ph*N+pc]);
+                for (ph = 0; ph < N; ph = ph + 1) begin
+                    for (pc = 0; pc < K; pc = pc + 1) begin
+                        $display("weight[%0d][%0d] = %0h",ph, pc, mem[WEIGHT_BASE+ph*K+pc]);
                     end
                 end
                 // $writememh("../mem/mem_out.txt", mem);
@@ -185,10 +184,10 @@ initial begin
     rst_cnt      = 2'b11;
 end
 
-for (i = 0; i < K; i = i + 1) begin
-    for (j = 0; j < N; j = j + 1) begin
+for (i = 0; i < N; i = i + 1) begin
+    for (j = 0; j < K; j = j + 1) begin
         always@(posedge im2col_done) begin
-            W_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[WEIGHT_BASE + i*N +j];
+            W_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[WEIGHT_BASE + i*K +j];
         end
     end
 end
@@ -227,7 +226,7 @@ always@(posedge clk or negedge rst_systolic) begin
         for (b = 0; b < K; b = b + 1) begin
             if (X_count >= b && X_count < N + b) begin
                 W[b*DATA_WIDTH +: DATA_WIDTH]
-                    <= W_buffer[b][(X_count - b)*DATA_WIDTH +: DATA_WIDTH];
+                    <= W_buffer[X_count - b][b*DATA_WIDTH +: DATA_WIDTH];
             end
             else begin
                 W[b*DATA_WIDTH +: DATA_WIDTH] <= 0;

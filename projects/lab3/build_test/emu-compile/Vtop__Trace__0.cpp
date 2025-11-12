@@ -4950,14 +4950,10 @@ void Vtop___024root__trace_chg_sub_0(Vtop___024root* vlSelf, VerilatedVcd::Buffe
         bufp->chgWData(oldp+1786,(vlSelf->pe_top__DOT__X_buffer[1]),768);
         bufp->chgWData(oldp+1810,(vlSelf->pe_top__DOT__X_buffer[2]),768);
         bufp->chgWData(oldp+1834,(vlSelf->pe_top__DOT__X_buffer[3]),768);
-        bufp->chgWData(oldp+1858,(vlSelf->pe_top__DOT__W_buffer[0]),128);
-        bufp->chgWData(oldp+1862,(vlSelf->pe_top__DOT__W_buffer[1]),128);
-        bufp->chgWData(oldp+1866,(vlSelf->pe_top__DOT__W_buffer[2]),128);
-        bufp->chgWData(oldp+1870,(vlSelf->pe_top__DOT__W_buffer[3]),128);
-        bufp->chgWData(oldp+1874,(vlSelf->pe_top__DOT__W_buffer[4]),128);
-        bufp->chgWData(oldp+1878,(vlSelf->pe_top__DOT__W_buffer[5]),128);
-        bufp->chgWData(oldp+1882,(vlSelf->pe_top__DOT__W_buffer[6]),128);
-        bufp->chgWData(oldp+1886,(vlSelf->pe_top__DOT__W_buffer[7]),128);
+        bufp->chgWData(oldp+1858,(vlSelf->pe_top__DOT__W_buffer[0]),256);
+        bufp->chgWData(oldp+1866,(vlSelf->pe_top__DOT__W_buffer[1]),256);
+        bufp->chgWData(oldp+1874,(vlSelf->pe_top__DOT__W_buffer[2]),256);
+        bufp->chgWData(oldp+1882,(vlSelf->pe_top__DOT__W_buffer[3]),256);
     }
     if (VL_UNLIKELY(vlSelf->__Vm_traceActivity[3U])) {
         bufp->chgBit(oldp+1890,(vlSelf->pe_top__DOT__rst_systolic));
