@@ -110,7 +110,6 @@ VL_ATTR_COLD void Vtop___024root___eval_initial__TOP(Vtop___024root* vlSelf) {
         = __Vtemp_h34d6b87c__0[0x16U];
     vlSelf->pe_top__DOT____Vxrand_h2e18e29f__0[0x17U] 
         = __Vtemp_h34d6b87c__0[0x17U];
-    VL_WRITEF("IMG_C = 8\n");
     __Vtemp_h52ce9f5c__0[0U] = 0x2e747874U;
     __Vtemp_h52ce9f5c__0[1U] = 0x696e6974U;
     __Vtemp_h52ce9f5c__0[2U] = 0x6d656d5fU;
@@ -127,7 +126,6 @@ VL_ATTR_COLD void Vtop___024root___eval_initial__TOP(Vtop___024root* vlSelf) {
     __Vtemp_h4d31bc9d__0[4U] = 0x2e2eU;
     vlSelf->pe_top__DOT__fd = VL_FOPEN_NN(VL_CVT_PACK_STR_NW(5, __Vtemp_h4d31bc9d__0)
                                           , std::string{"w"});
-    VL_WRITEF("IMG_C = 8\n");
 }
 
 VL_ATTR_COLD void Vtop___024root___eval_final(Vtop___024root* vlSelf) {

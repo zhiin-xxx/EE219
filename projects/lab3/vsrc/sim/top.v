@@ -15,9 +15,6 @@
 module pe_top(
     input clk
 );
-initial begin
-    $display("IMG_C = %0d", IMG_C);
-end
 
 parameter ARRAY_SIZE_M_MAX         = `ARRAY_SIZE_M_MAX;
 parameter ARRAY_SIZE_N_MAX         = `ARRAY_SIZE_N_MAX;
@@ -161,6 +158,7 @@ always@(posedge clk) begin
                     $fdisplay(fd, "%08h", mem[m]); // 每次写一行，16 进制，8 位宽
                 end
                 $fclose(fd);
+                $finish; 
             end
             else begin
                 state       <= `STATE_SYSTOLIC;

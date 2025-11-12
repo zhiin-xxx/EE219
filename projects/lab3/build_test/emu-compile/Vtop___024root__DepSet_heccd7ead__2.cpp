@@ -176,6 +176,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__7(Vtop___024root* vlSelf) 
                                           + vlSelf->pe_top__DOT__m);
             }
             VL_FCLOSE_I(vlSelf->pe_top__DOT__fd); vlSelf->pe_top__DOT__fd = 0;
+            VL_FINISH_MT("vsrc/sim/top.v", 161, "");
         } else {
             vlSelf->__Vdly__pe_top__DOT__state = 2U;
         }
