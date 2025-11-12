@@ -1,6 +1,6 @@
 `timescale 1ns / 1ps
 
-`define CLOG2_SAFE(x) ((($clog2(x)) > 0) ? $clog2(x) : 1)
+// `define CLOG2_SAFE(x) ((($clog2(x)) > 0) ? $clog2(x) : 1)
 
 module im2col #(
     parameter IMG_C       = 1,
@@ -26,44 +26,43 @@ module im2col #(
 );
 
     reg [DATA_WIDTH-1:0] feature_map [0:N-1][0:IMG_H-1][0:IMG_W-1][0:IMG_C-1];
+    // localparam N_WIDTH        = `CLOG2_SAFE(N);
+    // localparam H_WIDTH        = `CLOG2_SAFE(IMG_H);
+    // localparam W_WIDTH        = `CLOG2_SAFE(IMG_W);
+    // localparam C_WIDTH        = `CLOG2_SAFE(IMG_C);
+    // localparam OUT_H_WIDTH    = `CLOG2_SAFE(IMG_H); // OUT_H=IMG_H
+    // localparam OUT_W_WIDTH    = `CLOG2_SAFE(IMG_W); // OUT_W=IMG_W
+    // localparam FILTER_WIDTH   = `CLOG2_SAFE(FILTER_SIZE);
+    // localparam FILTER_NUM_WIDTH = `CLOG2_SAFE(FILTER_NUM);
 
-    localparam N_WIDTH        = `CLOG2_SAFE(N);
-    localparam H_WIDTH        = `CLOG2_SAFE(IMG_H);
-    localparam W_WIDTH        = `CLOG2_SAFE(IMG_W);
-    localparam C_WIDTH        = `CLOG2_SAFE(IMG_C);
-    localparam OUT_H_WIDTH    = `CLOG2_SAFE(IMG_H); // OUT_H=IMG_H
-    localparam OUT_W_WIDTH    = `CLOG2_SAFE(IMG_W); // OUT_W=IMG_W
-    localparam FILTER_WIDTH   = `CLOG2_SAFE(FILTER_SIZE);
-    localparam FILTER_NUM_WIDTH = `CLOG2_SAFE(FILTER_NUM);
+    // localparam [H_WIDTH-1:0] IMG_H_M1 = H_WIDTH'(IMG_H - 1);
+    // localparam [W_WIDTH-1:0] IMG_W_M1 = W_WIDTH'(IMG_W - 1);
+    // localparam [OUT_H_WIDTH-1:0] OUT_H_M1 = OUT_H_WIDTH'(OUT_H - 1);
+    // localparam [OUT_W_WIDTH-1:0] OUT_W_M1 = OUT_W_WIDTH'(OUT_W - 1);
+    // localparam [C_WIDTH-1:0] IMG_C_M1 = C_WIDTH'(IMG_C - 1);
+    // localparam [FILTER_NUM_WIDTH-1:0] FILTER_NUM_M1 = FILTER_NUM_WIDTH'(FILTER_NUM - 1);
 
-    localparam [H_WIDTH-1:0] IMG_H_M1 = H_WIDTH'(IMG_H - 1);
-    localparam [W_WIDTH-1:0] IMG_W_M1 = W_WIDTH'(IMG_W - 1);
-    localparam [OUT_H_WIDTH-1:0] OUT_H_M1 = OUT_H_WIDTH'(OUT_H - 1);
-    localparam [OUT_W_WIDTH-1:0] OUT_W_M1 = OUT_W_WIDTH'(OUT_W - 1);
-    localparam [C_WIDTH-1:0] IMG_C_M1 = C_WIDTH'(IMG_C - 1);
-    localparam [FILTER_NUM_WIDTH-1:0] FILTER_NUM_M1 = FILTER_NUM_WIDTH'(FILTER_NUM - 1);
+    reg [32-1:0]  n_cnt;
+    reg [32-1:0]  h_cnt;
+    reg [32-1:0]  w_cnt;
+    reg [32-1:0]  c_cnt;
 
-    reg [N_WIDTH-1:0]  n_cnt;
-    reg [H_WIDTH-1:0]  h_cnt;
-    reg [W_WIDTH-1:0]  w_cnt;
-    reg [C_WIDTH-1:0]  c_cnt;
+    reg [32-1:0]  n_s;
+    reg [32-1:0] oh_cnt;
+    reg [32-1:0] ow_cnt;
+    reg [32-1:0] fh_cnt;
+    reg [32-1:0] fw_cnt;
+    reg [32-1:0] ch_cnt;
 
-    reg [N_WIDTH-1:0]  n_s;
-    reg [OUT_H_WIDTH-1:0] oh_cnt;
-    reg [OUT_W_WIDTH-1:0] ow_cnt;
-    reg [FILTER_WIDTH-1:0] fh_cnt;
-    reg [FILTER_WIDTH-1:0] fw_cnt;
-    reg [C_WIDTH-1:0] ch_cnt;
+    reg [32-1:0] fh_w_cnt;
+    reg [32-1:0] fw_w_cnt;
+    reg [32-1:0] ch_w_cnt;
+    reg [32-1:0] fn_w;
 
-    reg [FILTER_WIDTH-1:0] fh_w_cnt;
-    reg [FILTER_WIDTH-1:0] fw_w_cnt;
-    reg [C_WIDTH-1:0] ch_w_cnt;
-    reg [FILTER_NUM_WIDTH-1:0] fn_w;
-
-    reg [FILTER_NUM_WIDTH-1:0] fn_s;
-    reg [FILTER_WIDTH-1:0] fh_s_cnt;
-    reg [FILTER_WIDTH-1:0] fw_s_cnt;
-    reg [C_WIDTH-1:0] ch_s_cnt;
+    reg [32-1:0] fn_s;
+    reg [32-1:0] fh_s_cnt;
+    reg [32-1:0] fw_s_cnt;
+    reg [32-1:0] ch_s_cnt;
 
     // Weight map
     reg [DATA_WIDTH-1:0] weight_map [0:FILTER_SIZE-1][0:FILTER_SIZE-1][0:IMG_C-1][0:FILTER_NUM-1];
@@ -120,11 +119,11 @@ module im2col #(
                 INPUT_READ: begin
                     feature_map[n_cnt][h_cnt][w_cnt][c_cnt] <= data_rd;
                     $display("Read Feature Map: N=%d, H=%d, W=%d, C=%d, Data=%h", n_cnt, h_cnt, w_cnt, c_cnt, data_rd);
-                    if (c_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                    if (c_cnt == IMG_C-1) begin
                         c_cnt <= 0;
-                        if (w_cnt == IMG_W_M1) begin
+                        if (w_cnt == IMG_W) begin
                             w_cnt <= 0;
-                            if (h_cnt == IMG_H_M1) begin
+                            if (h_cnt == IMG_H) begin
                                 h_cnt <= 0;
                                 if (n_cnt == N-1) begin
                                     n_cnt <= 0;
@@ -169,10 +168,8 @@ module im2col #(
                     reg [DATA_WIDTH-1:0] val;
                     case(write_phase)
                         WP_PREP: begin
-                            src_h = {{(32-OUT_H_WIDTH){1'b0}}, oh_cnt} + 
-                                    {{(32-FILTER_WIDTH){1'b0}}, fh_cnt} - PADDING;
-                            src_w = {{(32-OUT_W_WIDTH){1'b0}}, ow_cnt} + 
-                                    {{(32-FILTER_WIDTH){1'b0}}, fw_cnt} - PADDING;
+                            src_h = oh_cnt + fh_cnt - PADDING;
+                            src_w = ow_cnt+ fw_cnt - PADDING;
                             // $display("Calculating SrcH and SrcW: OH=%d, OW=%d, FH=%d, FW=%d => SrcH=%d, SrcW=%d", 
                                     //  oh_cnt, ow_cnt, fh_cnt, fw_cnt, src_h, src_w);
                             if (src_h >= 0 && src_h < IMG_H && src_w >= 0 && src_w < IMG_W)
@@ -191,15 +188,15 @@ module im2col #(
                             write_phase <= WP_PREP;
                             $display("Write Im2Col: N=%d, OH=%d, OW=%d, FH=%d, FW=%d, CH=%d, SrcH=%d, SrcW=%d, Data=%h,ADDR=%h", 
                                     n_s, oh_cnt, ow_cnt, fh_cnt, fw_cnt, ch_cnt, src_h, src_w, val, addr_wr_reg);
-                            if (ow_cnt == W_WIDTH'(OUT_W-1)) begin
+                            if (ow_cnt == OUT_W-1) begin
                                 ow_cnt <= 0;
-                                if (oh_cnt == H_WIDTH'(OUT_H-1)) begin
+                                if (oh_cnt == OUT_H-1) begin
                                     oh_cnt <= 0;
                                     if (fw_cnt == FILTER_SIZE-1) begin
                                         fw_cnt <= 0;
                                         if (fh_cnt == FILTER_SIZE-1) begin
                                             fh_cnt <= 0;
-                                            if (ch_cnt == IMG_C_M1[C_WIDTH-1:0]) begin
+                                            if (ch_cnt == IMG_C-1) begin
                                                 ch_cnt <= 0;
                                                 if (n_s == N-1) begin
                                                     n_s <= 0;
@@ -235,8 +232,8 @@ module im2col #(
                     endcase
                     end
                 INPUT_LATENCY_WEIGHT: begin
-                    state <= WEIGHT_READ;
-                    addr_rd_reg <= addr_rd_reg+1;
+                    // state <= WEIGHT_READ;
+                    // addr_rd_reg <= addr_rd_reg+1;
                     done <= 1;
                     mem_wr_en <= 0;
                     state <= QUIT;
