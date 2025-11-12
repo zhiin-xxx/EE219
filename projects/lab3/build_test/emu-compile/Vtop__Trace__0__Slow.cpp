@@ -20,18 +20,18 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+2324,"IMG_C", false,-1, 31,0);
     tracep->declBus(c+2325,"IMG_H", false,-1, 31,0);
     tracep->declBus(c+2326,"IMG_W", false,-1, 31,0);
-    tracep->declBus(c+2325,"FILTER_NUM", false,-1, 31,0);
-    tracep->declBus(c+2325,"FILTER_SIZE", false,-1, 31,0);
-    tracep->declBus(c+2326,"M", false,-1, 31,0);
+    tracep->declBus(c+2327,"FILTER_NUM", false,-1, 31,0);
+    tracep->declBus(c+2328,"FILTER_SIZE", false,-1, 31,0);
+    tracep->declBus(c+2329,"M", false,-1, 31,0);
     tracep->declBus(c+2324,"N", false,-1, 31,0);
-    tracep->declBus(c+2325,"K", false,-1, 31,0);
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2327,"ADDR_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2328,"MEM_SIZE", false,-1, 31,0);
-    tracep->declBus(c+2329,"IMG_BASE", false,-1, 31,0);
-    tracep->declBus(c+2330,"WEIGHT_BASE", false,-1, 31,0);
-    tracep->declBus(c+2331,"IM2COL_BASE", false,-1, 31,0);
-    tracep->declBus(c+2332,"OUTPUT_BASE", false,-1, 31,0);
+    tracep->declBus(c+2327,"K", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"ADDR_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2331,"MEM_SIZE", false,-1, 31,0);
+    tracep->declBus(c+2332,"IMG_BASE", false,-1, 31,0);
+    tracep->declBus(c+2333,"WEIGHT_BASE", false,-1, 31,0);
+    tracep->declBus(c+2334,"IM2COL_BASE", false,-1, 31,0);
+    tracep->declBus(c+2335,"OUTPUT_BASE", false,-1, 31,0);
     tracep->declArray(c+1,"X", false,-1, 767,0);
     tracep->declArray(c+25,"W", false,-1, 255,0);
     tracep->declArray(c+33,"Y", false,-1, 255,0);
@@ -55,9 +55,9 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+2276,"state", false,-1, 1,0);
     tracep->declBit(c+2277,"rst_n", false,-1);
     tracep->declBus(c+2278,"rst_cnt", false,-1, 1,0);
-    tracep->declBus(c+2333,"pi", false,-1, 31,0);
+    tracep->declBus(c+2336,"pi", false,-1, 31,0);
     tracep->declBus(c+2279,"ph", false,-1, 31,0);
-    tracep->declBus(c+2334,"pw", false,-1, 31,0);
+    tracep->declBus(c+2337,"pw", false,-1, 31,0);
     tracep->declBus(c+2280,"pc", false,-1, 31,0);
     tracep->declBit(c+43,"done_first_row", false,-1);
     tracep->declBus(c+44,"X_count", false,-1, 31,0);
@@ -67,14 +67,14 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+2324,"IMG_C", false,-1, 31,0);
     tracep->declBus(c+2326,"IMG_W", false,-1, 31,0);
     tracep->declBus(c+2325,"IMG_H", false,-1, 31,0);
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2327,"ADDR_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2325,"FILTER_SIZE", false,-1, 31,0);
-    tracep->declBus(c+2325,"FILTER_NUM", false,-1, 31,0);
-    tracep->declBus(c+2329,"IMG_BASE", false,-1, 31,0);
-    tracep->declBus(c+2331,"IM2COL_BASE", false,-1, 31,0);
-    tracep->declBus(c+2330,"WEIGHT_BASE", false,-1, 31,0);
-    tracep->declBus(c+2325,"N", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"ADDR_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2328,"FILTER_SIZE", false,-1, 31,0);
+    tracep->declBus(c+2327,"FILTER_NUM", false,-1, 31,0);
+    tracep->declBus(c+2332,"IMG_BASE", false,-1, 31,0);
+    tracep->declBus(c+2334,"IM2COL_BASE", false,-1, 31,0);
+    tracep->declBus(c+2333,"WEIGHT_BASE", false,-1, 31,0);
+    tracep->declBus(c+2328,"N", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2319,"rst_n", false,-1);
     tracep->declBus(c+2318,"data_rd", false,-1, 31,0);
@@ -83,26 +83,26 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+2317,"addr_rd", false,-1, 31,0);
     tracep->declBit(c+2284,"done", false,-1);
     tracep->declBit(c+2283,"mem_wr_en", false,-1);
-    tracep->declBus(c+2325,"N_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2325,"H_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2335,"W_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2328,"N_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2338,"H_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2338,"W_WIDTH", false,-1, 31,0);
     tracep->declBus(c+2326,"C_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2325,"OUT_H_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2335,"OUT_W_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2325,"FILTER_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2338,"OUT_H_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2338,"OUT_W_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2328,"FILTER_WIDTH", false,-1, 31,0);
     tracep->declBus(c+2325,"FILTER_NUM_WIDTH", false,-1, 31,0);
-    tracep->declBus(c+2336,"IMG_H_M1", false,-1, 0,0);
-    tracep->declBus(c+2337,"IMG_W_M1", false,-1, 1,0);
-    tracep->declBus(c+2336,"OUT_H_M1", false,-1, 0,0);
-    tracep->declBus(c+2337,"OUT_W_M1", false,-1, 1,0);
-    tracep->declBus(c+2338,"IMG_C_M1", false,-1, 3,0);
-    tracep->declBus(c+2336,"FILTER_NUM_M1", false,-1, 0,0);
+    tracep->declBus(c+2339,"IMG_H_M1", false,-1, 1,0);
+    tracep->declBus(c+2340,"IMG_W_M1", false,-1, 1,0);
+    tracep->declBus(c+2339,"OUT_H_M1", false,-1, 1,0);
+    tracep->declBus(c+2340,"OUT_W_M1", false,-1, 1,0);
+    tracep->declBus(c+2341,"IMG_C_M1", false,-1, 3,0);
+    tracep->declBus(c+2342,"FILTER_NUM_M1", false,-1, 2,0);
     tracep->declBus(c+2285,"n_cnt", false,-1, 0,0);
-    tracep->declBus(c+2286,"h_cnt", false,-1, 0,0);
+    tracep->declBus(c+2286,"h_cnt", false,-1, 1,0);
     tracep->declBus(c+2287,"w_cnt", false,-1, 1,0);
     tracep->declBus(c+2288,"c_cnt", false,-1, 3,0);
     tracep->declBus(c+2289,"n_s", false,-1, 0,0);
-    tracep->declBus(c+2290,"oh_cnt", false,-1, 0,0);
+    tracep->declBus(c+2290,"oh_cnt", false,-1, 1,0);
     tracep->declBus(c+2291,"ow_cnt", false,-1, 1,0);
     tracep->declBus(c+2292,"fh_cnt", false,-1, 0,0);
     tracep->declBus(c+2293,"fw_cnt", false,-1, 0,0);
@@ -110,89 +110,35 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+2295,"fh_w_cnt", false,-1, 0,0);
     tracep->declBus(c+2296,"fw_w_cnt", false,-1, 0,0);
     tracep->declBus(c+2297,"ch_w_cnt", false,-1, 3,0);
-    tracep->declBus(c+2298,"fn_w", false,-1, 0,0);
-    tracep->declBus(c+2299,"fn_s", false,-1, 0,0);
+    tracep->declBus(c+2298,"fn_w", false,-1, 2,0);
+    tracep->declBus(c+2299,"fn_s", false,-1, 2,0);
     tracep->declBus(c+2300,"fh_s_cnt", false,-1, 0,0);
     tracep->declBus(c+2301,"fw_s_cnt", false,-1, 0,0);
     tracep->declBus(c+2302,"ch_s_cnt", false,-1, 3,0);
-    tracep->pushNamePrefix("weight_map");
-    tracep->pushNamePrefix("[0]");
-    tracep->pushNamePrefix("[0]");
-    tracep->pushNamePrefix("[0]");
-    tracep->declBus(c+2339,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[1]");
-    tracep->declBus(c+2340,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[2]");
-    tracep->declBus(c+2341,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[3]");
-    tracep->declBus(c+2342,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[4]");
-    tracep->declBus(c+2343,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[5]");
-    tracep->declBus(c+2344,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[6]");
-    tracep->declBus(c+2345,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[7]");
-    tracep->declBus(c+2346,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[8]");
-    tracep->declBus(c+2347,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[9]");
-    tracep->declBus(c+2348,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[10]");
-    tracep->declBus(c+2349,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[11]");
-    tracep->declBus(c+2350,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[12]");
-    tracep->declBus(c+2351,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[13]");
-    tracep->declBus(c+2352,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[14]");
-    tracep->declBus(c+2353,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->pushNamePrefix("[15]");
-    tracep->declBus(c+2354,"[0]", false,-1, 31,0);
-    tracep->popNamePrefix(1);
-    tracep->popNamePrefix(1);
-    tracep->popNamePrefix(1);
-    tracep->popNamePrefix(1);
     tracep->declBus(c+2317,"addr_rd_reg", false,-1, 31,0);
     tracep->declBus(c+2281,"addr_wr_reg", false,-1, 31,0);
     tracep->declBus(c+2282,"data_wr_reg", false,-1, 31,0);
-    tracep->declBus(c+2355,"PADDING", false,-1, 31,0);
-    tracep->declBus(c+2325,"STRIDE", false,-1, 31,0);
+    tracep->declBus(c+2343,"PADDING", false,-1, 31,0);
+    tracep->declBus(c+2328,"STRIDE", false,-1, 31,0);
     tracep->declBus(c+2325,"OUT_H", false,-1, 31,0);
     tracep->declBus(c+2326,"OUT_W", false,-1, 31,0);
     tracep->declBus(c+2303,"state", false,-1, 2,0);
-    tracep->declBus(c+2356,"IDLE", false,-1, 2,0);
-    tracep->declBus(c+2357,"INPUT_READ", false,-1, 2,0);
-    tracep->declBus(c+2358,"INPUT_STORE", false,-1, 2,0);
-    tracep->declBus(c+2359,"WEIGHT_READ", false,-1, 2,0);
-    tracep->declBus(c+2360,"WEIGHT_STORE", false,-1, 2,0);
-    tracep->declBus(c+2361,"QUIT", false,-1, 2,0);
-    tracep->declBus(c+2362,"INPUT_LATENCY", false,-1, 2,0);
-    tracep->declBus(c+2363,"INPUT_LATENCY_WEIGHT", false,-1, 2,0);
-    tracep->declBus(c+2364,"pi", false,-1, 31,0);
-    tracep->declBus(c+2365,"ph", false,-1, 31,0);
-    tracep->declBus(c+2366,"pw", false,-1, 31,0);
-    tracep->declBus(c+2367,"pc", false,-1, 31,0);
+    tracep->declBus(c+2344,"IDLE", false,-1, 2,0);
+    tracep->declBus(c+2345,"INPUT_READ", false,-1, 2,0);
+    tracep->declBus(c+2346,"INPUT_STORE", false,-1, 2,0);
+    tracep->declBus(c+2347,"WEIGHT_READ", false,-1, 2,0);
+    tracep->declBus(c+2348,"WEIGHT_STORE", false,-1, 2,0);
+    tracep->declBus(c+2349,"QUIT", false,-1, 2,0);
+    tracep->declBus(c+2342,"INPUT_LATENCY", false,-1, 2,0);
+    tracep->declBus(c+2350,"INPUT_LATENCY_WEIGHT", false,-1, 2,0);
+    tracep->declBus(c+2351,"pi", false,-1, 31,0);
+    tracep->declBus(c+2352,"ph", false,-1, 31,0);
+    tracep->declBus(c+2353,"pw", false,-1, 31,0);
+    tracep->declBus(c+2354,"pc", false,-1, 31,0);
     tracep->declBus(c+2304,"write_phase", false,-1, 1,0);
-    tracep->declBus(c+2368,"WP_PREP", false,-1, 1,0);
-    tracep->declBus(c+2369,"WP_FIRE", false,-1, 1,0);
-    tracep->declBus(c+2337,"WP_POST", false,-1, 1,0);
+    tracep->declBus(c+2355,"WP_PREP", false,-1, 1,0);
+    tracep->declBus(c+2339,"WP_FIRE", false,-1, 1,0);
+    tracep->declBus(c+2340,"WP_POST", false,-1, 1,0);
     tracep->pushNamePrefix("unnamedblk1 ");
     tracep->declBus(c+2305,"src_h", false,-1, 31,0);
     tracep->declBus(c+2306,"src_w", false,-1, 31,0);
@@ -202,12 +148,12 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+2321,"ARRAY_SIZE_M_MAX", false,-1, 31,0);
     tracep->declBus(c+2322,"ARRAY_SIZE_N_MAX", false,-1, 31,0);
     tracep->declBus(c+2323,"ARRAY_SIZE_K_MAX", false,-1, 31,0);
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
-    tracep->declBus(c+2370,"M", false,-1, 31,0);
-    tracep->declBus(c+2371,"N", false,-1, 31,0);
-    tracep->declBus(c+2325,"K", false,-1, 31,0);
+    tracep->declBus(c+2356,"M", false,-1, 31,0);
+    tracep->declBus(c+2357,"N", false,-1, 31,0);
+    tracep->declBus(c+2327,"K", false,-1, 31,0);
     tracep->declArray(c+1,"X", false,-1, 767,0);
     tracep->declArray(c+25,"W", false,-1, 255,0);
     tracep->declArray(c+33,"Y", false,-1, 255,0);
@@ -224,14 +170,14 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->pushNamePrefix("pe_col[0] ");
     tracep->declBus(c+51,"x_in", false,-1, 31,0);
     tracep->declBus(c+52,"w_in", false,-1, 31,0);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+53,"output_en", false,-1);
     tracep->declBit(c+54,"bypass", false,-1);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->declBus(c+51,"x_in", false,-1, 31,0);
     tracep->declBus(c+52,"w_in", false,-1, 31,0);
     tracep->declBus(c+1195,"x_out", false,-1, 31,0);
@@ -242,14 +188,14 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->pushNamePrefix("pe_col[1] ");
     tracep->declBus(c+56,"x_in", false,-1, 31,0);
     tracep->declBus(c+57,"w_in", false,-1, 31,0);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+58,"output_en", false,-1);
     tracep->declBit(c+59,"bypass", false,-1);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->declBus(c+56,"x_in", false,-1, 31,0);
     tracep->declBus(c+57,"w_in", false,-1, 31,0);
     tracep->declBus(c+1198,"x_out", false,-1, 31,0);
@@ -260,14 +206,14 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->pushNamePrefix("pe_col[2] ");
     tracep->declBus(c+61,"x_in", false,-1, 31,0);
     tracep->declBus(c+62,"w_in", false,-1, 31,0);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+63,"output_en", false,-1);
     tracep->declBit(c+64,"bypass", false,-1);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->declBus(c+61,"x_in", false,-1, 31,0);
     tracep->declBus(c+62,"w_in", false,-1, 31,0);
     tracep->declBus(c+1201,"x_out", false,-1, 31,0);
@@ -278,14 +224,14 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->pushNamePrefix("pe_col[3] ");
     tracep->declBus(c+66,"x_in", false,-1, 31,0);
     tracep->declBus(c+67,"w_in", false,-1, 31,0);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+68,"output_en", false,-1);
     tracep->declBit(c+69,"bypass", false,-1);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->declBus(c+66,"x_in", false,-1, 31,0);
     tracep->declBus(c+67,"w_in", false,-1, 31,0);
     tracep->declBus(c+1204,"x_out", false,-1, 31,0);
@@ -296,14 +242,14 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->pushNamePrefix("pe_col[4] ");
     tracep->declBus(c+71,"x_in", false,-1, 31,0);
     tracep->declBus(c+72,"w_in", false,-1, 31,0);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+73,"output_en", false,-1);
     tracep->declBit(c+74,"bypass", false,-1);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->declBus(c+71,"x_in", false,-1, 31,0);
     tracep->declBus(c+72,"w_in", false,-1, 31,0);
     tracep->declBus(c+1207,"x_out", false,-1, 31,0);
@@ -314,14 +260,14 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->pushNamePrefix("pe_col[5] ");
     tracep->declBus(c+76,"x_in", false,-1, 31,0);
     tracep->declBus(c+77,"w_in", false,-1, 31,0);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+78,"output_en", false,-1);
     tracep->declBit(c+79,"bypass", false,-1);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->declBus(c+76,"x_in", false,-1, 31,0);
     tracep->declBus(c+77,"w_in", false,-1, 31,0);
     tracep->declBus(c+1210,"x_out", false,-1, 31,0);
@@ -332,14 +278,14 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->pushNamePrefix("pe_col[6] ");
     tracep->declBus(c+81,"x_in", false,-1, 31,0);
     tracep->declBus(c+82,"w_in", false,-1, 31,0);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+83,"output_en", false,-1);
     tracep->declBit(c+84,"bypass", false,-1);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->declBus(c+81,"x_in", false,-1, 31,0);
     tracep->declBus(c+82,"w_in", false,-1, 31,0);
     tracep->declBus(c+1213,"x_out", false,-1, 31,0);
@@ -350,14 +296,14 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->pushNamePrefix("pe_col[7] ");
     tracep->declBus(c+86,"x_in", false,-1, 31,0);
     tracep->declBus(c+87,"w_in", false,-1, 31,0);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+88,"output_en", false,-1);
     tracep->declBit(c+89,"bypass", false,-1);
-    tracep->declBus(c+2329,"y_in", false,-1, 31,0);
+    tracep->declBus(c+2332,"y_in", false,-1, 31,0);
     tracep->declBus(c+86,"x_in", false,-1, 31,0);
     tracep->declBus(c+87,"w_in", false,-1, 31,0);
     tracep->declBus(c+1216,"x_out", false,-1, 31,0);
@@ -371,7 +317,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+92,"w_in", false,-1, 31,0);
     tracep->declBus(c+93,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+94,"output_en", false,-1);
@@ -389,7 +335,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+98,"w_in", false,-1, 31,0);
     tracep->declBus(c+99,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+100,"output_en", false,-1);
@@ -407,7 +353,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+104,"w_in", false,-1, 31,0);
     tracep->declBus(c+105,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+106,"output_en", false,-1);
@@ -425,7 +371,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+110,"w_in", false,-1, 31,0);
     tracep->declBus(c+111,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+112,"output_en", false,-1);
@@ -443,7 +389,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+116,"w_in", false,-1, 31,0);
     tracep->declBus(c+117,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+118,"output_en", false,-1);
@@ -461,7 +407,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+122,"w_in", false,-1, 31,0);
     tracep->declBus(c+123,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+124,"output_en", false,-1);
@@ -479,7 +425,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+128,"w_in", false,-1, 31,0);
     tracep->declBus(c+129,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+130,"output_en", false,-1);
@@ -497,7 +443,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+134,"w_in", false,-1, 31,0);
     tracep->declBus(c+135,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+136,"output_en", false,-1);
@@ -516,7 +462,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+140,"w_in", false,-1, 31,0);
     tracep->declBus(c+141,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+142,"output_en", false,-1);
@@ -534,7 +480,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+146,"w_in", false,-1, 31,0);
     tracep->declBus(c+147,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+148,"output_en", false,-1);
@@ -552,7 +498,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+152,"w_in", false,-1, 31,0);
     tracep->declBus(c+153,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+154,"output_en", false,-1);
@@ -570,7 +516,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+158,"w_in", false,-1, 31,0);
     tracep->declBus(c+159,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+160,"output_en", false,-1);
@@ -588,7 +534,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+164,"w_in", false,-1, 31,0);
     tracep->declBus(c+165,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+166,"output_en", false,-1);
@@ -606,7 +552,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+170,"w_in", false,-1, 31,0);
     tracep->declBus(c+171,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+172,"output_en", false,-1);
@@ -624,7 +570,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+176,"w_in", false,-1, 31,0);
     tracep->declBus(c+177,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+178,"output_en", false,-1);
@@ -642,7 +588,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+182,"w_in", false,-1, 31,0);
     tracep->declBus(c+183,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+184,"output_en", false,-1);
@@ -661,7 +607,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+188,"w_in", false,-1, 31,0);
     tracep->declBus(c+189,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+190,"output_en", false,-1);
@@ -679,7 +625,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+194,"w_in", false,-1, 31,0);
     tracep->declBus(c+195,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+196,"output_en", false,-1);
@@ -697,7 +643,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+200,"w_in", false,-1, 31,0);
     tracep->declBus(c+201,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+202,"output_en", false,-1);
@@ -715,7 +661,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+206,"w_in", false,-1, 31,0);
     tracep->declBus(c+207,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+208,"output_en", false,-1);
@@ -733,7 +679,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+212,"w_in", false,-1, 31,0);
     tracep->declBus(c+213,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+214,"output_en", false,-1);
@@ -751,7 +697,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+218,"w_in", false,-1, 31,0);
     tracep->declBus(c+219,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+220,"output_en", false,-1);
@@ -769,7 +715,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+224,"w_in", false,-1, 31,0);
     tracep->declBus(c+225,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+226,"output_en", false,-1);
@@ -787,7 +733,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+230,"w_in", false,-1, 31,0);
     tracep->declBus(c+231,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+232,"output_en", false,-1);
@@ -806,7 +752,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+236,"w_in", false,-1, 31,0);
     tracep->declBus(c+237,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+238,"output_en", false,-1);
@@ -824,7 +770,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+242,"w_in", false,-1, 31,0);
     tracep->declBus(c+243,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+244,"output_en", false,-1);
@@ -842,7 +788,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+248,"w_in", false,-1, 31,0);
     tracep->declBus(c+249,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+250,"output_en", false,-1);
@@ -860,7 +806,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+254,"w_in", false,-1, 31,0);
     tracep->declBus(c+255,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+256,"output_en", false,-1);
@@ -878,7 +824,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+260,"w_in", false,-1, 31,0);
     tracep->declBus(c+261,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+262,"output_en", false,-1);
@@ -896,7 +842,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+266,"w_in", false,-1, 31,0);
     tracep->declBus(c+267,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+268,"output_en", false,-1);
@@ -914,7 +860,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+272,"w_in", false,-1, 31,0);
     tracep->declBus(c+273,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+274,"output_en", false,-1);
@@ -932,7 +878,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+278,"w_in", false,-1, 31,0);
     tracep->declBus(c+279,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+280,"output_en", false,-1);
@@ -951,7 +897,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+284,"w_in", false,-1, 31,0);
     tracep->declBus(c+285,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+286,"output_en", false,-1);
@@ -969,7 +915,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+290,"w_in", false,-1, 31,0);
     tracep->declBus(c+291,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+292,"output_en", false,-1);
@@ -987,7 +933,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+296,"w_in", false,-1, 31,0);
     tracep->declBus(c+297,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+298,"output_en", false,-1);
@@ -1005,7 +951,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+302,"w_in", false,-1, 31,0);
     tracep->declBus(c+303,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+304,"output_en", false,-1);
@@ -1023,7 +969,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+308,"w_in", false,-1, 31,0);
     tracep->declBus(c+309,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+310,"output_en", false,-1);
@@ -1041,7 +987,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+314,"w_in", false,-1, 31,0);
     tracep->declBus(c+315,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+316,"output_en", false,-1);
@@ -1059,7 +1005,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+320,"w_in", false,-1, 31,0);
     tracep->declBus(c+321,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+322,"output_en", false,-1);
@@ -1077,7 +1023,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+326,"w_in", false,-1, 31,0);
     tracep->declBus(c+327,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+328,"output_en", false,-1);
@@ -1096,7 +1042,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+332,"w_in", false,-1, 31,0);
     tracep->declBus(c+333,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+334,"output_en", false,-1);
@@ -1114,7 +1060,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+338,"w_in", false,-1, 31,0);
     tracep->declBus(c+339,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+340,"output_en", false,-1);
@@ -1132,7 +1078,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+344,"w_in", false,-1, 31,0);
     tracep->declBus(c+345,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+346,"output_en", false,-1);
@@ -1150,7 +1096,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+350,"w_in", false,-1, 31,0);
     tracep->declBus(c+351,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+352,"output_en", false,-1);
@@ -1168,7 +1114,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+356,"w_in", false,-1, 31,0);
     tracep->declBus(c+357,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+358,"output_en", false,-1);
@@ -1186,7 +1132,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+362,"w_in", false,-1, 31,0);
     tracep->declBus(c+363,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+364,"output_en", false,-1);
@@ -1204,7 +1150,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+368,"w_in", false,-1, 31,0);
     tracep->declBus(c+369,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+370,"output_en", false,-1);
@@ -1222,7 +1168,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+374,"w_in", false,-1, 31,0);
     tracep->declBus(c+375,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+376,"output_en", false,-1);
@@ -1241,7 +1187,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+380,"w_in", false,-1, 31,0);
     tracep->declBus(c+381,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+382,"output_en", false,-1);
@@ -1259,7 +1205,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+386,"w_in", false,-1, 31,0);
     tracep->declBus(c+387,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+388,"output_en", false,-1);
@@ -1277,7 +1223,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+392,"w_in", false,-1, 31,0);
     tracep->declBus(c+393,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+394,"output_en", false,-1);
@@ -1295,7 +1241,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+398,"w_in", false,-1, 31,0);
     tracep->declBus(c+399,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+400,"output_en", false,-1);
@@ -1313,7 +1259,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+404,"w_in", false,-1, 31,0);
     tracep->declBus(c+405,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+406,"output_en", false,-1);
@@ -1331,7 +1277,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+410,"w_in", false,-1, 31,0);
     tracep->declBus(c+411,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+412,"output_en", false,-1);
@@ -1349,7 +1295,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+416,"w_in", false,-1, 31,0);
     tracep->declBus(c+417,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+418,"output_en", false,-1);
@@ -1367,7 +1313,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+422,"w_in", false,-1, 31,0);
     tracep->declBus(c+423,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+424,"output_en", false,-1);
@@ -1386,7 +1332,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+428,"w_in", false,-1, 31,0);
     tracep->declBus(c+429,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+430,"output_en", false,-1);
@@ -1404,7 +1350,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+434,"w_in", false,-1, 31,0);
     tracep->declBus(c+435,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+436,"output_en", false,-1);
@@ -1422,7 +1368,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+440,"w_in", false,-1, 31,0);
     tracep->declBus(c+441,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+442,"output_en", false,-1);
@@ -1440,7 +1386,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+446,"w_in", false,-1, 31,0);
     tracep->declBus(c+447,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+448,"output_en", false,-1);
@@ -1458,7 +1404,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+452,"w_in", false,-1, 31,0);
     tracep->declBus(c+453,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+454,"output_en", false,-1);
@@ -1476,7 +1422,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+458,"w_in", false,-1, 31,0);
     tracep->declBus(c+459,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+460,"output_en", false,-1);
@@ -1494,7 +1440,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+464,"w_in", false,-1, 31,0);
     tracep->declBus(c+465,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+466,"output_en", false,-1);
@@ -1512,7 +1458,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+470,"w_in", false,-1, 31,0);
     tracep->declBus(c+471,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+472,"output_en", false,-1);
@@ -1531,7 +1477,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+476,"w_in", false,-1, 31,0);
     tracep->declBus(c+477,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+478,"output_en", false,-1);
@@ -1549,7 +1495,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+482,"w_in", false,-1, 31,0);
     tracep->declBus(c+483,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+484,"output_en", false,-1);
@@ -1567,7 +1513,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+488,"w_in", false,-1, 31,0);
     tracep->declBus(c+489,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+490,"output_en", false,-1);
@@ -1585,7 +1531,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+494,"w_in", false,-1, 31,0);
     tracep->declBus(c+495,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+496,"output_en", false,-1);
@@ -1603,7 +1549,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+500,"w_in", false,-1, 31,0);
     tracep->declBus(c+501,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+502,"output_en", false,-1);
@@ -1621,7 +1567,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+506,"w_in", false,-1, 31,0);
     tracep->declBus(c+507,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+508,"output_en", false,-1);
@@ -1639,7 +1585,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+512,"w_in", false,-1, 31,0);
     tracep->declBus(c+513,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+514,"output_en", false,-1);
@@ -1657,7 +1603,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+518,"w_in", false,-1, 31,0);
     tracep->declBus(c+519,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+520,"output_en", false,-1);
@@ -1676,7 +1622,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+524,"w_in", false,-1, 31,0);
     tracep->declBus(c+525,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+526,"output_en", false,-1);
@@ -1694,7 +1640,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+530,"w_in", false,-1, 31,0);
     tracep->declBus(c+531,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+532,"output_en", false,-1);
@@ -1712,7 +1658,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+536,"w_in", false,-1, 31,0);
     tracep->declBus(c+537,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+538,"output_en", false,-1);
@@ -1730,7 +1676,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+542,"w_in", false,-1, 31,0);
     tracep->declBus(c+543,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+544,"output_en", false,-1);
@@ -1748,7 +1694,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+548,"w_in", false,-1, 31,0);
     tracep->declBus(c+549,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+550,"output_en", false,-1);
@@ -1766,7 +1712,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+554,"w_in", false,-1, 31,0);
     tracep->declBus(c+555,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+556,"output_en", false,-1);
@@ -1784,7 +1730,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+560,"w_in", false,-1, 31,0);
     tracep->declBus(c+561,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+562,"output_en", false,-1);
@@ -1802,7 +1748,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+566,"w_in", false,-1, 31,0);
     tracep->declBus(c+567,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+568,"output_en", false,-1);
@@ -1821,7 +1767,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+572,"w_in", false,-1, 31,0);
     tracep->declBus(c+573,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+574,"output_en", false,-1);
@@ -1839,7 +1785,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+578,"w_in", false,-1, 31,0);
     tracep->declBus(c+579,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+580,"output_en", false,-1);
@@ -1857,7 +1803,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+584,"w_in", false,-1, 31,0);
     tracep->declBus(c+585,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+586,"output_en", false,-1);
@@ -1875,7 +1821,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+590,"w_in", false,-1, 31,0);
     tracep->declBus(c+591,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+592,"output_en", false,-1);
@@ -1893,7 +1839,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+596,"w_in", false,-1, 31,0);
     tracep->declBus(c+597,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+598,"output_en", false,-1);
@@ -1911,7 +1857,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+602,"w_in", false,-1, 31,0);
     tracep->declBus(c+603,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+604,"output_en", false,-1);
@@ -1929,7 +1875,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+608,"w_in", false,-1, 31,0);
     tracep->declBus(c+609,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+610,"output_en", false,-1);
@@ -1947,7 +1893,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+614,"w_in", false,-1, 31,0);
     tracep->declBus(c+615,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+616,"output_en", false,-1);
@@ -1966,7 +1912,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+620,"w_in", false,-1, 31,0);
     tracep->declBus(c+621,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+622,"output_en", false,-1);
@@ -1984,7 +1930,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+626,"w_in", false,-1, 31,0);
     tracep->declBus(c+627,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+628,"output_en", false,-1);
@@ -2002,7 +1948,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+632,"w_in", false,-1, 31,0);
     tracep->declBus(c+633,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+634,"output_en", false,-1);
@@ -2020,7 +1966,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+638,"w_in", false,-1, 31,0);
     tracep->declBus(c+639,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+640,"output_en", false,-1);
@@ -2038,7 +1984,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+644,"w_in", false,-1, 31,0);
     tracep->declBus(c+645,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+646,"output_en", false,-1);
@@ -2056,7 +2002,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+650,"w_in", false,-1, 31,0);
     tracep->declBus(c+651,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+652,"output_en", false,-1);
@@ -2074,7 +2020,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+656,"w_in", false,-1, 31,0);
     tracep->declBus(c+657,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+658,"output_en", false,-1);
@@ -2092,7 +2038,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+662,"w_in", false,-1, 31,0);
     tracep->declBus(c+663,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+664,"output_en", false,-1);
@@ -2111,7 +2057,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+668,"w_in", false,-1, 31,0);
     tracep->declBus(c+669,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+670,"output_en", false,-1);
@@ -2129,7 +2075,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+674,"w_in", false,-1, 31,0);
     tracep->declBus(c+675,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+676,"output_en", false,-1);
@@ -2147,7 +2093,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+680,"w_in", false,-1, 31,0);
     tracep->declBus(c+681,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+682,"output_en", false,-1);
@@ -2165,7 +2111,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+686,"w_in", false,-1, 31,0);
     tracep->declBus(c+687,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+688,"output_en", false,-1);
@@ -2183,7 +2129,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+692,"w_in", false,-1, 31,0);
     tracep->declBus(c+693,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+694,"output_en", false,-1);
@@ -2201,7 +2147,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+698,"w_in", false,-1, 31,0);
     tracep->declBus(c+699,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+700,"output_en", false,-1);
@@ -2219,7 +2165,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+704,"w_in", false,-1, 31,0);
     tracep->declBus(c+705,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+706,"output_en", false,-1);
@@ -2237,7 +2183,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+710,"w_in", false,-1, 31,0);
     tracep->declBus(c+711,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+712,"output_en", false,-1);
@@ -2256,7 +2202,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+716,"w_in", false,-1, 31,0);
     tracep->declBus(c+717,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+718,"output_en", false,-1);
@@ -2274,7 +2220,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+722,"w_in", false,-1, 31,0);
     tracep->declBus(c+723,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+724,"output_en", false,-1);
@@ -2292,7 +2238,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+728,"w_in", false,-1, 31,0);
     tracep->declBus(c+729,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+730,"output_en", false,-1);
@@ -2310,7 +2256,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+734,"w_in", false,-1, 31,0);
     tracep->declBus(c+735,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+736,"output_en", false,-1);
@@ -2328,7 +2274,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+740,"w_in", false,-1, 31,0);
     tracep->declBus(c+741,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+742,"output_en", false,-1);
@@ -2346,7 +2292,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+746,"w_in", false,-1, 31,0);
     tracep->declBus(c+747,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+748,"output_en", false,-1);
@@ -2364,7 +2310,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+752,"w_in", false,-1, 31,0);
     tracep->declBus(c+753,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+754,"output_en", false,-1);
@@ -2382,7 +2328,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+758,"w_in", false,-1, 31,0);
     tracep->declBus(c+759,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+760,"output_en", false,-1);
@@ -2401,7 +2347,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+764,"w_in", false,-1, 31,0);
     tracep->declBus(c+765,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+766,"output_en", false,-1);
@@ -2419,7 +2365,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+770,"w_in", false,-1, 31,0);
     tracep->declBus(c+771,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+772,"output_en", false,-1);
@@ -2437,7 +2383,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+776,"w_in", false,-1, 31,0);
     tracep->declBus(c+777,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+778,"output_en", false,-1);
@@ -2455,7 +2401,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+782,"w_in", false,-1, 31,0);
     tracep->declBus(c+783,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+784,"output_en", false,-1);
@@ -2473,7 +2419,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+788,"w_in", false,-1, 31,0);
     tracep->declBus(c+789,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+790,"output_en", false,-1);
@@ -2491,7 +2437,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+794,"w_in", false,-1, 31,0);
     tracep->declBus(c+795,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+796,"output_en", false,-1);
@@ -2509,7 +2455,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+800,"w_in", false,-1, 31,0);
     tracep->declBus(c+801,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+802,"output_en", false,-1);
@@ -2527,7 +2473,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+806,"w_in", false,-1, 31,0);
     tracep->declBus(c+807,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+808,"output_en", false,-1);
@@ -2546,7 +2492,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+812,"w_in", false,-1, 31,0);
     tracep->declBus(c+813,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+814,"output_en", false,-1);
@@ -2564,7 +2510,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+818,"w_in", false,-1, 31,0);
     tracep->declBus(c+819,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+820,"output_en", false,-1);
@@ -2582,7 +2528,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+824,"w_in", false,-1, 31,0);
     tracep->declBus(c+825,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+826,"output_en", false,-1);
@@ -2600,7 +2546,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+830,"w_in", false,-1, 31,0);
     tracep->declBus(c+831,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+832,"output_en", false,-1);
@@ -2618,7 +2564,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+836,"w_in", false,-1, 31,0);
     tracep->declBus(c+837,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+838,"output_en", false,-1);
@@ -2636,7 +2582,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+842,"w_in", false,-1, 31,0);
     tracep->declBus(c+843,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+844,"output_en", false,-1);
@@ -2654,7 +2600,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+848,"w_in", false,-1, 31,0);
     tracep->declBus(c+849,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+850,"output_en", false,-1);
@@ -2672,7 +2618,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+854,"w_in", false,-1, 31,0);
     tracep->declBus(c+855,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+856,"output_en", false,-1);
@@ -2691,7 +2637,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+860,"w_in", false,-1, 31,0);
     tracep->declBus(c+861,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+862,"output_en", false,-1);
@@ -2709,7 +2655,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+866,"w_in", false,-1, 31,0);
     tracep->declBus(c+867,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+868,"output_en", false,-1);
@@ -2727,7 +2673,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+872,"w_in", false,-1, 31,0);
     tracep->declBus(c+873,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+874,"output_en", false,-1);
@@ -2745,7 +2691,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+878,"w_in", false,-1, 31,0);
     tracep->declBus(c+879,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+880,"output_en", false,-1);
@@ -2763,7 +2709,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+884,"w_in", false,-1, 31,0);
     tracep->declBus(c+885,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+886,"output_en", false,-1);
@@ -2781,7 +2727,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+890,"w_in", false,-1, 31,0);
     tracep->declBus(c+891,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+892,"output_en", false,-1);
@@ -2799,7 +2745,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+896,"w_in", false,-1, 31,0);
     tracep->declBus(c+897,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+898,"output_en", false,-1);
@@ -2817,7 +2763,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+902,"w_in", false,-1, 31,0);
     tracep->declBus(c+903,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+904,"output_en", false,-1);
@@ -2836,7 +2782,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+908,"w_in", false,-1, 31,0);
     tracep->declBus(c+909,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+910,"output_en", false,-1);
@@ -2854,7 +2800,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+914,"w_in", false,-1, 31,0);
     tracep->declBus(c+915,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+916,"output_en", false,-1);
@@ -2872,7 +2818,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+920,"w_in", false,-1, 31,0);
     tracep->declBus(c+921,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+922,"output_en", false,-1);
@@ -2890,7 +2836,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+926,"w_in", false,-1, 31,0);
     tracep->declBus(c+927,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+928,"output_en", false,-1);
@@ -2908,7 +2854,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+932,"w_in", false,-1, 31,0);
     tracep->declBus(c+933,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+934,"output_en", false,-1);
@@ -2926,7 +2872,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+938,"w_in", false,-1, 31,0);
     tracep->declBus(c+939,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+940,"output_en", false,-1);
@@ -2944,7 +2890,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+944,"w_in", false,-1, 31,0);
     tracep->declBus(c+945,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+946,"output_en", false,-1);
@@ -2962,7 +2908,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+950,"w_in", false,-1, 31,0);
     tracep->declBus(c+951,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+952,"output_en", false,-1);
@@ -2981,7 +2927,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+956,"w_in", false,-1, 31,0);
     tracep->declBus(c+957,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+958,"output_en", false,-1);
@@ -2999,7 +2945,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+962,"w_in", false,-1, 31,0);
     tracep->declBus(c+963,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+964,"output_en", false,-1);
@@ -3017,7 +2963,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+968,"w_in", false,-1, 31,0);
     tracep->declBus(c+969,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+970,"output_en", false,-1);
@@ -3035,7 +2981,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+974,"w_in", false,-1, 31,0);
     tracep->declBus(c+975,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+976,"output_en", false,-1);
@@ -3053,7 +2999,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+980,"w_in", false,-1, 31,0);
     tracep->declBus(c+981,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+982,"output_en", false,-1);
@@ -3071,7 +3017,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+986,"w_in", false,-1, 31,0);
     tracep->declBus(c+987,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+988,"output_en", false,-1);
@@ -3089,7 +3035,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+992,"w_in", false,-1, 31,0);
     tracep->declBus(c+993,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+994,"output_en", false,-1);
@@ -3107,7 +3053,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+998,"w_in", false,-1, 31,0);
     tracep->declBus(c+999,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1000,"output_en", false,-1);
@@ -3126,7 +3072,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1004,"w_in", false,-1, 31,0);
     tracep->declBus(c+1005,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1006,"output_en", false,-1);
@@ -3144,7 +3090,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1010,"w_in", false,-1, 31,0);
     tracep->declBus(c+1011,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1012,"output_en", false,-1);
@@ -3162,7 +3108,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1016,"w_in", false,-1, 31,0);
     tracep->declBus(c+1017,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1018,"output_en", false,-1);
@@ -3180,7 +3126,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1022,"w_in", false,-1, 31,0);
     tracep->declBus(c+1023,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1024,"output_en", false,-1);
@@ -3198,7 +3144,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1028,"w_in", false,-1, 31,0);
     tracep->declBus(c+1029,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1030,"output_en", false,-1);
@@ -3216,7 +3162,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1034,"w_in", false,-1, 31,0);
     tracep->declBus(c+1035,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1036,"output_en", false,-1);
@@ -3234,7 +3180,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1040,"w_in", false,-1, 31,0);
     tracep->declBus(c+1041,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1042,"output_en", false,-1);
@@ -3252,7 +3198,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1046,"w_in", false,-1, 31,0);
     tracep->declBus(c+1047,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1048,"output_en", false,-1);
@@ -3271,7 +3217,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1052,"w_in", false,-1, 31,0);
     tracep->declBus(c+1053,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1054,"output_en", false,-1);
@@ -3289,7 +3235,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1058,"w_in", false,-1, 31,0);
     tracep->declBus(c+1059,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1060,"output_en", false,-1);
@@ -3307,7 +3253,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1064,"w_in", false,-1, 31,0);
     tracep->declBus(c+1065,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1066,"output_en", false,-1);
@@ -3325,7 +3271,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1070,"w_in", false,-1, 31,0);
     tracep->declBus(c+1071,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1072,"output_en", false,-1);
@@ -3343,7 +3289,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1076,"w_in", false,-1, 31,0);
     tracep->declBus(c+1077,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1078,"output_en", false,-1);
@@ -3361,7 +3307,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1082,"w_in", false,-1, 31,0);
     tracep->declBus(c+1083,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1084,"output_en", false,-1);
@@ -3379,7 +3325,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1088,"w_in", false,-1, 31,0);
     tracep->declBus(c+1089,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1090,"output_en", false,-1);
@@ -3397,7 +3343,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1094,"w_in", false,-1, 31,0);
     tracep->declBus(c+1095,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1096,"output_en", false,-1);
@@ -3416,7 +3362,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1100,"w_in", false,-1, 31,0);
     tracep->declBus(c+1101,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1102,"output_en", false,-1);
@@ -3434,7 +3380,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1106,"w_in", false,-1, 31,0);
     tracep->declBus(c+1107,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1108,"output_en", false,-1);
@@ -3452,7 +3398,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1112,"w_in", false,-1, 31,0);
     tracep->declBus(c+1113,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1114,"output_en", false,-1);
@@ -3470,7 +3416,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1118,"w_in", false,-1, 31,0);
     tracep->declBus(c+1119,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1120,"output_en", false,-1);
@@ -3488,7 +3434,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1124,"w_in", false,-1, 31,0);
     tracep->declBus(c+1125,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1126,"output_en", false,-1);
@@ -3506,7 +3452,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1130,"w_in", false,-1, 31,0);
     tracep->declBus(c+1131,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1132,"output_en", false,-1);
@@ -3524,7 +3470,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1136,"w_in", false,-1, 31,0);
     tracep->declBus(c+1137,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1138,"output_en", false,-1);
@@ -3542,7 +3488,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1142,"w_in", false,-1, 31,0);
     tracep->declBus(c+1143,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1144,"output_en", false,-1);
@@ -3561,7 +3507,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1148,"w_in", false,-1, 31,0);
     tracep->declBus(c+1149,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1150,"output_en", false,-1);
@@ -3579,7 +3525,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1154,"w_in", false,-1, 31,0);
     tracep->declBus(c+1155,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1156,"output_en", false,-1);
@@ -3597,7 +3543,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1160,"w_in", false,-1, 31,0);
     tracep->declBus(c+1161,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1162,"output_en", false,-1);
@@ -3615,7 +3561,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1166,"w_in", false,-1, 31,0);
     tracep->declBus(c+1167,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1168,"output_en", false,-1);
@@ -3633,7 +3579,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1172,"w_in", false,-1, 31,0);
     tracep->declBus(c+1173,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1174,"output_en", false,-1);
@@ -3651,7 +3597,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1178,"w_in", false,-1, 31,0);
     tracep->declBus(c+1179,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1180,"output_en", false,-1);
@@ -3669,7 +3615,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1184,"w_in", false,-1, 31,0);
     tracep->declBus(c+1185,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1186,"output_en", false,-1);
@@ -3687,7 +3633,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1190,"w_in", false,-1, 31,0);
     tracep->declBus(c+1191,"y_in", false,-1, 31,0);
     tracep->pushNamePrefix("PE_inst ");
-    tracep->declBus(c+2327,"DATA_WIDTH", false,-1, 31,0);
+    tracep->declBus(c+2330,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBit(c+2316,"clk", false,-1);
     tracep->declBit(c+2275,"rst_n", false,-1);
     tracep->declBit(c+1192,"output_en", false,-1);
@@ -8694,11 +8640,11 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullBit(oldp+2283,(vlSelf->pe_top__DOT__mem_wr_en));
     bufp->fullBit(oldp+2284,(vlSelf->pe_top__DOT__im2col_done));
     bufp->fullBit(oldp+2285,(vlSelf->pe_top__DOT__im2col__DOT__n_cnt));
-    bufp->fullBit(oldp+2286,(vlSelf->pe_top__DOT__im2col__DOT__h_cnt));
+    bufp->fullCData(oldp+2286,(vlSelf->pe_top__DOT__im2col__DOT__h_cnt),2);
     bufp->fullCData(oldp+2287,(vlSelf->pe_top__DOT__im2col__DOT__w_cnt),2);
     bufp->fullCData(oldp+2288,(vlSelf->pe_top__DOT__im2col__DOT__c_cnt),4);
     bufp->fullBit(oldp+2289,(vlSelf->pe_top__DOT__im2col__DOT__n_s));
-    bufp->fullBit(oldp+2290,(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt));
+    bufp->fullCData(oldp+2290,(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt),2);
     bufp->fullCData(oldp+2291,(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt),2);
     bufp->fullBit(oldp+2292,(vlSelf->pe_top__DOT__im2col__DOT__fh_cnt));
     bufp->fullBit(oldp+2293,(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt));
@@ -8706,8 +8652,8 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullBit(oldp+2295,(vlSelf->pe_top__DOT__im2col__DOT__fh_w_cnt));
     bufp->fullBit(oldp+2296,(vlSelf->pe_top__DOT__im2col__DOT__fw_w_cnt));
     bufp->fullCData(oldp+2297,(vlSelf->pe_top__DOT__im2col__DOT__ch_w_cnt),4);
-    bufp->fullBit(oldp+2298,(vlSelf->pe_top__DOT__im2col__DOT__fn_w));
-    bufp->fullBit(oldp+2299,(vlSelf->pe_top__DOT__im2col__DOT__fn_s));
+    bufp->fullCData(oldp+2298,(vlSelf->pe_top__DOT__im2col__DOT__fn_w),3);
+    bufp->fullCData(oldp+2299,(vlSelf->pe_top__DOT__im2col__DOT__fn_s),3);
     bufp->fullBit(oldp+2300,(vlSelf->pe_top__DOT__im2col__DOT__fh_s_cnt));
     bufp->fullBit(oldp+2301,(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt));
     bufp->fullCData(oldp+2302,(vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt),4);
@@ -8733,67 +8679,37 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullIData(oldp+2322,(0x48U),32);
     bufp->fullIData(oldp+2323,(8U),32);
     bufp->fullIData(oldp+2324,(0x10U),32);
-    bufp->fullIData(oldp+2325,(1U),32);
+    bufp->fullIData(oldp+2325,(3U),32);
     bufp->fullIData(oldp+2326,(4U),32);
-    bufp->fullIData(oldp+2327,(0x20U),32);
-    bufp->fullIData(oldp+2328,(0x5000U),32);
-    bufp->fullIData(oldp+2329,(0U),32);
-    bufp->fullIData(oldp+2330,(0x1000U),32);
-    bufp->fullIData(oldp+2331,(0x2000U),32);
-    bufp->fullIData(oldp+2332,(0x3000U),32);
-    bufp->fullIData(oldp+2333,(vlSelf->pe_top__DOT__pi),32);
-    bufp->fullIData(oldp+2334,(vlSelf->pe_top__DOT__pw),32);
-    bufp->fullIData(oldp+2335,(2U),32);
-    bufp->fullBit(oldp+2336,(0U));
-    bufp->fullCData(oldp+2337,(3U),2);
-    bufp->fullCData(oldp+2338,(0xfU),4);
-    bufp->fullIData(oldp+2339,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][0U][0U]),32);
-    bufp->fullIData(oldp+2340,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][1U][0U]),32);
-    bufp->fullIData(oldp+2341,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][2U][0U]),32);
-    bufp->fullIData(oldp+2342,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][3U][0U]),32);
-    bufp->fullIData(oldp+2343,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][4U][0U]),32);
-    bufp->fullIData(oldp+2344,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][5U][0U]),32);
-    bufp->fullIData(oldp+2345,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][6U][0U]),32);
-    bufp->fullIData(oldp+2346,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][7U][0U]),32);
-    bufp->fullIData(oldp+2347,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][8U][0U]),32);
-    bufp->fullIData(oldp+2348,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][9U][0U]),32);
-    bufp->fullIData(oldp+2349,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][0xaU][0U]),32);
-    bufp->fullIData(oldp+2350,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][0xbU][0U]),32);
-    bufp->fullIData(oldp+2351,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][0xcU][0U]),32);
-    bufp->fullIData(oldp+2352,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][0xdU][0U]),32);
-    bufp->fullIData(oldp+2353,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][0xeU][0U]),32);
-    bufp->fullIData(oldp+2354,(vlSelf->pe_top__DOT__im2col__DOT__weight_map
-                               [0U][0U][0xfU][0U]),32);
-    bufp->fullIData(oldp+2355,(0U),32);
-    bufp->fullCData(oldp+2356,(0U),3);
-    bufp->fullCData(oldp+2357,(1U),3);
-    bufp->fullCData(oldp+2358,(2U),3);
-    bufp->fullCData(oldp+2359,(3U),3);
-    bufp->fullCData(oldp+2360,(4U),3);
-    bufp->fullCData(oldp+2361,(5U),3);
-    bufp->fullCData(oldp+2362,(6U),3);
-    bufp->fullCData(oldp+2363,(7U),3);
-    bufp->fullIData(oldp+2364,(vlSelf->pe_top__DOT__im2col__DOT__pi),32);
-    bufp->fullIData(oldp+2365,(vlSelf->pe_top__DOT__im2col__DOT__ph),32);
-    bufp->fullIData(oldp+2366,(vlSelf->pe_top__DOT__im2col__DOT__pw),32);
-    bufp->fullIData(oldp+2367,(vlSelf->pe_top__DOT__im2col__DOT__pc),32);
-    bufp->fullCData(oldp+2368,(1U),2);
-    bufp->fullCData(oldp+2369,(2U),2);
-    bufp->fullIData(oldp+2370,(4U),32);
-    bufp->fullIData(oldp+2371,(0x10U),32);
+    bufp->fullIData(oldp+2327,(7U),32);
+    bufp->fullIData(oldp+2328,(1U),32);
+    bufp->fullIData(oldp+2329,(0xcU),32);
+    bufp->fullIData(oldp+2330,(0x20U),32);
+    bufp->fullIData(oldp+2331,(0x5000U),32);
+    bufp->fullIData(oldp+2332,(0U),32);
+    bufp->fullIData(oldp+2333,(0x1000U),32);
+    bufp->fullIData(oldp+2334,(0x2000U),32);
+    bufp->fullIData(oldp+2335,(0x3000U),32);
+    bufp->fullIData(oldp+2336,(vlSelf->pe_top__DOT__pi),32);
+    bufp->fullIData(oldp+2337,(vlSelf->pe_top__DOT__pw),32);
+    bufp->fullIData(oldp+2338,(2U),32);
+    bufp->fullCData(oldp+2339,(2U),2);
+    bufp->fullCData(oldp+2340,(3U),2);
+    bufp->fullCData(oldp+2341,(0xfU),4);
+    bufp->fullCData(oldp+2342,(6U),3);
+    bufp->fullIData(oldp+2343,(0U),32);
+    bufp->fullCData(oldp+2344,(0U),3);
+    bufp->fullCData(oldp+2345,(1U),3);
+    bufp->fullCData(oldp+2346,(2U),3);
+    bufp->fullCData(oldp+2347,(3U),3);
+    bufp->fullCData(oldp+2348,(4U),3);
+    bufp->fullCData(oldp+2349,(5U),3);
+    bufp->fullCData(oldp+2350,(7U),3);
+    bufp->fullIData(oldp+2351,(vlSelf->pe_top__DOT__im2col__DOT__pi),32);
+    bufp->fullIData(oldp+2352,(vlSelf->pe_top__DOT__im2col__DOT__ph),32);
+    bufp->fullIData(oldp+2353,(vlSelf->pe_top__DOT__im2col__DOT__pw),32);
+    bufp->fullIData(oldp+2354,(vlSelf->pe_top__DOT__im2col__DOT__pc),32);
+    bufp->fullCData(oldp+2355,(1U),2);
+    bufp->fullIData(oldp+2356,(0xcU),32);
+    bufp->fullIData(oldp+2357,(0x10U),32);
 }

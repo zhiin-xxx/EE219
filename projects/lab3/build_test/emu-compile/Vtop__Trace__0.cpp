@@ -4993,11 +4993,11 @@ void Vtop___024root__trace_chg_sub_0(Vtop___024root* vlSelf, VerilatedVcd::Buffe
         bufp->chgBit(oldp+2282,(vlSelf->pe_top__DOT__mem_wr_en));
         bufp->chgBit(oldp+2283,(vlSelf->pe_top__DOT__im2col_done));
         bufp->chgBit(oldp+2284,(vlSelf->pe_top__DOT__im2col__DOT__n_cnt));
-        bufp->chgBit(oldp+2285,(vlSelf->pe_top__DOT__im2col__DOT__h_cnt));
+        bufp->chgCData(oldp+2285,(vlSelf->pe_top__DOT__im2col__DOT__h_cnt),2);
         bufp->chgCData(oldp+2286,(vlSelf->pe_top__DOT__im2col__DOT__w_cnt),2);
         bufp->chgCData(oldp+2287,(vlSelf->pe_top__DOT__im2col__DOT__c_cnt),4);
         bufp->chgBit(oldp+2288,(vlSelf->pe_top__DOT__im2col__DOT__n_s));
-        bufp->chgBit(oldp+2289,(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt));
+        bufp->chgCData(oldp+2289,(vlSelf->pe_top__DOT__im2col__DOT__oh_cnt),2);
         bufp->chgCData(oldp+2290,(vlSelf->pe_top__DOT__im2col__DOT__ow_cnt),2);
         bufp->chgBit(oldp+2291,(vlSelf->pe_top__DOT__im2col__DOT__fh_cnt));
         bufp->chgBit(oldp+2292,(vlSelf->pe_top__DOT__im2col__DOT__fw_cnt));
@@ -5005,8 +5005,8 @@ void Vtop___024root__trace_chg_sub_0(Vtop___024root* vlSelf, VerilatedVcd::Buffe
         bufp->chgBit(oldp+2294,(vlSelf->pe_top__DOT__im2col__DOT__fh_w_cnt));
         bufp->chgBit(oldp+2295,(vlSelf->pe_top__DOT__im2col__DOT__fw_w_cnt));
         bufp->chgCData(oldp+2296,(vlSelf->pe_top__DOT__im2col__DOT__ch_w_cnt),4);
-        bufp->chgBit(oldp+2297,(vlSelf->pe_top__DOT__im2col__DOT__fn_w));
-        bufp->chgBit(oldp+2298,(vlSelf->pe_top__DOT__im2col__DOT__fn_s));
+        bufp->chgCData(oldp+2297,(vlSelf->pe_top__DOT__im2col__DOT__fn_w),3);
+        bufp->chgCData(oldp+2298,(vlSelf->pe_top__DOT__im2col__DOT__fn_s),3);
         bufp->chgBit(oldp+2299,(vlSelf->pe_top__DOT__im2col__DOT__fh_s_cnt));
         bufp->chgBit(oldp+2300,(vlSelf->pe_top__DOT__im2col__DOT__fw_s_cnt));
         bufp->chgCData(oldp+2301,(vlSelf->pe_top__DOT__im2col__DOT__ch_s_cnt),4);
