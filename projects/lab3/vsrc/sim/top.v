@@ -1,9 +1,9 @@
 `timescale 1ns / 1ps
-`define IMG_C 8
-`define IMG_W 5
-`define IMG_H 4
-`define FILTER_NUM 4
-`define FILTER_SIZE 3
+`define IMG_C 4
+`define IMG_W 1
+`define IMG_H 3
+`define FILTER_NUM 2
+`define FILTER_SIZE 1
 `define DEBUG 0
 `define STATE_IDLE 0
 `define STATE_IM2COL 1
@@ -13,7 +13,8 @@
 `define ARRAY_SIZE_K_MAX 8
 
 module pe_top(
-    input clk
+    input clk,
+    output reg done
 );
 
 parameter ARRAY_SIZE_M_MAX         = `ARRAY_SIZE_M_MAX;
@@ -158,7 +159,7 @@ always@(posedge clk) begin
                     $fdisplay(fd, "%08h", mem[m]); // 每次写一行，16 进制，8 位宽
                 end
                 $fclose(fd);
-                $finish; 
+                done<=1;
             end
             else begin
                 state       <= `STATE_SYSTOLIC;

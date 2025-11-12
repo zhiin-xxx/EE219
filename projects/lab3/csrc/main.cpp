@@ -50,9 +50,9 @@ int main()
     int cycle = 0;
     // printf("Enter the test cycle:\t");
     // int ret = scanf("%d", &cycle);
-    cycle = 2000;
-    for (int i = 0; i < cycle; i++) {
-        test(i);
+    // cycle = 2000;
+    while (!dut_ptr->done) {
+        test(cycle++);
     }
 #ifdef VM_TRACE
     fp->close();
