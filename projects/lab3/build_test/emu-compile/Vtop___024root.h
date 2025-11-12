@@ -60,6 +60,18 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v10;
         CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v11;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v11;
+        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v12;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v12;
+        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v13;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v13;
+        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v14;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v14;
+        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v15;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v15;
+        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v16;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v16;
+        CData/*7:0*/ __Vdlyvlsb__pe_top__DOT__W_buffer__v17;
+        CData/*0:0*/ __Vdlyvset__pe_top__DOT__W_buffer__v17;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v0;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v1;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v2;
@@ -67,141 +79,11 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v4;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v5;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v6;
+    };
+    struct {
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v7;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v8;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v9;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v10;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v11;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v12;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v13;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v14;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v15;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v16;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v17;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v18;
-    };
-    struct {
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v19;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v20;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v21;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v22;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v23;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v24;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v25;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__X_buffer__v26;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v0;
         CData/*0:0*/ __Vdly__pe_top__DOT__systolic_done;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v8;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v9;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v9;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v10;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v11;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v11;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v12;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v13;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v13;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v14;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v15;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v15;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v16;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v17;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v17;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v18;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v19;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v19;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v20;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v21;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v21;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v22;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v23;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v23;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v24;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v25;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v25;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v26;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v27;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v27;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v28;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v29;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v29;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v30;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v31;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v31;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v32;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v33;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v33;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v34;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v35;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v35;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v36;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v37;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v37;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v38;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v39;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v39;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v40;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v41;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v41;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v42;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v43;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v43;
-    };
-    struct {
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v44;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v45;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v45;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v46;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v47;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v47;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v48;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v49;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v49;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v50;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v51;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v51;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v52;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v53;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v53;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v54;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v55;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v55;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v56;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v57;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v57;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v58;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v59;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v59;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v60;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v61;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v61;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v62;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v63;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v63;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v64;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v65;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v65;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v66;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v67;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v67;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v68;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v69;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v69;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v70;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v71;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v71;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v72;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v73;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v73;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v74;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v75;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v75;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v76;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v77;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v77;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v78;
-        CData/*0:0*/ __Vdlyvval__pe_top__DOT__systolic_array__DOT__output_en_arr__v79;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v79;
-        CData/*0:0*/ __Vdlyvset__pe_top__DOT__systolic_array__DOT__output_en_arr__v80;
         CData/*2:0*/ __Vdly__pe_top__DOT__im2col__DOT__state;
         CData/*1:0*/ __Vdly__pe_top__DOT__im2col__DOT__write_phase;
         CData/*0:0*/ __Vdlyvset__pe_top__DOT__im2col__DOT__feature_map__v0;
@@ -211,8 +93,6 @@ class Vtop___024root final : public VerilatedModule {
         CData/*0:0*/ __Vtrigrprev__TOP__pe_top__DOT__rst_im2col;
         CData/*0:0*/ __VactContinue;
         SData/*15:0*/ __Vdlyvdim0__pe_top__DOT__mem__v0;
-    };
-    struct {
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v0;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v1;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v2;
@@ -222,24 +102,6 @@ class Vtop___024root final : public VerilatedModule {
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v6;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v7;
         SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v8;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v9;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v10;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v11;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v12;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v13;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v14;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v15;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v16;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v17;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v18;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v19;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v20;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v21;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v22;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v23;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v24;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v25;
-        SData/*9:0*/ __Vdlyvlsb__pe_top__DOT__X_buffer__v26;
         VlWide<8>/*255:0*/ pe_top__DOT____Vxrand_h4f4dc670__0;
         VlWide<24>/*767:0*/ pe_top__DOT____Vxrand_h2e18e29f__0;
         VlWide<24>/*767:0*/ pe_top__DOT__X;
@@ -277,17 +139,17 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__im2col__DOT__ch_s_cnt;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__addr_rd_reg;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__addr_wr_reg;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__im2col__DOT__data_wr_reg;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__pi;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__ph;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__pw;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__pc;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w;
         IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val;
-        IData/*31:0*/ pe_top__DOT__im2col__DOT____Vlvbound_h2f754137__0;
+        IData/*31:0*/ pe_top__DOT__im2col__DOT____Vlvbound_h41c01c8d__0;
         VlWide<8>/*255:0*/ pe_top__DOT__systolic_array__DOT__Y_reg;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__write_row_idx;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__ii;
@@ -343,14 +205,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__0__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__w_out;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__acc;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__2__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__y_out;
@@ -409,14 +271,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__acc;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__w_out;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__4__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__x_out;
@@ -475,14 +337,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__1__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__w_out;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__acc;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__6__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__y_out;
@@ -541,14 +403,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__acc;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__w_out;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__8__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__x_out;
@@ -607,14 +469,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__2__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__w_out;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__acc;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__10__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__y_out;
@@ -673,14 +535,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__acc;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__w_out;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__12__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__x_out;
@@ -739,14 +601,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__3__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__w_out;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__acc;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__14__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__y_out;
@@ -805,14 +667,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__acc;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__w_out;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__16__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__x_out;
@@ -871,14 +733,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__4__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__w_out;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__acc;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__18__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__y_out;
@@ -937,14 +799,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__acc;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__w_out;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__20__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__21__KET____DOT__pe_col__BRA__0__KET____DOT__PE_inst__DOT__w_out;
@@ -1003,14 +865,14 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__22__KET____DOT__pe_col__BRA__5__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__22__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__22__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__w_out;
-    };
-    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__22__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__22__KET____DOT__pe_col__BRA__6__KET____DOT__PE_inst__DOT__acc;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__22__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__x_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__22__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__22__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__22__KET____DOT__pe_col__BRA__7__KET____DOT__PE_inst__DOT__acc;
+    };
+    struct {
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__0__KET____DOT__PE_inst__DOT__w_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__0__KET____DOT__PE_inst__DOT__y_out;
         IData/*31:0*/ pe_top__DOT__systolic_array__DOT__pe_row__BRA__23__KET____DOT__pe_col__BRA__0__KET____DOT__PE_inst__DOT__acc;
@@ -1055,6 +917,12 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v9;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v10;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v11;
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v12;
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v13;
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v14;
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v15;
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v16;
+        IData/*31:0*/ __Vdlyvval__pe_top__DOT__W_buffer__v17;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v0;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v1;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v2;
@@ -1064,31 +932,13 @@ class Vtop___024root final : public VerilatedModule {
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v6;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v7;
         IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v8;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v9;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v10;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v11;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v12;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v13;
-    };
-    struct {
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v14;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v15;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v16;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v17;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v18;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v19;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v20;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v21;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v22;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v23;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v24;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v25;
-        IData/*31:0*/ __Vdlyvval__pe_top__DOT__X_buffer__v26;
         IData/*31:0*/ __Vdly__pe_top__DOT__X_count;
         VlWide<24>/*767:0*/ __Vdly__pe_top__DOT__X;
         VlWide<8>/*255:0*/ __Vdly__pe_top__DOT__W;
         IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__ow_cnt;
         IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__oh_cnt;
+    };
+    struct {
         IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__fw_cnt;
         IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__fh_cnt;
         IData/*31:0*/ __Vdly__pe_top__DOT__im2col__DOT__ch_cnt;
@@ -1104,8 +954,8 @@ class Vtop___024root final : public VerilatedModule {
         VlUnpacked<VlWide<24>/*767:0*/, 3> pe_top__DOT__X_buffer;
         VlUnpacked<VlWide<8>/*255:0*/, 3> pe_top__DOT__W_buffer;
         VlUnpacked<IData/*31:0*/, 65536> pe_top__DOT__mem;
-        VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 3>, 3>, 3>, 1> pe_top__DOT__im2col__DOT__feature_map;
-        VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 4>, 3>, 1>, 1> pe_top__DOT__im2col__DOT__weight_map;
+        VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 3>, 3>, 1>, 1> pe_top__DOT__im2col__DOT__feature_map;
+        VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 6>, 3>, 1>, 1> pe_top__DOT__im2col__DOT__weight_map;
         VlUnpacked<VlUnpacked<CData/*0:0*/, 8>, 24> pe_top__DOT__systolic_array__DOT__output_en_arr;
         VlUnpacked<VlUnpacked<CData/*0:0*/, 8>, 24> pe_top__DOT__systolic_array__DOT__bypass_arr;
         VlUnpacked<VlUnpacked<IData/*31:0*/, 8>, 24> pe_top__DOT__systolic_array__DOT__x_out_arr;
