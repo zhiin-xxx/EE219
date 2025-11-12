@@ -15,6 +15,9 @@
 module pe_top(
     input clk
 );
+initial begin
+    $display("IMG_C = %0d", IMG_C);
+end
 
 parameter ARRAY_SIZE_M_MAX         = `ARRAY_SIZE_M_MAX;
 parameter ARRAY_SIZE_N_MAX         = `ARRAY_SIZE_N_MAX;

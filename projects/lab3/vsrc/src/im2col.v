@@ -24,6 +24,9 @@ module im2col #(
     output reg done,
     output reg mem_wr_en
 );
+initial begin
+    $display("IMG_C = %0d", IMG_C);
+end
 
     reg [DATA_WIDTH-1:0] feature_map [0:N-1][0:IMG_H-1][0:IMG_W-1][0:IMG_C-1];
     // localparam N_WIDTH        = `CLOG2_SAFE(N);
