@@ -22,61 +22,28 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__0(Vtop___024root* vlSelf) 
     vlSelf->__Vdly__pe_top__DOT__state = vlSelf->pe_top__DOT__state;
     vlSelf->__Vdly__pe_top__DOT__rst_im2col = vlSelf->pe_top__DOT__rst_im2col;
     if (vlSelf->pe_top__DOT__mem_w_en) {
-        vlSelf->pe_top__DOT____Vlvbound_h2db0a2b0__0 
+        vlSelf->pe_top__DOT__mem[(0xffffU & ((IData)(0x3000U) 
+                                             + (vlSelf->pe_top__DOT__mem_addr 
+                                                << 2U)))] 
             = vlSelf->pe_top__DOT__systolic_array__DOT__Y_reg[0U];
-        if ((0x4fffU >= (0x7fffU & ((IData)(0x3000U) 
-                                    + (vlSelf->pe_top__DOT__mem_addr 
-                                       << 2U))))) {
-            vlSelf->pe_top__DOT__mem[(0x7fffU & ((IData)(0x3000U) 
-                                                 + 
-                                                 (vlSelf->pe_top__DOT__mem_addr 
-                                                  << 2U)))] 
-                = vlSelf->pe_top__DOT____Vlvbound_h2db0a2b0__0;
-        }
-        vlSelf->pe_top__DOT____Vlvbound_h2db1533a__0 
+        vlSelf->pe_top__DOT__mem[(0xffffU & ((IData)(0x3001U) 
+                                             + (vlSelf->pe_top__DOT__mem_addr 
+                                                << 2U)))] 
             = vlSelf->pe_top__DOT__systolic_array__DOT__Y_reg[1U];
-        if ((0x4fffU >= (0x7fffU & ((IData)(0x3001U) 
-                                    + (vlSelf->pe_top__DOT__mem_addr 
-                                       << 2U))))) {
-            vlSelf->pe_top__DOT__mem[(0x7fffU & ((IData)(0x3001U) 
-                                                 + 
-                                                 (vlSelf->pe_top__DOT__mem_addr 
-                                                  << 2U)))] 
-                = vlSelf->pe_top__DOT____Vlvbound_h2db1533a__0;
-        }
-        vlSelf->pe_top__DOT____Vlvbound_h2db141cb__0 
+        vlSelf->pe_top__DOT__mem[(0xffffU & ((IData)(0x3002U) 
+                                             + (vlSelf->pe_top__DOT__mem_addr 
+                                                << 2U)))] 
             = vlSelf->pe_top__DOT__systolic_array__DOT__Y_reg[2U];
-        if ((0x4fffU >= (0x7fffU & ((IData)(0x3002U) 
-                                    + (vlSelf->pe_top__DOT__mem_addr 
-                                       << 2U))))) {
-            vlSelf->pe_top__DOT__mem[(0x7fffU & ((IData)(0x3002U) 
-                                                 + 
-                                                 (vlSelf->pe_top__DOT__mem_addr 
-                                                  << 2U)))] 
-                = vlSelf->pe_top__DOT____Vlvbound_h2db141cb__0;
-        }
-        vlSelf->pe_top__DOT____Vlvbound_h2db6e5c8__0 
+        vlSelf->pe_top__DOT__mem[(0xffffU & ((IData)(0x3003U) 
+                                             + (vlSelf->pe_top__DOT__mem_addr 
+                                                << 2U)))] 
             = vlSelf->pe_top__DOT__systolic_array__DOT__Y_reg[3U];
-        if ((0x4fffU >= (0x7fffU & ((IData)(0x3003U) 
-                                    + (vlSelf->pe_top__DOT__mem_addr 
-                                       << 2U))))) {
-            vlSelf->pe_top__DOT__mem[(0x7fffU & ((IData)(0x3003U) 
-                                                 + 
-                                                 (vlSelf->pe_top__DOT__mem_addr 
-                                                  << 2U)))] 
-                = vlSelf->pe_top__DOT____Vlvbound_h2db6e5c8__0;
-        }
     }
     if (vlSelf->pe_top__DOT__mem_wr_en) {
-        vlSelf->pe_top__DOT____Vlvbound_h676f7292__0 
-            = vlSelf->pe_top__DOT__im2col__DOT__data_wr_reg;
-        if ((0x4fffU >= (0x7fffU & vlSelf->pe_top__DOT__im2col__DOT__addr_wr_reg))) {
-            vlSelf->__Vdlyvval__pe_top__DOT__mem__v0 
-                = vlSelf->pe_top__DOT____Vlvbound_h676f7292__0;
-            vlSelf->__Vdlyvset__pe_top__DOT__mem__v0 = 1U;
-            vlSelf->__Vdlyvdim0__pe_top__DOT__mem__v0 
-                = (0x7fffU & vlSelf->pe_top__DOT__im2col__DOT__addr_wr_reg);
-        }
+        vlSelf->__Vdlyvval__pe_top__DOT__mem__v0 = vlSelf->pe_top__DOT__im2col__DOT__data_wr_reg;
+        vlSelf->__Vdlyvset__pe_top__DOT__mem__v0 = 1U;
+        vlSelf->__Vdlyvdim0__pe_top__DOT__mem__v0 = 
+            (0xffffU & vlSelf->pe_top__DOT__im2col__DOT__addr_wr_reg);
     }
 }
 

@@ -31,7 +31,7 @@ parameter K                        = `FILTER_NUM;
 parameter DATA_WIDTH               = 32;
 parameter ADDR_WIDTH               = 32;
 
-parameter MEM_SIZE                 = 32'h00005000;
+parameter MEM_SIZE                 = 32'h00010000;
 parameter IMG_BASE                 = 32'h00000000;
 parameter WEIGHT_BASE              = 32'h00001000;
 parameter IM2COL_BASE              = 32'h00002000;

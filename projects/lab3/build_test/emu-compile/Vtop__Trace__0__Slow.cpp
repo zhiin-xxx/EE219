@@ -8649,7 +8649,7 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullIData(oldp+1816,(3U),32);
     bufp->fullIData(oldp+1817,(0x14U),32);
     bufp->fullIData(oldp+1818,(0x20U),32);
-    bufp->fullIData(oldp+1819,(0x5000U),32);
+    bufp->fullIData(oldp+1819,(0x10000U),32);
     bufp->fullIData(oldp+1820,(0U),32);
     bufp->fullIData(oldp+1821,(0x1000U),32);
     bufp->fullIData(oldp+1822,(0x2000U),32);
