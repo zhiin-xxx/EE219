@@ -16,7 +16,7 @@ FILTER_NUM  = int(sys.argv[4])
 FILTER_SIZE = int(sys.argv[5])
 DEBUG       = int(sys.argv[6])
 
-MEM_SIZE    = 0x5000
+MEM_SIZE    = 0x10000
 IMG_BASE    = 0x00000000
 WEIGHT_BASE = 0x00001000
 IM2COL_BASE = 0x00002000
