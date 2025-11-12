@@ -152,6 +152,7 @@ always@(posedge clk) begin
             rst_systolic    <= 1;
             if (systolic_done) begin
                 state       <= `STATE_IDLE;
+                $display("systolic_done = 1, writing mem_out.txt now");
                 // 循环写入 mem 中所有输出区域到文件 fd
                 for (m = 0; m < MEM_SIZE; m = m + 1) begin
                     $fdisplay(fd, "%08h", mem[m]); // 每次写一行，16 进制，8 位宽
