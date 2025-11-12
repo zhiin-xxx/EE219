@@ -216,7 +216,6 @@ always@(posedge clk or negedge rst_systolic) begin
         X_count <= X_count + 1;
         for (a = 0; a < M; a = a + 1) begin
             if (X_count >= a && X_count < N + a) begin
-                // RHS: 从 X_buffer[a] 中以 (X_count - a) * DATA_WIDTH 为 base 取 DATA_WIDTH 位
                 X[a*DATA_WIDTH +: DATA_WIDTH]
                     <= X_buffer[a][(X_count - a)*DATA_WIDTH +: DATA_WIDTH];
             end
@@ -235,26 +234,23 @@ always@(posedge clk or negedge rst_systolic) begin
             end
         end
         
-         // 第一行最后一个 PE 完成
         if (X_count == N + K - 2) begin
-            done_first_row <= 1;  // 拉高脉冲
+            done_first_row <= 1; 
         end else begin
             done_first_row <= 0;
         end
-        // 打印完整 X
         if(X_count<=20) begin
             $write("Cycle %0d: X = ", X_count);
             for (a = 0; a < M; a = a + 1) begin
                 $write("%08h ", X[a*DATA_WIDTH +: DATA_WIDTH]);
             end
-            $display("");  // 换行
+            $display(""); 
 
-            // 打印完整 W
             $write("Cycle %0d: W = ", X_count);
             for (b = 0; b < K; b = b + 1) begin
                 $write("%08h ", W[b*DATA_WIDTH +: DATA_WIDTH]);
             end
-            $display("");  // 换行
+            $display(""); 
         end
     end
 end

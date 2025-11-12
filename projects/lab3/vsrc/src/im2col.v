@@ -25,10 +25,8 @@ module im2col #(
     output reg mem_wr_en
 );
 
-    // Feature map存储
     reg [DATA_WIDTH-1:0] feature_map [0:N-1][0:IMG_H-1][0:IMG_W-1][0:IMG_C-1];
 
-    // 安全位宽定义
     localparam N_WIDTH        = `CLOG2_SAFE(N);
     localparam H_WIDTH        = `CLOG2_SAFE(IMG_H);
     localparam W_WIDTH        = `CLOG2_SAFE(IMG_W);
@@ -38,7 +36,6 @@ module im2col #(
     localparam FILTER_WIDTH   = `CLOG2_SAFE(FILTER_SIZE);
     localparam FILTER_NUM_WIDTH = `CLOG2_SAFE(FILTER_NUM);
 
-    // 修改位宽常量定义，确保结果位宽正确
     localparam [H_WIDTH-1:0] IMG_H_M1 = H_WIDTH'(IMG_H - 1);
     localparam [W_WIDTH-1:0] IMG_W_M1 = W_WIDTH'(IMG_W - 1);
     localparam [OUT_H_WIDTH-1:0] OUT_H_M1 = OUT_H_WIDTH'(OUT_H - 1);
@@ -46,7 +43,6 @@ module im2col #(
     localparam [C_WIDTH-1:0] IMG_C_M1 = C_WIDTH'(IMG_C - 1);
     localparam [FILTER_NUM_WIDTH-1:0] FILTER_NUM_M1 = FILTER_NUM_WIDTH'(FILTER_NUM - 1);
 
-    // 计数器
     reg [N_WIDTH-1:0]  n_cnt;
     reg [H_WIDTH-1:0]  h_cnt;
     reg [W_WIDTH-1:0]  w_cnt;
@@ -98,12 +94,11 @@ module im2col #(
     localparam INPUT_LATENCY_WEIGHT= 3'd7;
     integer pi, ph, pw, pc;
     reg [1:0] write_phase;
-    localparam WP_PREP = 2'd1; // 准备 addr/data
-    localparam WP_FIRE = 2'd2; // 发起写 (mem_wr_en = 1)
-    localparam WP_POST = 2'd3; // 写完成，更新地址/计数器
+    localparam WP_PREP = 2'd1;
+    localparam WP_FIRE = 2'd2; 
+    localparam WP_POST = 2'd3; 
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
-            // 初始化计数器
             n_cnt <= 0; h_cnt <= 0; w_cnt <= 0; c_cnt <= 0;
             n_s <= 0; oh_cnt <= 0; ow_cnt <= 0; fh_cnt <= 0; fw_cnt <= 0; ch_cnt <= 0;
             fh_w_cnt <= 0; fw_w_cnt <= 0; ch_w_cnt <= 0; fn_w <= 0;
@@ -157,7 +152,6 @@ module im2col #(
                 //     // do nothing, just wait one cycle
                 //     state <= INPUT_STORE;
                 //     write_phase<= WP_PREP;
-                //     //打印数组中的读取结果
                 //     $display("Completed reading feature_map. Dumping contents:");
                 //     for (pi = 0; pi < N; pi = pi + 1) begin
                 //         for (ph = 0; ph < IMG_H; ph = ph + 1) begin
@@ -175,7 +169,6 @@ module im2col #(
                     reg [DATA_WIDTH-1:0] val;
                     case(write_phase)
                         WP_PREP: begin
-                            // 计算 src_h 和 src_w
                             src_h = {{(32-OUT_H_WIDTH){1'b0}}, oh_cnt} + 
                                     {{(32-FILTER_WIDTH){1'b0}}, fh_cnt} - PADDING;
                             src_w = {{(32-OUT_W_WIDTH){1'b0}}, ow_cnt} + 
@@ -240,18 +233,15 @@ module im2col #(
                         
                         end
                     default: begin
-                        // do nothing
                     end
                     endcase
                     end
                 INPUT_LATENCY_WEIGHT: begin
-                    // do nothing, just wait one cycle
                     state <= WEIGHT_READ;
                     addr_rd_reg <= addr_rd_reg+1;
                     // done <= 1;
                     // mem_wr_en <= 0;
                     // state <= QUIT;
-                    //打印数组中的读取结果
                 end
                 WEIGHT_READ: begin
                     weight_map[fh_w_cnt][fw_w_cnt][ch_w_cnt][fn_w] <= data_rd;
@@ -328,12 +318,10 @@ module im2col #(
                             end
                         end
                         default: begin
-                            // do notwhing
                         end
                     endcase
                 end
                 default: begin
-                    // do nothing
                 end
             endcase
         
