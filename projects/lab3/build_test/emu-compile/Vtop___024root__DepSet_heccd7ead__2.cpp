@@ -10,8 +10,6 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__7(Vtop___024root* vlSelf) 
     if (false && vlSelf) {}  // Prevent unused
     Vtop__Syms* const __restrict vlSymsp VL_ATTR_UNUSED = vlSelf->vlSymsp;
     VL_DEBUG_IF(VL_DBG_MSGF("+    Vtop___024root___nba_sequent__TOP__7\n"); );
-    // Init
-    VlWide<5>/*159:0*/ __Vtemp_h4d31bc9d__0;
     // Body
     if ((0U == (IData)(vlSelf->pe_top__DOT__state))) {
         vlSelf->__Vdly__pe_top__DOT__rst_im2col = 0U;
@@ -287,15 +285,19 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__7(Vtop___024root* vlSelf) 
         vlSelf->__Vdly__pe_top__DOT__rst_im2col = 0U;
         vlSelf->pe_top__DOT__rst_systolic = 1U;
         if (VL_UNLIKELY(vlSelf->pe_top__DOT__systolic_done)) {
-            __Vtemp_h4d31bc9d__0[0U] = 0x2e747874U;
-            __Vtemp_h4d31bc9d__0[1U] = 0x5f6f7574U;
-            __Vtemp_h4d31bc9d__0[2U] = 0x2f6d656dU;
-            __Vtemp_h4d31bc9d__0[3U] = 0x2f6d656dU;
-            __Vtemp_h4d31bc9d__0[4U] = 0x2e2eU;
-            VL_WRITEMEM_N(true, 32, 20480, 0, VL_CVT_PACK_STR_NW(5, __Vtemp_h4d31bc9d__0)
-                          ,  &(vlSelf->pe_top__DOT__mem)
-                          , 0, ~0ULL);
+            vlSelf->pe_top__DOT__m = 0U;
             vlSelf->__Vdly__pe_top__DOT__state = 0U;
+            while ((0x5000U > vlSelf->pe_top__DOT__m)) {
+                VL_FWRITEF(vlSelf->pe_top__DOT__fd,"%08x\n",
+                           32,((0x4fffU >= (0x7fffU 
+                                            & vlSelf->pe_top__DOT__m))
+                                ? vlSelf->pe_top__DOT__mem
+                               [(0x7fffU & vlSelf->pe_top__DOT__m)]
+                                : vlSelf->pe_top__DOT____Vxrand_h9b47bc05__3));
+                vlSelf->pe_top__DOT__m = ((IData)(1U) 
+                                          + vlSelf->pe_top__DOT__m);
+            }
+            VL_FCLOSE_I(vlSelf->pe_top__DOT__fd); vlSelf->pe_top__DOT__fd = 0;
         } else {
             vlSelf->__Vdly__pe_top__DOT__state = 2U;
         }
