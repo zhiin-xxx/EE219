@@ -1,9 +1,9 @@
 `timescale 1ns / 1ps
-`define IMG_C 8
-`define IMG_W 4
-`define IMG_H 5
-`define FILTER_NUM 4
-`define FILTER_SIZE 3
+`define IMG_C 4
+`define IMG_W 1
+`define IMG_H 3
+`define FILTER_NUM 2
+`define FILTER_SIZE 1
 `define DEBUG 0
 `define STATE_IDLE 0
 `define STATE_IM2COL 1
@@ -47,7 +47,7 @@ wire [31:0]                             mem_addr;
 reg [DATA_WIDTH*ARRAY_SIZE_M_MAX-1:0] X_buffer [0:N-1];
 reg [DATA_WIDTH*ARRAY_SIZE_K_MAX-1:0] W_buffer [0:N-1];
 genvar i, j, k;
-
+integer m;
 wire [ADDR_WIDTH-1:0] addr_rd, addr_wr;
 reg [DATA_WIDTH-1:0] mem [MEM_SIZE-1:0];
 reg [DATA_WIDTH-1:0] data_rd;
@@ -152,7 +152,11 @@ always@(posedge clk) begin
             rst_systolic    <= 1;
             if (systolic_done) begin
                 state       <= `STATE_IDLE;
-                $writememh("../mem/mem_out.txt", mem);
+                // 循环写入 mem 中所有输出区域到文件 fd
+                for (m = 0; m < MEM_SIZE; m = m + 1) begin
+                    $fdisplay(fd, "%08h", mem[m]); // 每次写一行，16 进制，8 位宽
+                end
+                $fclose(fd);
             end
             else begin
                 state       <= `STATE_SYSTOLIC;
@@ -182,6 +186,12 @@ initial begin
     $readmemh("../mem/mem_init.txt", mem);
     state        = `STATE_IDLE;
     rst_cnt      = 2'b11;
+end
+integer fd;
+
+initial begin
+    // "w" 模式：第一次打开时覆盖旧文件
+    fd = $fopen("../mem/mem_out.txt", "w"); 
 end
 
 for (i = 0; i < N; i = i + 1) begin
