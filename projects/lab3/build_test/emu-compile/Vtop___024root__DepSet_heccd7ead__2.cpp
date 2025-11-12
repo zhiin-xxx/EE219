@@ -168,6 +168,7 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__7(Vtop___024root* vlSelf) 
             VL_WRITEF("systolic_done = 1, writing mem_out.txt now\n");
             vlSelf->__Vdly__pe_top__DOT__state = 0U;
             vlSelf->pe_top__DOT__m = 0U;
+            vlSelf->done = 1U;
             while ((0x10000U > vlSelf->pe_top__DOT__m)) {
                 VL_FWRITEF(vlSelf->pe_top__DOT__fd,"%08x\n",
                            32,vlSelf->pe_top__DOT__mem
@@ -176,7 +177,6 @@ VL_INLINE_OPT void Vtop___024root___nba_sequent__TOP__7(Vtop___024root* vlSelf) 
                                           + vlSelf->pe_top__DOT__m);
             }
             VL_FCLOSE_I(vlSelf->pe_top__DOT__fd); vlSelf->pe_top__DOT__fd = 0;
-            VL_FINISH_MT("vsrc/sim/top.v", 161, "");
         } else {
             vlSelf->__Vdly__pe_top__DOT__state = 2U;
         }
