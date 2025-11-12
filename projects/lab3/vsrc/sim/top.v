@@ -1,9 +1,9 @@
 `timescale 1ns / 1ps
-`define IMG_C 3
-`define IMG_W 4
-`define IMG_H 5
-`define FILTER_NUM 3
-`define FILTER_SIZE 3
+`define IMG_C 4
+`define IMG_W 1
+`define IMG_H 3
+`define FILTER_NUM 2
+`define FILTER_SIZE 1
 `define DEBUG 0
 `define STATE_IDLE 0
 `define STATE_IM2COL 1
@@ -130,9 +130,9 @@ always@(posedge clk) begin
             rst_systolic    <= 0;
             if (im2col_done) begin
             $display("Completed writing im2col. Dumping contents:");
-                for (ph = 0; ph < M; ph = ph + 1) begin
-                    for (pc = 0; pc < N; pc = pc + 1) begin
-                        $display("im2col[%0d][%0d] = %0h",ph, pc, mem[IM2COL_BASE+ph*N+pc]);
+                for (ph = 0; ph < N; ph = ph + 1) begin
+                    for (pc = 0; pc < M; pc = pc + 1) begin
+                        $display("im2col[%0d][%0d] = %0h",ph, pc, mem[IM2COL_BASE+ph*M+pc]);
                     end
                 end
             $display("Completed writing weight. Dumping contents:");
@@ -193,10 +193,10 @@ for (i = 0; i < K; i = i + 1) begin
     end
 end
 
-for (i = 0; i < M; i = i + 1) begin
-    for (j = 0; j < N; j = j + 1) begin
+for (i = 0; i < N; i = i + 1) begin
+    for (j = 0; j < M; j = j + 1) begin
         always@(posedge im2col_done) begin
-            X_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[IM2COL_BASE + i*N +j];
+            X_buffer[i][(j+1)*DATA_WIDTH-1:j*DATA_WIDTH] <= mem[IM2COL_BASE + i*M +j];
 
         end
     end
@@ -217,7 +217,7 @@ always@(posedge clk or negedge rst_systolic) begin
         for (a = 0; a < M; a = a + 1) begin
             if (X_count >= a && X_count < N + a) begin
                 X[a*DATA_WIDTH +: DATA_WIDTH]
-                    <= X_buffer[a][(X_count - a)*DATA_WIDTH +: DATA_WIDTH];
+                    <= X_buffer[X_count - a][a*DATA_WIDTH +: DATA_WIDTH];
             end
             else begin
                 X[a*DATA_WIDTH +: DATA_WIDTH] <= 0;

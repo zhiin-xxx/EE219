@@ -88,7 +88,7 @@ def main():
     for i in range(IMG_H*IMG_W):
         row = []
         for j in range(FILTER_SIZE*FILTER_SIZE*IMG_C):
-            val = int(eval('0x'+mem_out[IM2COL_BASE + j + i*FILTER_SIZE*FILTER_SIZE*IMG_C].strip()))
+            val = int(eval('0x'+mem_out[IM2COL_BASE + j * IMG_H*IMG_W + i].strip()))
             row.append(val)
             print("%02X "%val, end='')
         print('')
