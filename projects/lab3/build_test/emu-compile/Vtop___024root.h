@@ -3991,7 +3991,7 @@ class Vtop___024root final : public VerilatedModule {
             IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_h;
             IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__src_w;
             IData/*31:0*/ pe_top__DOT__im2col__DOT__unnamedblk1__DOT__val;
-            IData/*31:0*/ pe_top__DOT__im2col__DOT____Vlvbound_h66c35c92__0;
+            IData/*31:0*/ pe_top__DOT__im2col__DOT____Vlvbound_hd6b47737__0;
             VlWide<8>/*255:0*/ pe_top__DOT__systolic_array__DOT__Y_reg;
             IData/*31:0*/ pe_top__DOT__systolic_array__DOT__write_row_idx;
             IData/*31:0*/ pe_top__DOT__systolic_array__DOT__ii;
@@ -6555,7 +6555,7 @@ class Vtop___024root final : public VerilatedModule {
             VlUnpacked<VlWide<24>/*767:0*/, 72> pe_top__DOT__X_buffer;
             VlUnpacked<VlWide<8>/*255:0*/, 72> pe_top__DOT__W_buffer;
             VlUnpacked<IData/*31:0*/, 65536> pe_top__DOT__mem;
-            VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 8>, 5>, 4>, 1> pe_top__DOT__im2col__DOT__feature_map;
+            VlUnpacked<VlUnpacked<VlUnpacked<VlUnpacked<IData/*31:0*/, 8>, 4>, 5>, 1> pe_top__DOT__im2col__DOT__feature_map;
             VlUnpacked<VlUnpacked<CData/*0:0*/, 8>, 24> pe_top__DOT__systolic_array__DOT__output_en_arr;
             VlUnpacked<VlUnpacked<CData/*0:0*/, 8>, 24> pe_top__DOT__systolic_array__DOT__bypass_arr;
             VlUnpacked<VlUnpacked<IData/*31:0*/, 8>, 24> pe_top__DOT__systolic_array__DOT__x_out_arr;

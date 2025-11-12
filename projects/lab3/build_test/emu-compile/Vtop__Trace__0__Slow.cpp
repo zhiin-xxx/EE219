@@ -22,11 +22,11 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1814,"IMG_C", false,-1, 31,0);
     tracep->declBus(c+1815,"IMG_H", false,-1, 31,0);
     tracep->declBus(c+1816,"IMG_W", false,-1, 31,0);
-    tracep->declBus(c+1815,"FILTER_NUM", false,-1, 31,0);
+    tracep->declBus(c+1816,"FILTER_NUM", false,-1, 31,0);
     tracep->declBus(c+1817,"FILTER_SIZE", false,-1, 31,0);
     tracep->declBus(c+1818,"M", false,-1, 31,0);
     tracep->declBus(c+1813,"N", false,-1, 31,0);
-    tracep->declBus(c+1815,"K", false,-1, 31,0);
+    tracep->declBus(c+1816,"K", false,-1, 31,0);
     tracep->declBus(c+1819,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBus(c+1819,"ADDR_WIDTH", false,-1, 31,0);
     tracep->declBus(c+1820,"MEM_SIZE", false,-1, 31,0);
@@ -68,7 +68,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+1819,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBus(c+1819,"ADDR_WIDTH", false,-1, 31,0);
     tracep->declBus(c+1817,"FILTER_SIZE", false,-1, 31,0);
-    tracep->declBus(c+1815,"FILTER_NUM", false,-1, 31,0);
+    tracep->declBus(c+1816,"FILTER_NUM", false,-1, 31,0);
     tracep->declBus(c+1821,"IMG_BASE", false,-1, 31,0);
     tracep->declBus(c+1823,"IM2COL_BASE", false,-1, 31,0);
     tracep->declBus(c+1822,"WEIGHT_BASE", false,-1, 31,0);
@@ -137,7 +137,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBit(c+1764,"rst_n", false,-1);
     tracep->declBus(c+1843,"M", false,-1, 31,0);
     tracep->declBus(c+1844,"N", false,-1, 31,0);
-    tracep->declBus(c+1815,"K", false,-1, 31,0);
+    tracep->declBus(c+1816,"K", false,-1, 31,0);
     tracep->declArray(c+1,"X", false,-1, 767,0);
     tracep->declArray(c+25,"W", false,-1, 255,0);
     tracep->declArray(c+33,"Y", false,-1, 255,0);
@@ -8633,8 +8633,8 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullIData(oldp+1812,(0x18U),32);
     bufp->fullIData(oldp+1813,(0x48U),32);
     bufp->fullIData(oldp+1814,(8U),32);
-    bufp->fullIData(oldp+1815,(4U),32);
-    bufp->fullIData(oldp+1816,(5U),32);
+    bufp->fullIData(oldp+1815,(5U),32);
+    bufp->fullIData(oldp+1816,(4U),32);
     bufp->fullIData(oldp+1817,(3U),32);
     bufp->fullIData(oldp+1818,(0x14U),32);
     bufp->fullIData(oldp+1819,(0x20U),32);
