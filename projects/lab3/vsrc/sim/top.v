@@ -1,9 +1,9 @@
 `timescale 1ns / 1ps
-`define IMG_C 4
-`define IMG_W 1
+`define IMG_C 3
+`define IMG_W 5
 `define IMG_H 3
 `define FILTER_NUM 2
-`define FILTER_SIZE 1
+`define FILTER_SIZE 3
 `define DEBUG 0
 `define STATE_IDLE 0
 `define STATE_IM2COL 1
@@ -44,7 +44,7 @@ wire [DATA_WIDTH*ARRAY_SIZE_K_MAX-1:0]  Y;
 wire                                    mem_w_en;
 wire [31:0]                             mem_addr;
 
-reg [DATA_WIDTH*N-1:0] X_buffer [0:ARRAY_SIZE_M_MAX-1];
+reg [DATA_WIDTH*ARRAY_SIZE_M_MAX-1:0] X_buffer [0:N-1];
 reg [DATA_WIDTH*N-1:0] W_buffer [0:ARRAY_SIZE_K_MAX-1];
 
 genvar i, j, k;
