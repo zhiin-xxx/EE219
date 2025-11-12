@@ -2,7 +2,7 @@
 
 module systolic_array#(
     parameter ARRAY_SIZE_M_MAX = 31,
-    parameter ARRAY_SIZE_N_MAX = 31,
+    parameter ARRAY_SIZE_N_MAX = 72,
     parameter ARRAY_SIZE_K_MAX = 31,
     parameter DATA_WIDTH       = 32
 )(
