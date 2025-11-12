@@ -20,13 +20,13 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+2677,"ARRAY_SIZE_N_MAX", false,-1, 31,0);
     tracep->declBus(c+2678,"ARRAY_SIZE_K_MAX", false,-1, 31,0);
     tracep->declBus(c+2679,"IMG_C", false,-1, 31,0);
-    tracep->declBus(c+2679,"IMG_H", false,-1, 31,0);
-    tracep->declBus(c+2680,"IMG_W", false,-1, 31,0);
-    tracep->declBus(c+2681,"FILTER_NUM", false,-1, 31,0);
+    tracep->declBus(c+2680,"IMG_H", false,-1, 31,0);
+    tracep->declBus(c+2681,"IMG_W", false,-1, 31,0);
+    tracep->declBus(c+2679,"FILTER_NUM", false,-1, 31,0);
     tracep->declBus(c+2679,"FILTER_SIZE", false,-1, 31,0);
     tracep->declBus(c+2682,"M", false,-1, 31,0);
     tracep->declBus(c+2683,"N", false,-1, 31,0);
-    tracep->declBus(c+2681,"K", false,-1, 31,0);
+    tracep->declBus(c+2679,"K", false,-1, 31,0);
     tracep->declBus(c+2684,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBus(c+2684,"ADDR_WIDTH", false,-1, 31,0);
     tracep->declBus(c+2685,"MEM_SIZE", false,-1, 31,0);
@@ -69,12 +69,12 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+46,"b", false,-1, 31,0);
     tracep->pushNamePrefix("im2col ");
     tracep->declBus(c+2679,"IMG_C", false,-1, 31,0);
-    tracep->declBus(c+2680,"IMG_W", false,-1, 31,0);
-    tracep->declBus(c+2679,"IMG_H", false,-1, 31,0);
+    tracep->declBus(c+2681,"IMG_W", false,-1, 31,0);
+    tracep->declBus(c+2680,"IMG_H", false,-1, 31,0);
     tracep->declBus(c+2684,"DATA_WIDTH", false,-1, 31,0);
     tracep->declBus(c+2684,"ADDR_WIDTH", false,-1, 31,0);
     tracep->declBus(c+2679,"FILTER_SIZE", false,-1, 31,0);
-    tracep->declBus(c+2681,"FILTER_NUM", false,-1, 31,0);
+    tracep->declBus(c+2679,"FILTER_NUM", false,-1, 31,0);
     tracep->declBus(c+2686,"IMG_BASE", false,-1, 31,0);
     tracep->declBus(c+2688,"IM2COL_BASE", false,-1, 31,0);
     tracep->declBus(c+2687,"WEIGHT_BASE", false,-1, 31,0);
@@ -110,8 +110,8 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBus(c+2636,"data_wr_reg", false,-1, 31,0);
     tracep->declBus(c+2692,"PADDING", false,-1, 31,0);
     tracep->declBus(c+2692,"STRIDE", false,-1, 31,0);
-    tracep->declBus(c+2679,"OUT_H", false,-1, 31,0);
-    tracep->declBus(c+2680,"OUT_W", false,-1, 31,0);
+    tracep->declBus(c+2680,"OUT_H", false,-1, 31,0);
+    tracep->declBus(c+2681,"OUT_W", false,-1, 31,0);
     tracep->declBus(c+2657,"state", false,-1, 2,0);
     tracep->declBus(c+2693,"IDLE", false,-1, 2,0);
     tracep->declBus(c+2694,"INPUT_READ", false,-1, 2,0);
@@ -143,7 +143,7 @@ VL_ATTR_COLD void Vtop___024root__trace_init_sub__TOP__0(Vtop___024root* vlSelf,
     tracep->declBit(c+2628,"rst_n", false,-1);
     tracep->declBus(c+2708,"M", false,-1, 31,0);
     tracep->declBus(c+2709,"N", false,-1, 31,0);
-    tracep->declBus(c+2681,"K", false,-1, 31,0);
+    tracep->declBus(c+2679,"K", false,-1, 31,0);
     tracep->declArray(c+1,"X", false,-1, 767,0);
     tracep->declArray(c+25,"W", false,-1, 255,0);
     tracep->declArray(c+33,"Y", false,-1, 255,0);
@@ -8695,8 +8695,8 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullIData(oldp+2678,(8U),32);
     bufp->fullIData(oldp+2679,(3U),32);
     bufp->fullIData(oldp+2680,(5U),32);
-    bufp->fullIData(oldp+2681,(2U),32);
-    bufp->fullIData(oldp+2682,(0xfU),32);
+    bufp->fullIData(oldp+2681,(4U),32);
+    bufp->fullIData(oldp+2682,(0x14U),32);
     bufp->fullIData(oldp+2683,(0x1bU),32);
     bufp->fullIData(oldp+2684,(0x20U),32);
     bufp->fullIData(oldp+2685,(0x10000U),32);
@@ -8722,6 +8722,6 @@ VL_ATTR_COLD void Vtop___024root__trace_full_sub_0(Vtop___024root* vlSelf, Veril
     bufp->fullCData(oldp+2705,(1U),2);
     bufp->fullCData(oldp+2706,(2U),2);
     bufp->fullCData(oldp+2707,(3U),2);
-    bufp->fullIData(oldp+2708,(0xfU),32);
+    bufp->fullIData(oldp+2708,(0x14U),32);
     bufp->fullIData(oldp+2709,(0x1bU),32);
 }
