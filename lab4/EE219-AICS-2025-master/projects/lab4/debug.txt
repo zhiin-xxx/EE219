@@ -1,0 +1,55 @@
+python ./tools/test/MatrixGen.py \
+	-r ./build/sw/ramdata.txt \
+	-t ./build/sw/testdata.txt \
+	-T ./build/sw/testdata_T.txt \
+	-s ./build/sw/ramdata_task3_2.txt
+python ./tools/compile/Compile.py  -i ./src/asm/task2_2.asm -o ./build/sw/task2_2.bin -n 2
+inputfile=./src/asm/task2_2.asm, outputfile=./build/sw/task2_2.bin, issue_num=2
+Finish parsing asm files.
+./tools/verilator/build.sh  -b -v -GISSUE_NUM=2
+make[1]: Entering directory '/home/ubuntu/hw/lab4/EE219-AICS-2025-master/projects/lab4/build/hw/emu-compile'
+make[1]: Nothing to be done for 'default'.
+make[1]: Leaving directory '/home/ubuntu/hw/lab4/EE219-AICS-2025-master/projects/lab4/build/hw/emu-compile'
+./tools/verilator/build.sh  -s -a "./build/sw/task2_2.bin ./build/sw/ramdata.txt ./build/sw/dumpdata_1.txt ./build/sw/dumpdata_2.txt ./build/sw/dumpdata_D.txt ./build/sw/dumpdata_DT.txt ./build/sw/dumpdata_5.txt"
+Simulating...
+Using Instruction File Path: ./build/sw/task2_2.bin
+Using Ram Image File Path: ./build/sw/ramdata.txt
+Using Saving File Path: 
+./build/sw/dumpdata_1.txt
+./build/sw/dumpdata_2.txt
+./build/sw/dumpdata_D.txt
+./build/sw/dumpdata_DT.txt
+./build/sw/dumpdata_5.txt
+The image is ./build/sw/task2_2.bin
+Using simulated 32MB RAM
+[32mLoading Instruction RAM done !!!
+[0m[32mLoading Image RAM done !!!
+[0mpython ./tools/test/TestMac.py -d ./build/sw/dumpdata_D.txt -t ./build/sw/testdata.txt
+-----------------------------
+The Golden Result:
+-----------------------------
+    -74540     28695     27795    -53287     29257     50302     85675     43621
+     18350     61916    -87277    -69357     55664     90076    -37900    -19314
+    -62776    -15642      3636    -27542     16705     55649     43611     -8262
+    119146     25585   -121143     29926    -16052    -30283   -125640    -40046
+    -16822   -104796    -11860     86411    -33076    -66238     -1267     60215
+     27486     -9879   -118638   -106528    129308     96563   -148958     84294
+     34634    -86395    -16549     41477     51248     49704    -19738    -84635
+    -72521     69615      9182   -178672     88395    135169     36269    -12149
+
+-----------------------------
+The Dumped Result:
+-----------------------------
+[32m    -74540[0m[32m     28695[0m[32m     27795[0m[32m    -53287[0m[32m     29257[0m[32m     50302[0m[32m     85675[0m[32m     43621[0m
+[32m     18350[0m[32m     61916[0m[32m    -87277[0m[32m    -69357[0m[32m     55664[0m[32m     90076[0m[32m    -37900[0m[32m    -19314[0m
+[32m    -62776[0m[32m    -15642[0m[32m      3636[0m[32m    -27542[0m[32m     16705[0m[32m     55649[0m[32m     43611[0m[32m     -8262[0m
+[32m    119146[0m[32m     25585[0m[32m   -121143[0m[32m     29926[0m[32m    -16052[0m[32m    -30283[0m[32m   -125640[0m[32m    -40046[0m
+[32m    -16822[0m[32m   -104796[0m[32m    -11860[0m[32m     86411[0m[32m    -33076[0m[32m    -66238[0m[32m     -1267[0m[32m     60215[0m
+[32m     27486[0m[32m     -9879[0m[32m   -118638[0m[32m   -106528[0m[32m    129308[0m[32m     96563[0m[32m   -148958[0m[32m     84294[0m
+[32m     34634[0m[32m    -86395[0m[32m    -16549[0m[32m     41477[0m[32m     51248[0m[32m     49704[0m[32m    -19738[0m[32m    -84635[0m
+[32m    -72521[0m[32m     69615[0m[32m      9182[0m[32m   -178672[0m[32m     88395[0m[32m    135169[0m[32m     36269[0m[32m    -12149[0m
+
+=====================================
+                [32mPass[0m                 
+=====================================
+Done

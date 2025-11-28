@@ -1,0 +1,14 @@
+main.o: \
+ /home/ubuntu/hw/lab4/EE219-AICS-2025-master/projects/lab4/src/csrc/main.cpp \
+ /usr/local/share/verilator/include/verilated.h \
+ /usr/local/share/verilator/include/verilatedos.h \
+ /usr/local/share/verilator/include/verilated_config.h \
+ /usr/local/share/verilator/include/verilated_types.h \
+ /usr/local/share/verilator/include/verilated_funcs.h \
+ /usr/local/share/verilator/include/verilated_vcd_c.h \
+ /usr/local/share/verilator/include/verilated.h \
+ /usr/local/share/verilator/include/verilated_trace.h \
+ /usr/local/share/verilator/include/verilated_trace_defs.h \
+ /home/ubuntu/hw/lab4/EE219-AICS-2025-master/projects/lab4/src/csrc/ram/ram.h \
+ /home/ubuntu/hw/lab4/EE219-AICS-2025-master/projects/lab4/src/csrc/ram/config.h \
+ Vtop.h /usr/local/share/verilator/include/vltstd/svdpi.h
